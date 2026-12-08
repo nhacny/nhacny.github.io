@@ -213,11 +213,12 @@ function build() {
   fs.mkdirSync(DIST_DIR, { recursive: true });
 
   const template = fs.readFileSync(path.join(SRC_DIR, 'template.html'), 'utf8');
+  const buildVer = Date.now().toString(36);
   const payload = JSON.stringify({ site, catalog, posts }).replace(/<\/script>/gi, '<\\/script>');
-  const finalHtml = template.replace(
-    '/* __NHAC_NY_DATA__ */',
-    `window.__NHAC_NY_DATA__ = ${payload};`
-  );
+  const finalHtml = template
+    .replace('./styles.css', `./styles.css?v=${buildVer}`)
+    .replace('./app.js', `./app.js?v=${buildVer}`)
+    .replace('/* __NHAC_NY_DATA__ */', `window.__NHAC_NY_DATA__ = ${payload};`);
 
   fs.writeFileSync(path.join(DIST_DIR, 'index.html'), finalHtml, 'utf8');
   fs.copyFileSync(path.join(SRC_DIR, 'styles.css'), path.join(DIST_DIR, 'styles.css'));
