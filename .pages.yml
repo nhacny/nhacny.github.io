@@ -1,16 +1,16 @@
-# Cấu hình cho Pages CMS (https://pagescms.org) — Soạn bài trực quan giống WordPress/Notion, hoàn toàn miễn phí!
 media:
   input: content/images
-  output: images
+  output: /images
 
 content:
   - name: posts
     label: Bài viết mới
     type: collection
     path: content/posts
+    format: yaml-frontmatter
     filename: "{year}-{month}-{day}-{primary}.md"
     view:
-      fields: [title, category, date, featured]
+      fields: [title, category, date]
     fields:
       - name: title
         label: Tiêu đề bài viết
@@ -39,6 +39,7 @@ content:
       - name: section
         label: Khu vực hiển thị
         type: select
+        default: su-thanh
         options:
           values:
             - su-thanh
@@ -49,7 +50,7 @@ content:
         type: boolean
         default: false
       - name: cover
-        label: Ảnh minh họa (link ảnh hoặc tải lên)
+        label: Ảnh minh họa
         type: image
       - name: coverCaption
         label: Chú thích ảnh
@@ -60,18 +61,3 @@ content:
       - name: body
         label: Nội dung bài viết
         type: rich-text
-
-  - name: site
-    label: Thông tin blog & Lời tựa
-    type: file
-    path: content/site.json
-    fields:
-      - name: title
-        label: Tên blog
-        type: string
-      - name: subtitle
-        label: Dòng phụ
-        type: string
-      - name: tagline
-        label: Mô tả ngắn trang chủ
-        type: text
