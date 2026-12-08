@@ -1,0 +1,77 @@
+# Cấu hình cho Pages CMS (https://pagescms.org) — Soạn bài trực quan giống WordPress/Notion, hoàn toàn miễn phí!
+media:
+  input: content/images
+  output: images
+
+content:
+  - name: posts
+    label: Bài viết mới
+    type: collection
+    path: content/posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, category, date, featured]
+    fields:
+      - name: title
+        label: Tiêu đề bài viết
+        type: string
+        required: true
+      - name: slug
+        label: Đường dẫn (không dấu, gạch ngang)
+        type: string
+      - name: date
+        label: Ngày đăng
+        type: date
+        required: true
+      - name: category
+        label: Chuyên mục
+        type: select
+        options:
+          values:
+            - Hậu cung
+            - Hậu Phi Phúc tấn
+            - Tông thất
+            - Kỳ nhân
+            - Sử Thanh
+            - Lăng tẩm
+            - Truyện edit
+            - Đồng nhân HP
+      - name: section
+        label: Khu vực hiển thị
+        type: select
+        options:
+          values:
+            - su-thanh
+            - truyen-edit
+            - dong-nhan-hp
+      - name: featured
+        label: Ghim làm bài tiêu điểm trang chủ
+        type: boolean
+        default: false
+      - name: cover
+        label: Ảnh minh họa (link ảnh hoặc tải lên)
+        type: image
+      - name: coverCaption
+        label: Chú thích ảnh
+        type: string
+      - name: excerpt
+        label: Tóm tắt ngắn (hiển thị ở trang chủ)
+        type: text
+      - name: body
+        label: Nội dung bài viết
+        type: rich-text
+
+  - name: site
+    label: Thông tin blog & Lời tựa
+    type: file
+    path: content/site.json
+    fields:
+      - name: title
+        label: Tên blog
+        type: string
+      - name: subtitle
+        label: Dòng phụ
+        type: string
+      - name: tagline
+        label: Mô tả ngắn trang chủ
+        type: text
