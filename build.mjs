@@ -188,6 +188,8 @@ function build() {
       const { data, body } = parseFrontmatter(raw);
       if (data.draft === true) return null;
       const { html, toc } = markdownToHtml(body);
+      const cover = data.cover || '';
+      const hideCoverInReader = Boolean(cover && body.includes(cover));
       return {
         title: data.title || file.replace(/\.md$/, ''),
         slug: data.slug || slugify(data.title || file.replace(/\.md$/, '')),
@@ -195,7 +197,8 @@ function build() {
         category: data.category || 'Sử Thanh',
         section: data.section || 'su-thanh',
         featured: Boolean(data.featured),
-        cover: data.cover || '',
+        cover,
+        hideCoverInReader,
         coverCaption: data.coverCaption || '',
         excerpt: data.excerpt || body.replace(/[#>*_`]/g, '').slice(0, 170) + '…',
         sourceUrl: data.sourceUrl || '',
