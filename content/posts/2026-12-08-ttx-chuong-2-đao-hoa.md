@@ -6,10 +6,11 @@ category: Truyện edit
 section: truyen-edit
 featured: false
 excerpt: >-
-  Chương 1: Sinh tử
+  Chương 2: Đào hoa
 
-  Thê phong lãnh vũ. Cung điện tráng lệ đường hoàng, nhưng lại thê lương buồn
-  bã, trên tế đường âm thanh niệm kinh cùng khói xanh lượn lờ, hiếu tử hiền…
+  Lúc gặp lại Dận Nhưng, đã là giữa xuân, hoa dương bay lả tả, liễu rủ phất phơ.
+  Thanh minh — ngày tế tự, ngày tưởng nhớ người đã khuất, cũng là ngày đạp thanh
+  du xuân...
 ---
 ## Chương 2: Đào hoa
 
