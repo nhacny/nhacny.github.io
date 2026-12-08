@@ -139,7 +139,7 @@
         <section class="hero">
           <div class="container hero-grid">
             <div>
-              <div class="eyebrow">${escapeHtml(DATA.site.subtitle)} · ${escapeHtml(DATA.site.author.name)}</div>
+              <div class="eyebrow">${escapeHtml(DATA.site.subtitle)}</div>
               <div class="hero-title-row">
                 <h1 class="hero-title">${escapeHtml(DATA.site.title)}</h1>
                 <span class="hero-seal-pill" title="Ấn triện Nhạc Ny">樂尼</span>
@@ -305,7 +305,7 @@
                   <small>Lời tựa</small>
                 </h3>
                 <p class="side-note">
-                  Blog cá nhân của <strong>${escapeHtml(DATA.site.author.name)}</strong>: lưu giữ sử liệu Thanh triều, edit 100% truyện sủng ngọt và tổng hợp đồng nhân Harry Potter (SevHar, VolHar, SalHar).
+                  Blog cá nhân lưu giữ sử liệu Thanh triều, edit 100% truyện sủng ngọt và tổng hợp đồng nhân Harry Potter (SevHar, VolHar, SalHar).
                 </p>
                 <a href="#/gioi-thieu" class="section-link">Đọc đầy đủ lời tựa →</a>
               </div>
@@ -390,7 +390,7 @@
             <div class="eyebrow">Mục lục tổng hợp</div>
             <h1 class="page-hero-title">Thanh Cung Sử</h1>
             <p class="page-hero-desc">
-              Toàn bộ ${totalSuThanh} bài viết về lịch sử nhà Thanh được sắp xếp gọn gàng theo 3 quyển mục lục thay cho menu thả xuống dài dòng: <em>Hậu cung</em>, <em>Tông thất</em> và <em>Kỳ nhân Bát kỳ</em>.
+              Toàn bộ ${totalSuThanh} bài viết về lịch sử nhà Thanh được sắp xếp gọn gàng theo ${DATA.catalog.suThanh.length} quyển mục lục thay cho menu thả xuống dài dòng: <em>Hậu cung</em>, <em>Tông thất</em>, <em>Kỳ nhân Bát kỳ</em> và <em>Lăng tẩm · Tản ký</em>.
             </p>
           </div>
         </section>
@@ -433,7 +433,7 @@
             <div class="eyebrow">Tủ sách cá nhân · 100% Truyện Sủng</div>
             <h1 class="page-hero-title">Truyện Edit</h1>
             <p class="page-hero-desc">
-              Những bộ truyện được Misa tự tay edit vì đam mê: không sủng ngọt thì cũng tuyệt đối không ngược. Mỗi bộ đều có mục lục chương tách biệt, rõ ràng để tiện theo dõi.
+              Những bộ truyện được chủ nhà tự tay edit vì đam mê: không sủng ngọt thì cũng tuyệt đối không ngược. Mỗi bộ đều có mục lục chương tách biệt, rõ ràng để tiện theo dõi.
             </p>
           </div>
         </section>
@@ -531,7 +531,7 @@
             <div class="eyebrow" style="color:var(--jade);">Thư viện Đồng nhân · ${totalHpFics} bộ chọn lọc</div>
             <h1 class="page-hero-title">List đồng nhân Harry Potter</h1>
             <p class="page-hero-desc">
-              Tập hợp các bộ đồng nhân Harry Potter được Misa sưu tầm và phân loại theo từng CP yêu thích (chỉ cần tiểu Har làm thụ và nhận mọi sủng ái trên thế gian).
+              Tập hợp các bộ đồng nhân Harry Potter được chủ nhà sưu tầm và phân loại theo từng CP yêu thích (chỉ cần tiểu Har làm thụ và nhận mọi sủng ái trên thế gian).
             </p>
           </div>
         </section>
@@ -572,7 +572,7 @@
             <div class="eyebrow">Lời tựa thư phòng</div>
             <h1 class="page-hero-title">Đôi lời từ chủ nhà Nhạc Ny</h1>
             <p class="page-hero-desc">
-              Góc nhỏ cá nhân của Misa — nơi lưu giữ niềm yêu thích lịch sử Thanh triều và những câu chuyện ngọt ngào.
+              Góc nhỏ cá nhân — nơi lưu giữ niềm yêu thích lịch sử Thanh triều và những câu chuyện ngọt ngào.
             </p>
           </div>
         </section>
@@ -582,7 +582,7 @@
             <div class="hero-art-frame">
               <img
                 src="${escapeHtml(DATA.site.author.avatar)}"
-                alt="Minh họa Misa"
+                alt="Minh họa Nhạc Ny"
                 referrerpolicy="no-referrer"
                 onerror="window.nhacNyImgFallback(this)"
               />
@@ -613,7 +613,7 @@
                 Ghé nhà cũ trên WordPress ↗
               </a>
               <a href="${escapeHtml(DATA.site.links.email)}" class="btn btn-secondary">
-                Liên hệ Misa qua Email
+                Liên hệ qua Email
               </a>
             </div>
           </div>
