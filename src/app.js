@@ -674,7 +674,7 @@
         </header>
 
         ${
-          post.cover
+          post.cover && !post.hideCoverInReader
             ? `
           <figure class="article-cover">
             <img
