@@ -1316,6 +1316,22 @@ main#app {
   gap: 8px;
 }
 
+.chapter-list.scrollable {
+  max-height: 430px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+.chapter-list-count {
+  font-family: var(--font-ui);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 4px;
+}
+
 .chapter-link {
   display: flex;
   align-items: center;

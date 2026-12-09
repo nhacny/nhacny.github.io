@@ -325,7 +325,7 @@
     {
       "title": "Trường Thái Tức",
       "subtitle": "Đồng nhân Thanh triều",
-      "status": "Đang cập nhật",
+      "status": "Đã dịch trọn bản Raw (27 chương)",
       "tags": [
         "Đồng nhân Thanh triều",
         "Cổ đại",
@@ -343,8 +343,112 @@
           "url": "#/post/pho-cap-kien-thuc-truong-thai-tuc"
         },
         {
-          "label": "[TTT] Chương 1: Sinh tử",
-          "url": "#/post/ttt-chuong-1"
+          "label": "Chương 1: Sinh tử",
+          "url": "#/post/ttx-chuong-1"
+        },
+        {
+          "label": "Chương 2: Đào hoa",
+          "url": "#/post/ttx-chuong-2"
+        },
+        {
+          "label": "Chương 3: Vi nan",
+          "url": "#/post/ttx-chuong-3"
+        },
+        {
+          "label": "Chương 4: Xuân tư",
+          "url": "#/post/ttx-chuong-4"
+        },
+        {
+          "label": "Chương 5: Thánh ý",
+          "url": "#/post/ttx-chuong-5"
+        },
+        {
+          "label": "Chương 6: Thử thăm dò",
+          "url": "#/post/ttx-chuong-6"
+        },
+        {
+          "label": "Chương 7: Điên cuồng (1)",
+          "url": "#/post/ttx-chuong-7"
+        },
+        {
+          "label": "Chương 8: Điên cuồng (2)",
+          "url": "#/post/ttx-chuong-8"
+        },
+        {
+          "label": "Chương 9: Ghen",
+          "url": "#/post/ttx-chuong-9"
+        },
+        {
+          "label": "Chương 10: Thương thệ",
+          "url": "#/post/ttx-chuong-10"
+        },
+        {
+          "label": "Chương 11: Thánh ân",
+          "url": "#/post/ttx-chuong-11"
+        },
+        {
+          "label": "Chương 12: Hoàng phụ",
+          "url": "#/post/ttx-chuong-12"
+        },
+        {
+          "label": "Chương 13: Vô đề",
+          "url": "#/post/ttx-chuong-13"
+        },
+        {
+          "label": "Chương 14: Dận Thì",
+          "url": "#/post/ttx-chuong-14"
+        },
+        {
+          "label": "Chương 15: Can qua",
+          "url": "#/post/ttx-chuong-15"
+        },
+        {
+          "label": "Chương 16: Hữu đễ",
+          "url": "#/post/ttx-chuong-16"
+        },
+        {
+          "label": "Chương 18: Nhàn thoại",
+          "url": "#/post/ttx-chuong-18"
+        },
+        {
+          "label": "Chương 19: Tha ma",
+          "url": "#/post/ttx-chuong-19"
+        },
+        {
+          "label": "Chương 20: Hoàng phụ",
+          "url": "#/post/ttx-chuong-20"
+        },
+        {
+          "label": "Chương 21: Ai vinh",
+          "url": "#/post/ttx-chuong-21"
+        },
+        {
+          "label": "Chương 22: Đế tâm",
+          "url": "#/post/ttx-chuong-22"
+        },
+        {
+          "label": "Chương 23: Thiên tai",
+          "url": "#/post/ttx-chuong-23"
+        },
+        {
+          "label": "Chương 24: Báo ứng",
+          "url": "#/post/ttx-chuong-24"
+        },
+        {
+          "label": "Chương 25: Đoàn viên",
+          "url": "#/post/ttx-chuong-25"
+        },
+        {
+          "label": "Chương 26: Từng là",
+          "url": "#/post/ttx-chuong-26"
+        },
+        {
+          "label": "Chương 27: Chuyện cũ",
+          "url": "#/post/ttx-chuong-27"
+        },
+        {
+          "label": "Chương 28: Ai tư",
+          "url": "#/post/ttx-chuong-28"
         }
       ]
     },

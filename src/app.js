@@ -451,7 +451,8 @@
                 <h2 class="book-title">${escapeHtml(book.title)}</h2>
                 <div class="book-sub">${escapeHtml(book.subtitle)}</div>
                 <p class="book-desc">${escapeHtml(book.description)}</p>
-                <div class="chapter-list">
+                <div class="chapter-list ${book.chapters.length > 8 ? 'scrollable' : ''}">
+                  <div class="chapter-list-count">Mục lục · ${book.chapters.length} phần</div>
                   ${book.chapters
                     .map((ch) => {
                       const isExt = !String(ch.url || '').startsWith('#/');
@@ -635,8 +636,36 @@
       `;
     }
 
-    const prevPost = idx < DATA.posts.length - 1 ? DATA.posts[idx + 1] : null;
-    const nextPost = idx > 0 ? DATA.posts[idx - 1] : null;
+    // Smart book-chapter navigation if this post belongs to a book in Truyện Edit
+    let prevLink = null;
+    let nextLink = null;
+    let prevLabel = '← Bài trước';
+    let nextLabel = 'Bài mới hơn →';
+    let parentBook = null;
+
+    for (const book of DATA.catalog.truyenEdit || []) {
+      const chIdx = (book.chapters || []).findIndex((c) => c.url === `#/post/${slug}`);
+      if (chIdx !== -1) {
+        parentBook = book;
+        prevLabel = '← Chương trước';
+        nextLabel = 'Chương sau →';
+        if (chIdx > 0) {
+          prevLink = { href: book.chapters[chIdx - 1].url, title: book.chapters[chIdx - 1].label };
+        }
+        if (chIdx < book.chapters.length - 1) {
+          nextLink = { href: book.chapters[chIdx + 1].url, title: book.chapters[chIdx + 1].label };
+        }
+        break;
+      }
+    }
+
+    if (!parentBook) {
+      const prevPost = idx < DATA.posts.length - 1 ? DATA.posts[idx + 1] : null;
+      const nextPost = idx > 0 ? DATA.posts[idx - 1] : null;
+      if (prevPost) prevLink = { href: `#/post/${prevPost.slug}`, title: prevPost.title };
+      if (nextPost) nextLink = { href: `#/post/${nextPost.slug}`, title: nextPost.title };
+    }
+
     const sectionLink = post.section === 'truyen-edit' ? '#/truyen-edit' : '#/su-thanh';
     const sectionLabel = post.section === 'truyen-edit' ? 'Truyện Edit' : 'Sử Thanh';
 
@@ -729,18 +758,18 @@
 
         <nav class="post-nav-grid" aria-label="Chuyển bài viết">
           ${
-            prevPost
-              ? `<a href="#/post/${escapeHtml(prevPost.slug)}" class="post-nav-card">
-                   <span class="post-nav-dir">← Bài trước</span>
-                   <span class="post-nav-title">${escapeHtml(prevPost.title)}</span>
+            prevLink
+              ? `<a href="${escapeHtml(prevLink.href)}" class="post-nav-card">
+                   <span class="post-nav-dir">${prevLabel}</span>
+                   <span class="post-nav-title">${escapeHtml(prevLink.title)}</span>
                  </a>`
               : `<div></div>`
           }
           ${
-            nextPost
-              ? `<a href="#/post/${escapeHtml(nextPost.slug)}" class="post-nav-card next">
-                   <span class="post-nav-dir">Bài mới hơn →</span>
-                   <span class="post-nav-title">${escapeHtml(nextPost.title)}</span>
+            nextLink
+              ? `<a href="${escapeHtml(nextLink.href)}" class="post-nav-card next">
+                   <span class="post-nav-dir">${nextLabel}</span>
+                   <span class="post-nav-title">${escapeHtml(nextLink.title)}</span>
                  </a>`
               : `<div></div>`
           }

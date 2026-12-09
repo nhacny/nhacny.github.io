@@ -36,11 +36,30 @@ function parseFrontmatter(raw) {
   const match = normalized.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   if (!match) return { data: {}, body: normalized };
   const data = {};
-  for (const line of match[1].split('\n')) {
+  const lines = match[1].split('\n');
+  let i = 0;
+  while (i < lines.length) {
+    const line = lines[i];
     const idx = line.indexOf(':');
-    if (idx === -1) continue;
+    if (idx === -1 || /^\s/.test(line)) {
+      i++;
+      continue;
+    }
     const key = line.slice(0, idx).trim();
     let val = line.slice(idx + 1).trim();
+    if (val === '>-' || val === '>' || val === '|-' || val === '|') {
+      const folded = val.startsWith('>');
+      const blockLines = [];
+      i++;
+      while (i < lines.length && (/^\s+/.test(lines[i]) || lines[i].trim() === '')) {
+        blockLines.push(lines[i].replace(/^\s{2}/, ''));
+        i++;
+      }
+      data[key] = folded
+        ? blockLines.map((l) => l.trim()).filter(Boolean).join(' ').trim()
+        : blockLines.join('\n').trim();
+      continue;
+    }
     if ((val.startsWith('"') && val.endsWith('"')) || (val.startsWith("'") && val.endsWith("'"))) {
       val = val.slice(1, -1);
     } else if (val === 'true') {
@@ -49,6 +68,7 @@ function parseFrontmatter(raw) {
       val = false;
     }
     data[key] = val;
+    i++;
   }
   return { data, body: match[2].trim() };
 }
