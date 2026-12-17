@@ -30,6 +30,21 @@
 
   /* ---------- Utilities ---------- */
 
+  // One stroke family for every UI icon: 16px grid, 1.4 stroke, square caps (matches the 回 fret).
+  const ICONS = {
+    left: 'M14 8H3M7 4 3 8l4 4',
+    right: 'M2 8h11M9 4l4 4-4 4',
+    up: 'M8 14V3M4 7l4-4 4 4',
+    ext: 'M5 11l6.5-6.5M6 4.5h5.5V10',
+  };
+  function icon(name) {
+    return `<svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="${ICONS[name]}" /></svg>`;
+  }
+  const EXT = ` <span class="ext">${icon('ext')}<span class="sr">(liên kết ngoài)</span></span>`;
+
+  const reduceMotion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
+  const scrollMode = () => (reduceMotion.matches ? 'auto' : 'smooth');
+
   function esc(str) {
     return String(str == null ? '' : str)
       .replace(/&/g, '&amp;')
@@ -146,6 +161,7 @@
     document.documentElement.setAttribute('data-theme', t.id);
     localStorage.setItem('nhacny_theme', t.id);
     themeBtn.textContent = t.label;
+    themeBtn.setAttribute('aria-label', `Màu nền: ${t.label}. Bấm để đổi`);
   }
 
   function cycleTheme() {
@@ -298,7 +314,7 @@
 
         <section class="band">
           <div class="wrap">
-            ${sectionHead('譯文', 'Truyện đang edit', '<a href="#/truyen-edit">Cả tủ truyện →</a>')}
+            ${sectionHead('譯文', 'Truyện đang edit', `<a href="#/truyen-edit">Cả tủ truyện ${icon('right')}</a>`)}
             <div class="shelf">
               ${books
                 .map((book, i) => {
@@ -323,7 +339,7 @@
 
         <div class="wrap split">
           <div class="main-col">
-            ${sectionHead('清史', 'Sử Thanh', `<a href="#/su-thanh">Mục lục đầy đủ (${totalSuThanh}) →</a>`)}
+            ${sectionHead('清史', 'Sử Thanh', `<a href="#/su-thanh">Mục lục đầy đủ (${totalSuThanh}) ${icon('right')}</a>`)}
             ${volumeTiles()}
 
             <h3 class="subhead">Bài mới đăng</h3>
@@ -341,7 +357,7 @@
             }
             <div class="post-rows">${rest.map(postRow).join('')}</div>
             <div class="btn-row">
-              <a href="#/su-thanh" class="btn">Xem cả ${totalSuThanh} bài Sử Thanh →</a>
+              <a href="#/su-thanh" class="btn">Xem cả ${totalSuThanh} bài Sử Thanh ${icon('right')}</a>
             </div>
           </div>
 
@@ -363,7 +379,7 @@
             }
 
             <section>
-              ${sectionHead('同人', 'Đồng nhân HP', `<a href="#/dong-nhan-hp">${totalHp} bộ →</a>`)}
+              ${sectionHead('同人', 'Đồng nhân HP', `<a href="#/dong-nhan-hp">${totalHp} bộ ${icon('right')}</a>`)}
               <div class="cp-list">
                 ${hpGroups
                   .map(
@@ -414,7 +430,7 @@
               <a class="post-row" href="${esc(href)}"${linkAttrs(href)}>
                 ${thumb(post || { category: vol.name, han: VOLUME_HAN[vol.id] })}
                 <span class="post-row-body">
-                  <span class="post-row-title">${esc(item.title)}${post ? '' : ' <span class="ext" title="Liên kết ngoài">↗</span>'}</span>
+                  <span class="post-row-title">${esc(item.title)}${post ? '' : EXT}</span>
                   <span class="small">${esc(item.date || '')}${post ? ` · ${post.readingMinutes} phút đọc` : ' · liên kết ngoài'}</span>
                 </span>
               </a>`;
@@ -483,7 +499,7 @@
               ${bookLinks(book)}
               <ol class="chapters">
                 ${book.chapters
-                  .map((ch) => `<li><a href="${esc(ch.url)}"${linkAttrs(ch.url)}>${esc(ch.label)}</a>${isLocal(ch.url) ? '' : ' <span class="ext">↗</span>'}</li>`)
+                  .map((ch) => `<li><a href="${esc(ch.url)}"${linkAttrs(ch.url)}>${esc(ch.label)}</a>${isLocal(ch.url) ? '' : EXT}</li>`)
                   .join('')}
               </ol>
             </div>
@@ -569,7 +585,7 @@
   function renderAbout() {
     const links = DATA.site.links || {};
     const contact = [];
-    if (links.facebook && !/facebook\.com\/?$/.test(links.facebook)) contact.push(`<a class="btn btn-sm" href="${esc(links.facebook)}" target="_blank" rel="noopener">Facebook ↗</a>`);
+    if (links.facebook && !/facebook\.com\/?$/.test(links.facebook)) contact.push(`<a class="btn btn-sm" href="${esc(links.facebook)}" target="_blank" rel="noopener">Facebook ${icon('ext')}</a>`);
     if (links.email && !/example\.com/.test(links.email)) contact.push(`<a class="btn btn-sm" href="${esc(links.email)}">Thư cho chủ nhà</a>`);
 
     return `
@@ -594,9 +610,9 @@
 
   function sizeControl() {
     return `
-      <span class="size-ctrl" aria-label="Cỡ chữ">
-        <button type="button" data-font="-1" title="Chữ nhỏ lại">A−</button>
-        <button type="button" data-font="1" title="Chữ to lên">A+</button>
+      <span class="size-ctrl" role="group" aria-label="Cỡ chữ">
+        <button type="button" data-font="-1" title="Chữ nhỏ lại" aria-label="Chữ nhỏ lại">A−</button>
+        <button type="button" data-font="1" title="Chữ to lên" aria-label="Chữ to lên">A+</button>
       </span>`;
   }
 
@@ -639,8 +655,8 @@
         <p class="margin-title"><a href="${esc(tocLink)}">${esc(book.title)}</a></p>
         <p class="small">Phần ${idx + 1} / ${book.chapters.length}</p>
         <div class="margin-nav">
-          ${prev ? `<a class="btn btn-sm" href="${esc(prev.href)}" title="${esc(prev.label)}">← Chương trước</a>` : ''}
-          ${next ? `<a class="btn btn-primary btn-sm" href="${esc(next.href)}" title="${esc(next.label)}">Chương sau →</a>` : ''}
+          ${prev ? `<a class="btn btn-sm" href="${esc(prev.href)}" title="${esc(prev.label)}">${icon('left')} Chương trước</a>` : ''}
+          ${next ? `<a class="btn btn-primary btn-sm" href="${esc(next.href)}" title="${esc(next.label)}">Chương sau ${icon('right')}</a>` : ''}
           <a class="btn btn-quiet btn-sm" href="${esc(tocLink)}">Mục lục truyện</a>
         </div>
         <p class="small margin-hint">Phím ← → để chuyển chương</p>`;
@@ -665,9 +681,9 @@
     const chapterNav = (where) =>
       chap
         ? `<nav class="chapter-nav ${where}" aria-label="Chuyển chương">
-             ${prev ? `<a href="${esc(prev.href)}" data-nav-prev title="${esc(prev.label)}">← Chương trước</a>` : '<span class="off">← Chương trước</span>'}
+             ${prev ? `<a href="${esc(prev.href)}" data-nav-prev title="${esc(prev.label)}">${icon('left')} Chương trước</a>` : `<span class="off">${icon('left')} Chương trước</span>`}
              <a href="${esc(tocLink)}">Mục lục</a>
-             ${next ? `<a href="${esc(next.href)}" data-nav-next title="${esc(next.label)}">Chương sau →</a>` : '<span class="off">Hết</span>'}
+             ${next ? `<a href="${esc(next.href)}" data-nav-next title="${esc(next.label)}">Chương sau ${icon('right')}</a>` : '<span class="off">Hết</span>'}
            </nav>`
         : '';
 
@@ -760,7 +776,7 @@
           .map(
             (h) => `
         <a href="${esc(h.href)}"${h.external ? ' target="_blank" rel="noopener"' : ''} class="search-hit" data-close-search>
-          ${esc(h.title)}${h.external ? ' <span class="ext">↗</span>' : ''}
+          ${esc(h.title)}${h.external ? EXT : ''}
           <span class="g">${esc(h.group)}</span>
         </a>`
           )
@@ -768,16 +784,38 @@
       : `<p class="empty">Không thấy gì cho “${esc(query)}”.</p>`;
   }
 
+  let searchReturnFocus = null;
+
   function openSearch() {
+    if (searchLayer.classList.contains('open')) return;
+    searchReturnFocus = document.activeElement;
     searchLayer.classList.add('open');
     searchInput.value = '';
     renderSearch('');
     setTimeout(() => searchInput.focus(), 20);
   }
 
-  function closeSearch() {
+  function closeSearch(restoreFocus) {
+    if (!searchLayer.classList.contains('open')) return;
     searchLayer.classList.remove('open');
+    if (restoreFocus !== false && searchReturnFocus && document.contains(searchReturnFocus)) searchReturnFocus.focus();
+    searchReturnFocus = null;
   }
+
+  // Keep Tab inside the open search box.
+  searchLayer.addEventListener('keydown', (e) => {
+    if (e.key !== 'Tab') return;
+    const items = [searchInput, ...searchResults.querySelectorAll('a[href]')];
+    const first = items[0];
+    const last = items[items.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
+  });
 
   /* ---------- Router ---------- */
 
@@ -875,7 +913,7 @@
     appEl.querySelectorAll('[data-scroll-to]').forEach((a) =>
       a.addEventListener('click', () => {
         const el = document.getElementById(a.dataset.scrollTo);
-        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (el) el.scrollIntoView({ behavior: scrollMode(), block: 'start' });
       })
     );
   }
@@ -892,10 +930,11 @@
   /* ---------- Global events ---------- */
 
   themeBtn.addEventListener('click', cycleTheme);
-  document.getElementById('toTopBtn').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  document.getElementById('toTopBtn').addEventListener('click', () => window.scrollTo({ top: 0, behavior: scrollMode() }));
   document.getElementById('openSearchBtn').addEventListener('click', openSearch);
   searchLayer.addEventListener('click', (e) => {
-    if (e.target === searchLayer || e.target.closest('[data-close-search]')) closeSearch();
+    if (e.target === searchLayer) closeSearch();
+    else if (e.target.closest('[data-close-search]')) closeSearch(false);
   });
   searchInput.addEventListener('input', (e) => renderSearch(e.target.value));
   searchInput.addEventListener('keydown', (e) => {
@@ -928,6 +967,14 @@
     state.hpQuery = '';
     state.hpPairing = 'all';
     renderRoute(false);
+    // Move focus to the new page so keyboard and screen-reader users start at its content.
+    if (!searchLayer.classList.contains('open')) appEl.focus({ preventScroll: true });
+  });
+
+  document.getElementById('skipLink').addEventListener('click', (e) => {
+    e.preventDefault();
+    appEl.focus();
+    appEl.scrollIntoView();
   });
   // Locked header: compact once the page scrolls; keep sticky columns below it.
   const masthead = document.querySelector('.masthead');

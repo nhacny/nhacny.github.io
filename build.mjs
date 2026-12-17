@@ -330,7 +330,13 @@ function build() {
     return { ...rest, body: file };
   });
   const payload = JSON.stringify({ site, catalog, posts: meta, buildVer }).replace(/<\/script>/gi, '<\\/script>');
+  // Han webfonts are subset to the characters the chrome actually renders.
+  const hanSources = [path.join(SRC_DIR, 'app.js'), path.join(SRC_DIR, 'template.html'), path.join(SRC_DIR, 'styles.css')]
+    .map((f) => fs.readFileSync(f, 'utf8'))
+    .join('') + JSON.stringify(site) + JSON.stringify(catalog);
+  const hanText = [...new Set(hanSources.match(/[\u3400-\u9fff\uf900-\ufaff]/g) || [])].sort().join('');
   const finalHtml = template
+    .replace('__HAN_TEXT__', encodeURIComponent(hanText))
     .replace('./styles.css', `./styles.css?v=${buildVer}`)
     .replace('./app.js', `./app.js?v=${buildVer}`)
     .replace('/* __NHAC_NY_DATA__ */', `window.__NHAC_NY_DATA__ = ${payload};`);

@@ -11,6 +11,7 @@
   --serif: 'Literata', 'Noto Serif', Georgia, serif;
   --han: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
   --kai: 'LXGW WenKai TC', 'Kaiti TC', 'KaiTi', var(--han);
+  --lozenge: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' fill='none' stroke='black' stroke-width='1.2'%3E%3Cpath d='M5 .9 9.1 5 5 9.1.9 5Z'/%3E%3C/svg%3E");
   --fret: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='12' fill='none' stroke='black' stroke-width='1.2'%3E%3Cpath d='M0 11.4H16M12.5 11.4V1.6H3.5V8.4H9.5V4.6H6.5'/%3E%3C/svg%3E");
 }
 
@@ -131,6 +132,31 @@ button {
   outline-offset: 2px;
 }
 
+main:focus-visible {
+  outline: none;
+}
+
+/* Skip link: hidden until a keyboard user tabs onto it */
+.skip {
+  position: fixed;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 50;
+  padding: 0.6rem 1rem;
+  background: var(--accent);
+  color: var(--seal-ink);
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+
+.skip:focus {
+  transform: none;
+}
+
+.skip:hover {
+  color: var(--seal-ink);
+}
+
 .wrap {
   max-width: var(--wide);
   margin: 0 auto;
@@ -151,6 +177,32 @@ main {
 .ext {
   color: var(--faint);
   font-size: 0.8em;
+}
+
+/* UI icons: inline SVG, stroke follows the text colour */
+.ico {
+  width: 0.95em;
+  height: 0.95em;
+  flex: none;
+  vertical-align: -0.12em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+  stroke-linecap: square;
+}
+
+.ext .ico {
+  width: 0.8em;
+  height: 0.8em;
+}
+
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 .empty {
@@ -201,7 +253,6 @@ main {
   gap: 0.5rem 2rem;
   padding-top: 1.1rem;
   padding-bottom: 0.8rem;
-  transition: padding 0.2s;
 }
 
 .is-stuck .masthead-inner {
@@ -209,19 +260,19 @@ main {
   padding-bottom: 0.45rem;
 }
 
+/* The compact header scales with transform only, so no frame re-runs layout. */
 .masthead .seal,
 .masthead .wordmark-text {
-  transition: width 0.2s, height 0.2s, font-size 0.2s;
+  transform-origin: left center;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .is-stuck .masthead .seal {
-  width: 2.15rem;
-  height: 2.15rem;
-  font-size: 0.8rem;
+  transform: rotate(-3deg) scale(0.8);
 }
 
 .is-stuck .masthead .wordmark-text {
-  font-size: 1.3rem;
+  transform: scale(0.84);
 }
 
 .is-stuck .masthead .wordmark-sub {
@@ -668,18 +719,26 @@ a.panel:hover {
 
 .aside-note ul {
   margin: 0;
-  padding-left: 1.1rem;
+  padding-left: 0;
+  list-style: none;
 }
 
 .aside-note li {
-  padding: 0.2rem 0;
+  position: relative;
+  padding: 0.2rem 0 0.2rem 1.1rem;
   line-height: 1.45;
 }
 
-.aside-note li::marker {
-  content: '◇  ';
-  color: var(--accent);
-  font-size: 0.7em;
+.aside-note li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 0.5rem;
+  height: 0.5rem;
+  background: var(--accent);
+  -webkit-mask: var(--lozenge) center / contain no-repeat;
+  mask: var(--lozenge) center / contain no-repeat;
 }
 
 .aside-note a {
@@ -1855,11 +1914,15 @@ figcaption {
 }
 
 .prose hr::after {
-  content: '◇   ◇   ◇';
-  white-space: pre;
-  color: var(--accent);
+  content: '';
+  display: block;
+  width: 3.6rem;
+  height: 0.6rem;
+  margin: 0 auto;
+  background: var(--accent);
   opacity: 0.55;
-  font-size: 0.7em;
+  -webkit-mask: var(--lozenge) center / 0.6rem 0.6rem space;
+  mask: var(--lozenge) center / 0.6rem 0.6rem space;
 }
 
 /* ---------- Search ---------- */
@@ -2111,6 +2174,51 @@ figcaption {
 
   .reader {
     padding-top: 2rem;
+  }
+}
+
+/* Reduced motion: state changes still happen, they just don't travel. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .masthead .seal,
+  .masthead .wordmark-text,
+  .masthead {
+    transition: none;
+  }
+}
+
+/* Touch screens: every control gets a finger-sized hit area (>= 44px)
+   without changing how it looks. */
+@media (pointer: coarse) {
+  .tool {
+    min-height: 2.75rem;
+    padding: 0 0.35rem;
+    margin: 0 -0.35rem;
+  }
+
+  .tools {
+    gap: 0.6rem;
+  }
+
+  .nav a,
+  .colophon-nav a,
+  .chapter-nav a,
+  .chapter-nav .off {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+  }
+
+  .size-ctrl {
+    gap: 0.5rem;
+  }
+
+  .size-ctrl button {
+    min-width: 2.75rem;
+    min-height: 2.75rem;
   }
 }
 

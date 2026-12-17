@@ -15,10 +15,13 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400;1,7..72,500&family=Noto+Serif+SC:wght@400;600;700&family=LXGW+WenKai+TC&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400;1,7..72,500&display=swap" rel="stylesheet" />
+  <!-- Han faces: only the glyphs the site chrome uses (filled in by build.mjs) -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=LXGW+WenKai+TC&display=swap&text=__HAN_TEXT__" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
+  <a class="skip" href="#app" id="skipLink">Bỏ qua đến nội dung</a>
   <div class="progress" id="readingProgress" aria-hidden="true"></div>
 
   <header class="masthead">
@@ -41,7 +44,7 @@
     <div class="huiwen" aria-hidden="true"></div>
   </header>
 
-  <main id="app" tabindex="-1"></main>
+  <main id="app" tabindex="-1" aria-label="Nội dung"></main>
 
   <footer class="colophon">
     <div class="huiwen" aria-hidden="true"></div>
@@ -60,15 +63,15 @@
         <a href="#/gioi-thieu">Lời tựa</a>
       </nav>
       <div class="colophon-end">
-        <button type="button" class="btn btn-sm" id="toTopBtn">Lên đầu trang ↑</button>
+        <button type="button" class="btn btn-sm" id="toTopBtn">Lên đầu trang <svg class="ico" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 14V3M4 7l4-4 4 4" /></svg></button>
       </div>
     </div>
   </footer>
 
   <div class="search-layer" id="searchModal" role="dialog" aria-modal="true" aria-label="Tìm bài">
     <div class="search-box">
-      <input type="search" id="globalSearchInput" placeholder="Gõ tên bài, tên truyện, tên nhân vật…" autocomplete="off" />
-      <div class="search-results" id="globalSearchResults"></div>
+      <input type="search" id="globalSearchInput" aria-label="Tìm bài, truyện, nhân vật" aria-controls="globalSearchResults" placeholder="Gõ tên bài, tên truyện, tên nhân vật…" autocomplete="off" />
+      <div class="search-results" id="globalSearchResults" aria-live="polite"></div>
     </div>
   </div>
 
