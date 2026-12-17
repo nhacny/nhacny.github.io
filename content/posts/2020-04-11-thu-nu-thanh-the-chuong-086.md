@@ -90,7 +90,7 @@ Triệu Tình Lam thực sự sợ hãi, kiếp trước nàng tận mắt thấ
 
 Nguyệt Minh không hiểu, tiểu thư nhà nàng mới bao lớn mà đã có thể nói ra những lời như vậy, nhưng tiểu thư nói không sai, đối với người sống, phải nhìn những người khác lần lượt chết đi chính là một loại thống khổ, nỗi khổ này nàng đã từng tận mắt thấy qua, quả thật là không thể chịu nổi.
 
-“Nguyệt Hoa, vậy ngươi bồi tiểu thư ra ngoài đi.” Nguyệt Minh nói xong lại nói sang chuyện khác: “Nếu ngươi cảm thấy mình ngươi không bảo vệ nổi tiểu thư thì ta sẽ đi cùng ngươi.” Ziendan
+“Nguyệt Hoa, vậy ngươi bồi tiểu thư ra ngoài đi.” Nguyệt Minh nói xong lại nói sang chuyện khác: “Nếu ngươi cảm thấy mình ngươi không bảo vệ nổi tiểu thư thì ta sẽ đi cùng ngươi.”
 
 Triệu Tình Lam không hiểu vì sao đột nhiên Nguyệt Minh lại thay đổi thái độ, nhưng nếu có thể ra ngoài là tốt rồi, về phần vì sao thì nàng không quan tâm, mỗi người đều có lý do của riêng mình, không cần thiết phải làm rõ.
 

@@ -52,7 +52,7 @@ Chỉ có Triệu Tĩnh Nguyên, mới cảm thấy đại khái ngày thường
 
 “Để thế tử che cười rồi, là ta quản giáo không nghiêm, gia môn bất hạnh mới có nữ nhi như vậy!” Trên mặt Triệu Tĩnh Nguyên khó có dịp xuất hiện thần sắc xấu hổ như vậy.
 
-“Triệu đại nhân cũng không phải là gia môn bất hạnh, nếu không cũng không nháo thành chuyện ồn ào như vậy, có điều nói, nữ nhiw của Triệu đại nhân cũng để bản thế tử có thêm kiến thức. Có câu, đồng căn sinh, tương tiên hà thái cấp (1). Dù thế nào cũng là nữ nhi Triệu gia, nhưng lại có thể bôi nhọ tỷ tỷ như vậy. Đừng nói không có chuyện gì, coi như là có làm muội muội cũng chỉ có đạo lý hạ thấp xuống, làm gì có đạo lý ở trước mặt người khác nói như vậy?” Ninh Mặc Hiên nói chuyện không chịu giữ lại một chút mặt mũi nào, mấy câu nói, khiến Triệu Tình Nguyên thẹn thùng đỏ mặt.
+“Triệu đại nhân cũng không phải là gia môn bất hạnh, nếu không cũng không nháo thành chuyện ồn ào như vậy, có điều nói, nữ nhi của Triệu đại nhân cũng để bản thế tử có thêm kiến thức. Có câu, đồng căn sinh, tương tiên hà thái cấp (1). Dù thế nào cũng là nữ nhi Triệu gia, nhưng lại có thể bôi nhọ tỷ tỷ như vậy. Đừng nói không có chuyện gì, coi như là có làm muội muội cũng chỉ có đạo lý hạ thấp xuống, làm gì có đạo lý ở trước mặt người khác nói như vậy?” Ninh Mặc Hiên nói chuyện không chịu giữ lại một chút mặt mũi nào, mấy câu nói, khiến Triệu Tình Nguyên thẹn thùng đỏ mặt.
 
 (1)Thất bộ thi của Tào Thực:
 

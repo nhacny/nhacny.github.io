@@ -94,7 +94,7 @@ Thúy Vũ vô cùng tin tưởng Ninh Mặc Hiên, nàng tin Ninh thế tử có
 
 Triệu Tình Lam hiểu rõ, suy nghĩ trong lòng Thúy Vũ chẳng phải cũng là suy nghĩ của nàng sao? Nha đầu này e rằng còn nặng tình hơn so với nàng, chẳng qua là không dám mộng tưởng, huống chi Thúy Vũ còn là thiếp thân nha hoàn của nàng, nên lại càng không thể.
 
-Nghĩ tới những thứ này, Triệu Tình Lam không khỏi cảm thấy khổ sở trong lòng. Nhưng khổ thì sao? Có một số việc vận mệnh đã an bài. Thôi, nàng cũng không nghĩ nhiều nữa, cứ vậy đi, cứ để cho huynh ấy là đại ca của nàng cũng tốt. Ziendan
+Nghĩ tới những thứ này, Triệu Tình Lam không khỏi cảm thấy khổ sở trong lòng. Nhưng khổ thì sao? Có một số việc vận mệnh đã an bài. Thôi, nàng cũng không nghĩ nhiều nữa, cứ vậy đi, cứ để cho huynh ấy là đại ca của nàng cũng tốt.
 
 “Hôm nay ta không có ở đây, trong phủ có chuyện gì không?” Triệu Tình Lam chuyển đề tài nói.
 
@@ -182,7 +182,7 @@ Trương thị và Liễu thị bởi vì thân phận di nương nên không đ
 
 “Lão thái quân.” Chợt có âm thanh truyền đến, phá vỡ an tĩnh đang có.
 
-Mọi người định thần nhìn lại, không phải ai xa lạ, chính là Nguyên di nương, nàng vừa khóc vừa đi vào, khiến cho mọi người không hiểu chuyện gì đang xảy ra. Ziendan Lẽ ra trong cái nhà này ai cũng có thể khóc, chỉ nàng là không có khả năng mới đúng, từ khi vào cửa đến nay, mặc dù mới chỉ một tháng nhưng mọi người đều biết, tối nào lão gia cũng đến phòng nàng. Hiện giờ nàng chính là người được sủng ái nhất, ngay cả Vân di nương cũng không so nổi. Một người như vậy lại khóc lóc thảm thiết, vậy người khác phải sống sao? Mà lúc này nàng khóc như vậy là vì sao?
+Mọi người định thần nhìn lại, không phải ai xa lạ, chính là Nguyên di nương, nàng vừa khóc vừa đi vào, khiến cho mọi người không hiểu chuyện gì đang xảy ra. Lẽ ra trong cái nhà này ai cũng có thể khóc, chỉ nàng là không có khả năng mới đúng, từ khi vào cửa đến nay, mặc dù mới chỉ một tháng nhưng mọi người đều biết, tối nào lão gia cũng đến phòng nàng. Hiện giờ nàng chính là người được sủng ái nhất, ngay cả Vân di nương cũng không so nổi. Một người như vậy lại khóc lóc thảm thiết, vậy người khác phải sống sao? Mà lúc này nàng khóc như vậy là vì sao?
 
 “Dù sao cũng đã là di nương rồi, không phải là nha đầu nữa, khóc lóc như vậy là muốn để người khác chê cười sao?” Chu thị không vui, ngẩng đầu nói với Xảo Nguyên.
 

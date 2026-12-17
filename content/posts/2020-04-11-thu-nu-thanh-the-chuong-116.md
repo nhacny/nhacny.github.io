@@ -44,7 +44,7 @@ Ninh lão phu nhân nói vậy khiếm tâm Triệu Tình Lam cũng lộp bộp 
 
 “Một thời gian trước cũng là có người đến hỏi, gia thế nhân phẩm đều rất tốt, cho nên cũng đã định ra rồi, của Dung nhi là trưởng tử Văn gia ở Hàn lâm viện, còn của Bình nhi là nhị công tử nhà Ngự sử Giám sát viện.” Sầm mẫu cũng đoán trước, Ninh lão phu nhân hỏi vậy không phải là không có nguyên nhân, đúng ra lúc này thế tử phủ Ninh Quốc công cũng đã đến tuổi thành thân rồi, chắc là Ninh lão phu nhân muốn chọn một hài tử trong đám hậu bối nhà bà.
 
-Có điều Dung nhi, Bình nhi đều đã có người, bốn đứa còn lại thì quá nhỏ, chỉ có Triệu Tình Lam và Tô Diễm Hồng là tuổi tác vừa hợp, tiếc là Ninh gia chưa chắc đã để ý. Ziendan Nếu là trước kia thì Lam nhi còn có thể xứng với Ninh gia, nhưng giờ không so được với trước. Về phần Diễm Hồng, chỉ e Ninh ra còn không thèm để vào mắt, mặc dù xuất thân cũng tính là được, nhưng so với Ninh gia thì vẫn là có chút thấp kém, huống chi bản thân Diễm Hồng cũng không tốt lắm.
+Có điều Dung nhi, Bình nhi đều đã có người, bốn đứa còn lại thì quá nhỏ, chỉ có Triệu Tình Lam và Tô Diễm Hồng là tuổi tác vừa hợp, tiếc là Ninh gia chưa chắc đã để ý. Nếu là trước kia thì Lam nhi còn có thể xứng với Ninh gia, nhưng giờ không so được với trước. Về phần Diễm Hồng, chỉ e Ninh ra còn không thèm để vào mắt, mặc dù xuất thân cũng tính là được, nhưng so với Ninh gia thì vẫn là có chút thấp kém, huống chi bản thân Diễm Hồng cũng không tốt lắm.
 
 Ninh lão phu nhân thấy Sầm mẫu nói vậy có chút thất vọng, sao hài tử bà nhìn trúng lại bị người khác nhanh chân đến trước rồi, nếu sớm đi cầu thân thì có lẽ Sầm gia cũng không cự tuyệt, hai công nương này, dù là người nào cũng xứng với Mặc Hiên nhà bà.
 

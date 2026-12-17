@@ -46,7 +46,7 @@ Mọi người nghe vậy đâu dám nói không, đều vội vàng đồng ý.
 
 “Các ngươi về phòng mình đi.” Triệu Tĩnh Nguyên nhìn cũng cảm thấy mệt mỏi, cho nên nói với hai nữ nhi.
 
-“Phụ thân, nữ nhi còn có một câu, không biết có nên nói hay không?” Triệu Tình Lam suy nghĩ một chút rồi lại nhìn về phía phụ thân nàng nói. Ziendan
+“Phụ thân, nữ nhi còn có một câu, không biết có nên nói hay không?” Triệu Tình Lam suy nghĩ một chút rồi lại nhìn về phía phụ thân nàng nói.
 
 “Ngươi nói đi.” Mặc dù rất chán ghét Triệu Tình Lam, nhưng Triệu Tĩnh Nguyên cũng nguyện ý nghe nữ nhi này nói, mấy ngày nay nàng cũng không khiến cho hắn cảm thấy vui vẻ gì, nhưng cũng không có làm điều gì sai, lời nói ra đều có chút đạo lý. Giờ cái nhà này đã khốn đốn đến vậy nhưng biết đâu vẫn còn có cái có giá trị.
 

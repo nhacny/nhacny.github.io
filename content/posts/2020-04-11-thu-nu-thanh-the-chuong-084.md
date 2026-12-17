@@ -250,7 +250,7 @@ Triệu Tình Lam vuốt vuốt mái tóc Triệu Tình Mân, hài tử này cũ
 
 “Nha đầu này, lúc này rồi mà muội còn chạy đi đâu.” Triệu Tình Lam vốn sai Hồng Linh ra ngoài thám thính tin tức, nhưng vì Triệu Tình Mân đang ở đây nên Triệu Tình Lam không muốn để cho nàng biết, vội vàng nói với Hồng Linh.
 
-Hồng Linh vừa vào cửa đã thấy Triệu Tình Mân đang ngồi ăn điểm tâm, hiểu ý tiểu thư nên cười nói: “Lục tiểu thư cũng đang ở đây ạ. Nô tỳ gặp qua Lục tiểu thư.” Ziendan
+Hồng Linh vừa vào cửa đã thấy Triệu Tình Mân đang ngồi ăn điểm tâm, hiểu ý tiểu thư nên cười nói: “Lục tiểu thư cũng đang ở đây ạ. Nô tỳ gặp qua Lục tiểu thư.”
 
 “Miễn, đâu cần nhiều quy củ vậy.” Triệu Tình Mân cười, phất tay một cái rồi nói.
 

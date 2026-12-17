@@ -104,11 +104,11 @@ Nhìn Lưu thị và Lan thị như vậy, hai người Trơng di nương và Li
 
 “Tiểu thư, chúng nô tỳ đã tìm khắp nơi rồi, đều không thấy.” Lại qua thêm nửa canh giờ lật lật bới bới, mặc dù lúc này Lan thị và Lưu thị vẫn chưa cảm thấy đủ, nhưng không thể không đi tới trước mặt Triệu Tình Lam nói.
 
-Theo ý của Lan thị, nàng chỉ hận không thể lcuj tung mọi thứ, làm hư vỡ đồ gì đó trong phòng Vân Tụ mới thôi, nhưng nàng sợ nếu làm quá mức lại thành không ổn. Đến lúc đó tiểu yêu tinh Vân Tụ này lại chạy đến chỗ lão gia khóc lóc này nọ, thành ra nàng là hạ nhân mà lại dám khi dễ di nương.
+Theo ý của Lan thị, nàng chỉ hận không thể lục tung mọi thứ, làm hư vỡ đồ gì đó trong phòng Vân Tụ mới thôi, nhưng nàng sợ nếu làm quá mức lại thành không ổn. Đến lúc đó tiểu yêu tinh Vân Tụ này lại chạy đến chỗ lão gia khóc lóc này nọ, thành ra nàng là hạ nhân mà lại dám khi dễ di nương.
 
 “Đã vậy, cứ dựa theo những gì trước đã nói, phòng của nha đầu Nguyệt Vũ cũng đừng bỏ qua, nói không chừng nha đầu này thấy hơi tiền nên nổi lòng tham, tự mình lấy rồi lại vu hãm Thái Hà.” Triệu Tình Lam vừa nói vừa dẫn đầu đi khỏi căn phòng đang rối tinh rối mù của Vân Tụ.
 
-Là một di nương nhưng đồ đạc trong phòng của Vân Tụ quả thật không tệ, so với Trương di nương và Liễu di nương thì tốt hơn không biết bao nhiêu lần, xem chừng mấy năm làm hoa khôi của Thúy Hồng Lâu cũng không phải là để cho có, của cải cũng thu được không ít. Ziendan Thời gian trước phụ thân mê luyến nàng ta e là cũng móc ra không ít đồ tốt đi. May là lão thái quân không có tới, nếu không, nhìn thấy những đồ này còn không phải bị chọc tức chết sao?
+Là một di nương nhưng đồ đạc trong phòng của Vân Tụ quả thật không tệ, so với Trương di nương và Liễu di nương thì tốt hơn không biết bao nhiêu lần, xem chừng mấy năm làm hoa khôi của Thúy Hồng Lâu cũng không phải là để cho có, của cải cũng thu được không ít. Thời gian trước phụ thân mê luyến nàng ta e là cũng móc ra không ít đồ tốt đi. May là lão thái quân không có tới, nếu không, nhìn thấy những đồ này còn không phải bị chọc tức chết sao?
 
 “Dạ!” Lan thị và Lưu thị vừa nói vừa đẩy cửa phòng Nguyệt Vũ.
 

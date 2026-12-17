@@ -38,7 +38,7 @@ Theo quy củ, một khi nữ nhân đã rời đi, thì cho dù là nữ nhi ru
 
 “Nô tỳ đã biết.” Lan thị vội vàng gất đầu, nói: “Lão thái quân vào trước đi, nô tỳ đi chuẩn bị đồ ăn.”
 
-“Chuẩn bị tốt chút, không thể để cho nàng ta coi thường chúng ta được. Mặc dù hiện giờ chúng ta phải ở đây, nhưng cũng không thể cách biệt quá nhiều so với trước được.” Ziendan Lúc này Chu thị vẫn muốn cố chống đỡ chút thể diện cho Sầm Mộ Vân xem.
+“Chuẩn bị tốt chút, không thể để cho nàng ta coi thường chúng ta được. Mặc dù hiện giờ chúng ta phải ở đây, nhưng cũng không thể cách biệt quá nhiều so với trước được.” Lúc này Chu thị vẫn muốn cố chống đỡ chút thể diện cho Sầm Mộ Vân xem.
 
 Không bao lâu sau Sầm Mộ Vân đã dùng xong bữa trưa, bà làm như vô ý tỏ ra mình có chút mệt mỏi, Tinh Quang thấy vậy hiểu ý, vội vàng nói: “Mấy ngày nay vì muốn mau mau tới gặp Lam tiểu thư thật khiến phu nhân mệt mỏi mà, người cũng thật vất vả, mỗi ngày chỉ được ngủ không đến ba canh giờ, sáng nay trời còn chưa sáng đã lên đường, dù sao hiện giờ tiểu thư cũng ở trong miếu không về được, phu nhân nên nghỉ ngơi một chút mới đúng.”
 

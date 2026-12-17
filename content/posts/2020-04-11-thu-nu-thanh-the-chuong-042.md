@@ -48,7 +48,7 @@ Trước kia có như thế nào cũng không sao, nhưng hiện tại không th
 
 “Rất tốt, mấy người các ngươi yêu thương Lam nhi như vậy khiến ta cảm thấy rất vui mừng.” Sầm mẫu thỏa mãn gật đầu.
 
-Sầm Mộ Vân thấy mấy vị tẩu tử coi trọng nữ nhi nàng như vậy sao có thể không cảm kích. Xem ra nhà mẹ đẻ quả thật đối xử với nàng rất tốt, bây giờ nàng đã hết hy vọng với người Triệu gia rồi, sau này chỉ có thể dựa vào nhà mẹ đẻ thôi. Ziendan
+Sầm Mộ Vân thấy mấy vị tẩu tử coi trọng nữ nhi nàng như vậy sao có thể không cảm kích. Xem ra nhà mẹ đẻ quả thật đối xử với nàng rất tốt, bây giờ nàng đã hết hy vọng với người Triệu gia rồi, sau này chỉ có thể dựa vào nhà mẹ đẻ thôi.
 
 Sớm đã có nha đầu bên cạnh Sầm mẫu đưa Triệu Tình Lam đi xuống rửa mặt, sau đó lại để cho các vị tiểu thư đưa nàng ra ngoài tâm sự.
 

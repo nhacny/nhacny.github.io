@@ -70,7 +70,7 @@ Dưới sự chăm sóc tỉ mỉ của mấy người, cuối cùng bệnh tìn
 
 “Tiểu thư, sao ngài lại nói vậy, chăm sóc tiểu thư chẳng phải là việc chúng ta nên làm sao?” Thúy Vũ cười nói: “Huống hồ mấy ngày nay người vất vả nhất là Ninh thế tử và Nguyệt Hoa đó.”
 
-“Ta không vất vả, người vất vả là Ninh thế tử, ban ngày Ninh thế tử phải đi chăm sóc bệnh nhân khác, tối đến còn tự mình chăm sóc tiểu thư, tiểu thư có được người che chở như vậy, chúng ta cũng an tâm.” Nguyệt Hoa mỉm cười nói. Ziendan
+“Ta không vất vả, người vất vả là Ninh thế tử, ban ngày Ninh thế tử phải đi chăm sóc bệnh nhân khác, tối đến còn tự mình chăm sóc tiểu thư, tiểu thư có được người che chở như vậy, chúng ta cũng an tâm.” Nguyệt Hoa mỉm cười nói.
 
 Triệu Tình Lam thấy Nguyệt Hoa cười cảm thấy có chút khó tin, bình thường Nguyệt Hoa đều lạnh nhạt, cơ hồ chưa bao giờ thấy nàng cười, hôm nay tự nhiên lại cười, thật là hiếm có mà.
 

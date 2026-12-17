@@ -42,7 +42,7 @@ Nguyệt Minh cũng không khách khí, nhận lấy chén trà trong tay Triệ
 
 Ngày thường Nguyệt Minh cũng coi là người tiếc chữ như vàng, hôm nay lại nói một hơi nhiều như vậy, huống hồ lại là chuyện có chút không thực tế, này quả thật là chuyện ngàn năm khó gặp, khiến tất cả mọi người đều ngạc nhiên.
 
-Hồng Linh nhanh miệng, cười hỏi: “Chỉ là không biết tại sao Nguyệt Minh tỷ tỷ lại chạy đua với xe ngựa vậy? ZiendanChẳng lẽ phu nhân đã trở lại? Nhưng dù có vậy thì tỷ tỷ cũng không cần chạy đua với xe ngựa của phu nhân nha, dù trở lại có muộn chút cũng không sao cả.”
+Hồng Linh nhanh miệng, cười hỏi: “Chỉ là không biết tại sao Nguyệt Minh tỷ tỷ lại chạy đua với xe ngựa vậy? Chẳng lẽ phu nhân đã trở lại? Nhưng dù có vậy thì tỷ tỷ cũng không cần chạy đua với xe ngựa của phu nhân nha, dù trở lại có muộn chút cũng không sao cả.”
 
 “Không phải là xe ngựa của phu nhân, là xe ngựa của Triệu gia đến đón tiểu thư. Ta đoán phu nhân cũng không muốn tiểu thư theo bọn họ trở về, nên vượt trước báo tin, tránh cho họ tới, tiểu thư phải đi theo.” Thì ra là sau khi Sầm Mộ Vân đi, Triệu Tình Lam vẫn luôn cảm thấy không an lòng, sợ mẫu thân đến Triệu gia phải chịu thua thiệt, vậy nên để cho Nguyệt Minh đi theo. Có điều Nguyệt Minh không có quang minh chính đại đi vào từ cửa chính mà là trèo tường hậu viện đi vào, vậy nên người Triệu gia không biết còn có một người như vậy đi theo Sầm Mộ Vân.
 

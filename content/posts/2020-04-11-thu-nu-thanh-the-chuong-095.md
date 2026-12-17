@@ -72,7 +72,7 @@ Lúc này Nguyệt Hoa vẫn lạnh lùng quan sát những người trong việ
 
 “Vậy ngươi nói chúng ta phải làm sao bây giờ hả Nguyệt Hoa?” Thúy Vũ thấy Nguyệt Hoa nói vậy, không biết phải làm sao cả.
 
-Hai người đang nói chuyện thì nghe thấy trong sân truyền đến tiếng bốp, tiếp đó là tiếng kêu thảm thiết của Hồng Linh. Hai người vội vàng quay đầu lại nhìn, thấy Hồng Linh đang bị đặt trên ghế chịu hình vô cùng khổ sở, Thúy Vũ và Hồng Linh vốn lớn lên bên nhau, giờ nhìn thấy không nhịn nổi đau lòng, nhưng bản thân nàng cũng chỉ là nha hoàn, còn có thể làm sao đây? Ziendan
+Hai người đang nói chuyện thì nghe thấy trong sân truyền đến tiếng bốp, tiếp đó là tiếng kêu thảm thiết của Hồng Linh. Hai người vội vàng quay đầu lại nhìn, thấy Hồng Linh đang bị đặt trên ghế chịu hình vô cùng khổ sở, Thúy Vũ và Hồng Linh vốn lớn lên bên nhau, giờ nhìn thấy không nhịn nổi đau lòng, nhưng bản thân nàng cũng chỉ là nha hoàn, còn có thể làm sao đây?
 
 Cũng may chỉ là năm hèo, chẳng mấy chốc đã đánh xong, Thúy Vũ vội vàng chạy tới đỡ Hồng Linh, để nàng đứng dựa vào mình.
 

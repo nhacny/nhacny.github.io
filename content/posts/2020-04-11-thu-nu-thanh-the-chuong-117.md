@@ -46,7 +46,7 @@ Mới ra tới bên ngoài đã ngửi thấy từng đợt hương mai truyền
 
 Bên này bảy tám người mang theo nha đầu của mình, trùng trùng điệp điệp cũng tới mười mấy người, dọc theo đường đi cười cười nói nói tiến về phía vườn mai. Còn chưa vào vườn, từ xa đã ngửi được một trận thơm ngát, quanh quẩn như có như không, chỉ nhàn nhạt như muốn gọi người đến gần, càng gần lại càng thấm tận đáy lòng.
 
-Chờ đến trước mặt liền thấy rõ cả vườn mai đỏ nở rộ từng chùm, giống như những ngọn lửa cháy giữa đất trời. Ziendan Những bông tuyết phất phơ trong gió thỉnh thoảng lại vương trên cánh hoa, lấp lánh trong suốt, cùng với nhụy hoa như hoàng ngọc, cánh hoa tựa bảo thạch, hợp lại với nhau càng thêm đẹp vô cùng, vừa thanh lệ lại kiên cường, không biết là tuyết tôn mai hay là mai nâng tuyết, thực giống câu “Nước soi nghiêng bóng mai gầy. Dưới trăng hương nhẹ thoảng bay trong chiều.” Như tiên cảnh vậy!
+Chờ đến trước mặt liền thấy rõ cả vườn mai đỏ nở rộ từng chùm, giống như những ngọn lửa cháy giữa đất trời. Những bông tuyết phất phơ trong gió thỉnh thoảng lại vương trên cánh hoa, lấp lánh trong suốt, cùng với nhụy hoa như hoàng ngọc, cánh hoa tựa bảo thạch, hợp lại với nhau càng thêm đẹp vô cùng, vừa thanh lệ lại kiên cường, không biết là tuyết tôn mai hay là mai nâng tuyết, thực giống câu “Nước soi nghiêng bóng mai gầy. Dưới trăng hương nhẹ thoảng bay trong chiều.” Như tiên cảnh vậy!
 
 Triệu Tình Lam chỉ cảm thấy mát lạnh, hương mai như muốn khiến cốt tủy cũng hóa băng thanh ngọc khiết, nàng không kìm được, lại gần, hít sâu một hơi.
 

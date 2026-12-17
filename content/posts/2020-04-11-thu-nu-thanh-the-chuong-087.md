@@ -104,7 +104,7 @@ Hiện tại ngàn dặm xa cách, thứ để tưởng niệm mẫu thân cũng
 
 “Ừ, có phải cái này không?” Ninh Mặc Hiên lấy chiếc hà bao trong tay tên trộm đưa cho Triệu Tình Lam rồi nói: “Nếu là đồ quan trọng, nàng nên cất kỹ.”
 
-“Ta biết rồi, về sau sẽ cất cẩn thận, không mang theo bên mình.” Sau khi Triệu Tình Lam nhận lại được hà bao của mình lập tức giữ chặt trước ngực, bộ dáng như có được vật quý. Cảm giác mất mà tìm lại được quả thực vô cùng tốt, nếu là mất thật, chắc nàng ân hận chết mất. Ziendan
+“Ta biết rồi, về sau sẽ cất cẩn thận, không mang theo bên mình.” Sau khi Triệu Tình Lam nhận lại được hà bao của mình lập tức giữ chặt trước ngực, bộ dáng như có được vật quý. Cảm giác mất mà tìm lại được quả thực vô cùng tốt, nếu là mất thật, chắc nàng ân hận chết mất.
 
 “Tên trộm này, không ngờ lại dám ra tay ngay giữa ban ngày ban mặt.” Nguyệt Hoa như bị chọc tức, tóm lấy tên trộm trong tay Ninh Mặc Hiên nói.
 
