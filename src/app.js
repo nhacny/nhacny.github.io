@@ -105,6 +105,25 @@
   const hpGroups = DATA.catalog.hpFanfics || [];
   const postBySlug = new Map(posts.map((p) => [p.slug, p]));
 
+  // Post bodies are separate files (dist/p/*.json), fetched on first open.
+  const bodyRequests = new Map();
+  function loadPostBody(post) {
+    if (!bodyRequests.has(post.slug)) {
+      const req = fetch(`./p/${encodeURIComponent(post.body)}.json?v=${DATA.buildVer || ''}`)
+        .then((r) => {
+          if (!r.ok) throw new Error(`HTTP ${r.status}`);
+          return r.json();
+        })
+        .then((b) => {
+          post.html = b.html;
+          post.toc = b.toc || [];
+        });
+      req.catch(() => bodyRequests.delete(post.slug));
+      bodyRequests.set(post.slug, req);
+    }
+    return bodyRequests.get(post.slug);
+  }
+
   const chapterIndex = new Map(); // slug -> { book, idx }
   books.forEach((book) => {
     (book.chapters || []).forEach((ch, idx) => {
@@ -798,6 +817,24 @@
       const post = postBySlug.get(slug);
       setActiveNav(post && post.section === 'truyen-edit' ? 'truyen-edit' : post && post.section === 'dong-nhan-hp' ? 'dong-nhan-hp' : 'su-thanh');
       document.title = post ? `${post.title} · ${title}` : title;
+      if (post && post.html === undefined) {
+        appEl.innerHTML = `<div class="wrap page"><p class="small">Đang mở bài…</p></div>`;
+        const hash = window.location.hash;
+        loadPostBody(post).then(
+          () => {
+            if (window.location.hash === hash) renderRoute(keepScroll);
+          },
+          () => {
+            if (window.location.hash !== hash) return;
+            appEl.innerHTML = `
+              <div class="wrap page">
+                <h1 class="page-title">Chưa mở được bài</h1>
+                <p>Mạng đang trục trặc. <a href="${esc(hash)}" onclick="location.reload();return false;">Thử lại</a> hoặc <a href="#/">về trang đầu</a>.</p>
+              </div>`;
+          }
+        );
+        return;
+      }
       appEl.innerHTML = renderPost(slug);
     } else {
       setActiveNav('');

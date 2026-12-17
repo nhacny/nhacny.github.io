@@ -113,6 +113,8 @@ function figure(alt, url) {
 
 function renderInline(text) {
   // Hard line breaks ("  \n" or "\\\n") are passed in as \u0001
+  // Backslash escapes ("\*", "\#", "1\.") keep a character literal.
+  text = text.replace(/\\([\\*_#>+.)\[\]~`-])/g, (_, c) => '\u0002' + c.charCodeAt(0) + '\u0003');
   let out = escapeHtml(text);
   out = out.replace(IMG_RE, (_, alt, url) => figure(alt, escapeHtml(cleanUrl(url.replace(/&amp;/g, '&')))));
   out = out.replace(LINK_RE, (_, label, url) => {
@@ -124,6 +126,7 @@ function renderInline(text) {
   out = out.replace(/(^|[^*\w])\*(?!\s)([^*]+?)\*(?!\w)/g, '$1<em>$2</em>');
   out = out.replace(/~~(.+?)~~/g, '<s>$1</s>');
   out = out.replace(/\u0001/g, '<br />');
+  out = out.replace(/\u0002(\d+)\u0003/g, (_, code) => escapeHtml(String.fromCharCode(Number(code))));
   return out;
 }
 
@@ -311,7 +314,22 @@ function build() {
 
   const template = fs.readFileSync(path.join(SRC_DIR, 'template.html'), 'utf8');
   const buildVer = Date.now().toString(36);
-  const payload = JSON.stringify({ site, catalog, posts }).replace(/<\/script>/gi, '<\\/script>');
+
+  // Post bodies live in dist/p/<file>.json and are fetched when a post is opened,
+  // so index.html only carries the metadata needed for lists and search.
+  const bodyDir = path.join(DIST_DIR, 'p');
+  fs.rmSync(bodyDir, { recursive: true, force: true });
+  fs.mkdirSync(bodyDir, { recursive: true });
+  const usedFiles = new Set();
+  const meta = posts.map((p) => {
+    let file = /^[a-z0-9-]+$/.test(p.slug) ? p.slug : slugify(p.slug) || 'post';
+    while (usedFiles.has(file)) file += '-x';
+    usedFiles.add(file);
+    fs.writeFileSync(path.join(bodyDir, `${file}.json`), JSON.stringify({ html: p.html, toc: p.toc }), 'utf8');
+    const { html, toc, ...rest } = p;
+    return { ...rest, body: file };
+  });
+  const payload = JSON.stringify({ site, catalog, posts: meta, buildVer }).replace(/<\/script>/gi, '<\\/script>');
   const finalHtml = template
     .replace('./styles.css', `./styles.css?v=${buildVer}`)
     .replace('./app.js', `./app.js?v=${buildVer}`)
