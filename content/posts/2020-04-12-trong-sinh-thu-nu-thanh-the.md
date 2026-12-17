@@ -23,6 +23,8 @@ Editor:
 
 Tình trạng: Raw đã hoàn + Edit đã hoàn
 
+Tải ebook (EPUB, đủ 182 chương): [Thứ nữ thành thê.epub](./files/thu-nu-thanh-the.epub)
+
 Giới thiệu nội dung:
 
 Khi còn sống, Triệu Tình Lam là thứ xuất tiểu thư của phủ Vạn An Hầu, gả cho Thế tử Dục Thân Vương Phủ làm thê. Mọi người nói là một nữ nhi thứ xuất, coi như Triệu Tình Lam đốt cao hương mới có thể được mối lương duyên như vậy.

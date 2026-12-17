@@ -103,7 +103,7 @@ function cleanUrl(raw) {
 }
 
 const IMG_RE = /!\[([^\]]*)\]\(((?:[^\s()]|\([^\s()]*\))+)\)/g;
-const LINK_RE = /\[((?:[^\[\]]|\[[^\]]*\])+)\]\(((?:#\/|https?:\/\/)(?:[^\s()]|\([^\s()]*\))+)\)/g;
+const LINK_RE = /\[((?:[^\[\]]|\[[^\]]*\])+)\]\(((?:#\/|https?:\/\/|\.\/files\/)(?:[^\s()]|\([^\s()]*\))+)\)/g;
 
 function figure(alt, url) {
   alt = String(alt).replace(/"/g, '&quot;');
@@ -352,6 +352,12 @@ function build() {
         fs.copyFileSync(srcFile, path.join(imagesDist, f));
       }
     }
+  }
+
+  // Copy downloadable files (ebooks, …) from content/files -> dist/files
+  const filesSrc = path.join(CONTENT_DIR, 'files');
+  if (fs.existsSync(filesSrc)) {
+    fs.cpSync(filesSrc, path.join(DIST_DIR, 'files'), { recursive: true });
   }
 
   console.log(`Built Nhạc Ny blog (${posts.length} posts) -> ${DIST_DIR}`);
