@@ -20,7 +20,7 @@ Nhìn nụ cười khinh miệt trên mặt Triệu Tình Lam, Triệu Tĩnh Ngu
 
 “Đồ nghịch nữ nhà ngươi, chẳng lẽ còn không biết bản thân sai ở đâu? Việc ngươi làm sai, chẳng lẽ không phải do mẫu thân ngươi làm sai?”
 
-“Mong phụ thân đại nhân tha thứ, Lam Nhi thật sự không biết bản thân làm sai chuyện gì. Về phần mẫu thân dạy nữ nhi, chưa từng có chỗ nào lơ là sơ suất. Không nói cái khác, chỉ nói từ trên xuống dưới những người trong kinh thành này, có ai không nói, Phu nhân Sầm thị của Vạn An hầu phủ xuất thân hào môn, từ nhỏ đã thuộc làu thi thư, là người có tri thức hiểu lễ nghĩ nhất? Lại có ai không nói, nữ nhi của Sầm phu nhân Vạn An hầu phủ được người người tán dương là tiêu chuẩn của tiểu thư khuê các trong kinh thành? Sao phụ thân lại nói như thế?” Triệu Tình Lam thấy phụ thân nói như vậy, cười phản bác lại.
+“Mong phụ thân đại nhân tha thứ, Lam Nhi thật sự không biết bản thân làm sai chuyện gì. Về phần mẫu thân dạy nữ nhi, chưa từng có chỗ nào lơ là sơ suất. Không nói cái khác, chỉ nói từ trên xuống dưới những người trong kinh thành này, có ai không nói, phu nhân Sầm thị của Vạn An Hầu phủ xuất thân hào môn, từ nhỏ đã thuộc làu thi thư, là người có tri thức hiểu lễ nghĩ nhất? Lại có ai không nói, nữ nhi của Sầm phu nhân Vạn An Hầu phủ được người người tán dương là tiêu chuẩn của tiểu thư khuê các trong kinh thành? Sao phụ thân lại nói như thế?” Triệu Tình Lam thấy phụ thân nói như vậy, cười phản bác lại.
 
 “Nếu là trước kia, có lẽ sẽ như vậy, nhưng ngươi bây giờ, ta nhìn thế nào cũng không đảm đương nổi mấy chữ tiểu thư khuê các. Tiểu thư khuê các nhà ai sẽ ra tay quá nặng với di nương của mình? Tiểu thư khuê các nhà ai mà ngay cả muội muội của mình cũng không dung được? Nếu ngươi cũng được coi là tiểu thư khuê các, thì trên đời này sẽ không còn ai không được coi là tiểu thư khuê các nữa rồi. Ngươi nhìn muội muội ngươi xem, đây mới đúng là dáng vẻ của tiểu thư khuê các nên có.” Triệu Tĩnh Nguyên nhìn nữ nhi không chịu nhận sai, còn ra vẻ thông thạo nói ra đạo lý trời đất gì đó, càng nghĩ càng tức giận. Sau đó lại nhìn tam nữ nhi ở bên cạnh, tóm lại vẫn là dáng vẻ đoan trang tú lệ, tốt hơn kẻ trước mắt này không biết bao nhiêu lần.
 
@@ -28,9 +28,9 @@ Nhìn nụ cười khinh miệt trên mặt Triệu Tình Lam, Triệu Tĩnh Ngu
 
 “Yên Nhi, con không bị thương chứ? Đến lúc này mà con còn cầu tình cho tiểu tiện nhân này, thật khó có người có tri thư hiểu lễ nghĩa như con.” Triệu Tình Nguyên nhìn nữ nhi hợp ý, trong lòng chính là thương tiếc, vẫn là Yên Nhi tốt, không giống như Triệu Tình Lam luôn đối nghịch với bản thân.
 
-Nhìn dáng vẻ từ phụ của Triệu Tĩnh Nguyên, Triệu Tĩnh Lam không nhịn được bật cười, trong lòng của phụ thân, suy cho cùng cũng chỉ có Lộ di nương và nữ nhi của bà ta là tốt, trước đó nàng đã từ bỏ ra không ít nỗ lực, nhưng lại chưa từng được phụ thân thấu hiểu, bây giờ nàng cũng không hiếm lạ được người khác tán dương đại tiểu thư Vạn An hầu phủ gì đó nữa rồi, bảo vệ tính mạng của bản thân mới là quan trọng.
+Nhìn dáng vẻ từ phụ của Triệu Tĩnh Nguyên, Triệu Tĩnh Lam không nhịn được bật cười, trong lòng của phụ thân, suy cho cùng cũng chỉ có Lộ di nương và nữ nhi của bà ta là tốt, trước đó nàng đã từ bỏ ra không ít nỗ lực, nhưng lại chưa từng được phụ thân thấu hiểu, bây giờ nàng cũng không hiếm lạ được người khác tán dương Đại tiểu thư Vạn An Hầu phủ gì đó nữa rồi, bảo vệ tính mạng của bản thân mới là quan trọng.
 
-“Phụ thân khen trật rồi, nữ nhi làm vậy cũng vì hầu phủ mà thôi, thử hỏi xem trong kinh thành có di nương nhà nào trèo lên đầu tiểu thư làm mưa làm gió không? Đừng là không phải do mình sinh, ngay cả do mình sinh cũng phải nên cung kính mới đúng? Thử hỏi, trong kinh thành có di nương nhà nào không duyên không cớ chạy đến viện của người khác, ngang nhiên đòi này nọ không?” Triệu Tình Lam cười lạnh nói.
+“Phụ thân khen trật rồi, nữ nhi làm vậy cũng vì Hầu phủ mà thôi, thử hỏi xem trong kinh thành có di nương nhà nào trèo lên đầu tiểu thư làm mưa làm gió không? Đừng là không phải do mình sinh, ngay cả do mình sinh cũng phải nên cung kính mới đúng? Thử hỏi, trong kinh thành có di nương nhà nào không duyên không cớ chạy đến viện của người khác, ngang nhiên đòi này nọ không?” Triệu Tình Lam cười lạnh nói.
 
 Trái tim thiên vị của phụ thân cũng thực lợi hại, không hỏi rõ trắng đen xanh đỏ đã định tội danh cho mẫu thân và bản thân, ngay cả bản thân cũng không lạ gì những lời đó, nhưng có vài lời không nói không được, nếu không thấy mặt thật của phụ thân, thì mẫu thân vĩnh viễn không thể hiểu rõ được, người mà mình gả cho rốt cuộc là người kinh khủng cỡ nào, những điều bản thân sắp nói, coi như là vì mẫu thân đi.
 
@@ -48,7 +48,7 @@ Dù thế nào thì Sầm Mộ vân cũng không ngờ trượng phu của mình
 
 Nhưng không để Sầm Mộ Vân nói chuyện, đã nghe thấy âm thanh uyển chuyển ở bên cạnh vang lên.
 
-“Lão gia, nhị tiểu thư ngang bướng khó dạy, hơn nữa trong lòng lại oán hận nô tỳ, nô tỳ không dám để nhị tiểu thư đến chỗ của nô tỳ đâu.” Lộ di nương vội vã nói, nếu Triệu Tình Lam thật sự đến viện của mình, dù không chết cũng phải lột một lớp da, xem xem về sau nàng ta còn có thể kiêu ngạo được không, có điều bây giờ cũng không thể nói như vậy.
+“Lão gia, Nhị tiểu thư ngang bướng khó dạy, hơn nữa trong lòng lại oán hận nô tỳ, nô tỳ không dám để Nhị tiểu thư đến chỗ của nô tỳ đâu.” Lộ di nương vội vã nói, nếu Triệu Tình Lam thật sự đến viện của mình, dù không chết cũng phải lột một lớp da, xem xem về sau nàng ta còn có thể kiêu ngạo được không, có điều bây giờ cũng không thể nói như vậy.
 
 “Chỉ có nàng là thích hợp, không phải nàng nuôi cho ta được hai nữ nhi hiểu biết nhu thuận đáng yêu sao? Việc này giao cho nàng ta yên tâm. Có lẽ ngang bướng của nó là chờ nàng tới thuần phục, mặc dù ta không nghĩ nó có thể giống Yên Nhi, nhưng tốt xấu cũng phải hơn quá khứ.”
 
@@ -56,7 +56,7 @@ Nhưng không để Sầm Mộ Vân nói chuyện, đã nghe thấy âm thanh uy
 
 “Phụ thân, ngài cảm thấy như vậy thích hợp sao? Ngài đừng quên, Lam Nhi là thế tử phi chưa qua cửa của Dục Thân vương phủ, có thể giao cho tiện thiếp dạy sao? Không phải phụ thân muốn để Lam Nhi học cách làm thể nào dùng sắc dụ người chứ? Tránh cho tương tai thế tử không còn sủng ái?” Triệu Tình Lam cũng tức giận, cho nên lúc nói chuyện cũng không chú ý trước sau.
 
-“Ngươi, những lời thô tục như vậy là một thiên kim hầu phủ nên nói?” Triệu Tĩnh Nguyên không ngờ nữ nhi của mình có thể nói ra những lời như vậy, trước kia là do bản thân nhìn lầm rồi, đây là tiểu thư khuê các cái gì, nên dạy bảo cho thật tốt rồi.
+“Ngươi, những lời thô tục như vậy là một thiên kim Hầu phủ nên nói?” Triệu Tĩnh Nguyên không ngờ nữ nhi của mình có thể nói ra những lời như vậy, trước kia là do bản thân nhìn lầm rồi, đây là tiểu thư khuê các cái gì, nên dạy bảo cho thật tốt rồi.
 
 “Không phải Lam Nhi muốn nói như vậy, là phụ thân bức nữ nhi phải nói như vậy. Phụ thân chỉ nghe và tin một bên, ngay cả một câu biện bạch cũng không để nữ nhi nói, đã nhận định nữ nhi đánh người. Nhưng lại không chịu hỏi nữ nhi xem, rốt cuộc là có chuyện gì xảy ra, đây là thái độ mà người làm phụ thân nên có sao?” Triệu Tình Lam lạnh nhạt nói.
 

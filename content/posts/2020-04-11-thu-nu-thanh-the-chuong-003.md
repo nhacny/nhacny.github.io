@@ -42,7 +42,7 @@ Tử Nguyệt tự nhiên cũng nhìn theo ánh mắt của Triệu Tình Lam qu
 
 “Tiểu thư muốn Tử Nguyệt nói gì? Tử Nguyệt chưa từng làm chuyện kê đơn người khác.” Tử Nguyệt lại làm dáng vẻ điềm đạm đáng yêu, không những thế còn rơi mấy giọt nước mắt.
 
-“Ngươi xác định chưa? Ngươi cần phải suy nghĩ thật tốt rồi hãy trả lời ta, nếu không, kết quả là điều ngươi không thể tưởng tượng được, Thúy Vũ, lấy kim thêu hoa lại đây, thả vào lửa đốt cho đỏ lên.” Thủ đoạn này kiếp trước nàng học được ở Dục Thân Vương phủ, có lẽ đây không phải là thứ mà một tiểu nha đầu có thể chịu được.
+“Ngươi xác định chưa? Ngươi cần phải suy nghĩ thật tốt rồi hãy trả lời ta, nếu không, kết quả là điều ngươi không thể tưởng tượng được, Thúy Vũ, lấy kim thêu hoa lại đây, thả vào lửa đốt cho đỏ lên.” Thủ đoạn này kiếp trước nàng học được ở Dục Thân vương phủ, có lẽ đây không phải là thứ mà một tiểu nha đầu có thể chịu được.
 
 “Tiểu thư, những điều Tử Nguyệt nói đều là thật.”
 
@@ -68,4 +68,4 @@ Lúc này Tử Nguyệt mới lấy lại tinh thần, vừa rồi tiểu thư v
 
 “Hôm qua Lưu ma ma đến tìm nô tỳ, Tiểu Nguyên thấy, Lưu ma ma không chỉ đưa thuốc bột cho nô tỳ, mà còn đưa cho nô tỳ một đôi vòng tay, nói trước là đưa trước cho nô tỳ, sau khi xong việc sẽ có nhiều thứ tốt hơn.” Tử Nguyệt vội vàng cung khai.
 
-“Những lời này ngươi nhớ ký, chúng ta phải đến phòng lão thái thái ngay, ngươi phải nói hết những lời này cho lão thái thái. Có điều này phải nói trước cho ngươi rõ, ngươi đừng tưởng rằng đến chỗ lão thái thái thì có Lộ di nương giúp ngươi, coi như lần này mẫu thân ta không may mắn qua được, nhưng chuyện ta là đại tiểu thư sẽ không bao giờ thay đổi, coi như là thất sủng, nhưng muốn xử trí một tiểu nha đầu như ngươi cũng có rất nhiều biện pháp, nếu ngươi hợp tác, tự nhiên ta cũng sẽ xem xét cho ngươi.” Triệu Tình Lam cho Tử Nguyệt một câu cảnh cáo cuối cùng.
+“Những lời này ngươi nhớ ký, chúng ta phải đến phòng lão thái thái ngay, ngươi phải nói hết những lời này cho lão thái thái. Có điều này phải nói trước cho ngươi rõ, ngươi đừng tưởng rằng đến chỗ lão thái thái thì có Lộ di nương giúp ngươi, coi như lần này mẫu thân ta không may mắn qua được, nhưng chuyện ta là Đại tiểu thư sẽ không bao giờ thay đổi, coi như là thất sủng, nhưng muốn xử trí một tiểu nha đầu như ngươi cũng có rất nhiều biện pháp, nếu ngươi hợp tác, tự nhiên ta cũng sẽ xem xét cho ngươi.” Triệu Tình Lam cho Tử Nguyệt một câu cảnh cáo cuối cùng.

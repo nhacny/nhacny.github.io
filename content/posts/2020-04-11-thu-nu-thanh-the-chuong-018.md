@@ -5,36 +5,36 @@ date: 2020-04-11
 category: Truyện edit
 section: truyen-edit
 featured: false
-excerpt: "“Mộ Vân, ngươi đi thu thập một số đồ nữ trang của mình, hôm nay theo ca ca về nhà, đường đường là đại tiểu thư dòng chính của Khánh quốc công phủ ta không cần ở lại một…"
+excerpt: "“Mộ Vân, ngươi đi thu thập một số đồ nữ trang của mình, hôm nay theo ca ca về nhà, đường đường là đại tiểu thư dòng chính của Khánh Quốc công phủ ta không cần ở lại một…"
 ---
 
 ## Chương 18: Mộ Vân rời phủ
 
 *Editor: Búnn & tử đinh hương*
 
-“Mộ Vân, ngươi đi thu thập một số đồ nữ trang của mình, hôm nay theo ca ca về nhà, đường đường là đại tiểu thư dòng chính của Khánh quốc công phủ ta không cần ở lại một Hầu phủ nho nhỏ không có tước vị để bị khinh bỉ, bị người hãm hại còn chưa tính, còn phải đi Phật Đường thanh tu gì chứ? Đưa muội muội tốt đẹp của ta tới làm ni cô hay sao?” Đối với chuyện này, mặc dù Sầm Mộ Nam cũng có một chút bao che, nhưng dù sao nói cũng có đạo lý.
+“Mộ Vân, ngươi đi thu thập một số đồ nữ trang của mình, hôm nay theo ca ca về nhà, đường đường là Đại tiểu thư dòng chính của Khánh Quốc công phủ ta không cần ở lại một Hầu phủ nho nhỏ không có tước vị để bị khinh bỉ, bị người hãm hại còn chưa tính, còn phải đi Phật Đường thanh tu gì chứ? Đưa muội muội tốt đẹp của ta tới làm ni cô hay sao?” Đối với chuyện này, mặc dù Sầm Mộ Nam cũng có một chút bao che, nhưng dù sao nói cũng có đạo lý.
 
 Nhưng mà lúc này Triệu Tĩnh Nguyên cũng không nghĩ như vậy, mặc kệ trước kia thân phận của nữ nhân này là gì, vào trong phủ ông ta, chính là người trong phủ ông ta, vậy thì không thể do người nhà mẫu thân cai quản, nhưng hôm nay rõ ràng Sầm Mộ Nam lửa giận ngút trời mà đến, chỉ sợ ông ta cũng không thể ngăn trở. Hơn nữa Sầm Mộ Nam cũng thật sự không lưu lại mặt mũi cho ông ta, ba đời có tước vị Hầu phủ, đến đời phụ thân ông ta thì thay đổi, mặc dù lúc trước tiên đế cũng chú ý đến cựu thần không có tước vị, chính là để cho ông ta ra làm quan, Sầm Mộ Nam cũng không cần nói trắng ra như vậy.
 
 Triệu Tĩnh Nguyên liên tục suy nghĩ, cũng không ngăn trở, dù sao mâu thuẫn giữa phu thê, mấy ngày nữa là tốt rồi, Sầm Mộ Vân cũng sẽ tự mình trở lại, bản thân ông ta cần gì phải nói chuyện chọc người chán ghét? Cho nên ông ta chỉ trừng mắt nhìn Sầm Mộ Vân mang theo nha đầu đến phòng của mình thu dọn đồ đạc.
 
-Lúc này Triệu Tĩnh Nguyên thật sự không nhớ rõ, ban đầu khi ông ta cầu hôn đại tiểu thư dòng chính của Khánh quốc công phủ, cũng bởi vì thân phận địa vị của ông ta không đủ xứng đôi nên hao phí bao nhiêu tâm lực.
+Lúc này Triệu Tĩnh Nguyên thật sự không nhớ rõ, ban đầu khi ông ta cầu hôn Đại tiểu thư dòng chính của Khánh Quốc công phủ, cũng bởi vì thân phận địa vị của ông ta không đủ xứng đôi nên hao phí bao nhiêu tâm lực.
 
-“Lam Nhi, con muốn theo cữu cữu trở về Khánh quốc công phủ hay không?” Nhìn cháu gái ngoại không hề cử động, Sầm Mộ Nam cau mày nói.
+“Lam Nhi, con muốn theo cữu cữu trở về Khánh Quốc công phủ hay không?” Nhìn cháu gái ngoại không hề cử động, Sầm Mộ Nam cau mày nói.
 
 “Cữu cữu, hôm nay người mang theo mẫu thân trở về ổn định thật tốt trước, trong viện này còn rất nhiều chuyện nữa, nếu Lam Nhi cũng đi thì ai trông coi? Đến ngày mai, chỉ sợ những thứ đồ cưới này của mẫu thân đều là của người khác rồi.” Tình Lam cười nhẹ rồi nói, vừa nói chuyện, vừa nhìn Lộ di nương, nàng muốn ở lại coi chừng những thứ đồ này, xem xem bà ta có thể như thế nào?
 
-“Cũng tốt, xử lý thỏa đáng phía bên con, để ngày khác cữu cữu đến đón con!” Triệu Tĩnh Nguyên nghe được đại cữu ca của mình nói như vậy, không tránh được cũng không vui mừng, mang Sầm Mộ Vân đi cũng đã rất quá đáng rồi, nhưng Triệu Tình Lam là đứa nhỏ của Triệu gia, cho dù hiện tại Khánh quốc công phủ đang được sủng ái, cũng không thể trắng trợn cướp đoạt đứa nhỏ của người khác như vậy.
+“Cũng tốt, xử lý thỏa đáng phía bên con, để ngày khác cữu cữu đến đón con!” Triệu Tĩnh Nguyên nghe được đại cữu ca của mình nói như vậy, không tránh được cũng không vui mừng, mang Sầm Mộ Vân đi cũng đã rất quá đáng rồi, nhưng Triệu Tình Lam là đứa nhỏ của Triệu gia, cho dù hiện tại Khánh Quốc công phủ đang được sủng ái, cũng không thể trắng trợn cướp đoạt đứa nhỏ của người khác như vậy.
 
 “Cữu cữu, nhờ người chăm sóc cho mẫu thân.” Triệu Tình Lam và Sầm Mộ Nam trao đổi ánh mắt, có chút sáng tỏ đối với ý nghĩ trong lòng của nhau.
 
 Sầm Mộ Nam nhìn đáy mắt cháu gái lóng lánh thông tuệ thì thoả mãn mà gật gật đầu, rốt cuộc đứa nhỏ này cũng trưởng thành, so với khi ông thấy nửa năm trước, thông minh hơn không ít. Nhưng mà, vốn là tuổi không buồn không lo, nếu không phải ở trong phủ này gian nan đủ điều, nàng đâu đến nỗi biến hóa lớn như vậy.
 
-Nghĩ tới những thứ này, sự thương tiếc của Sầm Mộ Nam đối với Triệu Tình Lam lại càng tăng thêm mấy phần, chỉ cưng chiều vuốt ve tóc của Triệu Tình Lam: “Đứa nhỏ, khổ cho con, nếu trong phủ này có người có lỗi với con, khi dễ con, con cứ tới Khánh quốc công phủ, cho dù ta kiện ngự hình (kiện với vua), nhất định cũng phải lấy lại công đạo cho con.”
+Nghĩ tới những thứ này, sự thương tiếc của Sầm Mộ Nam đối với Triệu Tình Lam lại càng tăng thêm mấy phần, chỉ cưng chiều vuốt ve tóc của Triệu Tình Lam: “Đứa nhỏ, khổ cho con, nếu trong phủ này có người có lỗi với con, khi dễ con, con cứ tới Khánh Quốc công phủ, cho dù ta kiện ngự hình (kiện với vua), nhất định cũng phải lấy lại công đạo cho con.”
 
-Mộ Vân và Triệu Tĩnh Nguyên đoạt tuyệt ân nghĩa, đứa nhỏ này lại không thể mang đi, cho dù có thể đến Khánh quốc công phủ ở, cũng là ít có, đến lúc đó đứa nhỏ không có mẫu thân ruột có thể không bị người ta ức hiếp ở bên trong vũng bùn Triệu gia này sao? Có mấy lời ông vẫn nên nói trước, tránh cho có người khác không biết kiểm điểm.
+Mộ Vân và Triệu Tĩnh Nguyên đoạt tuyệt ân nghĩa, đứa nhỏ này lại không thể mang đi, cho dù có thể đến Khánh Quốc công phủ ở, cũng là ít có, đến lúc đó đứa nhỏ không có mẫu thân ruột có thể không bị người ta ức hiếp ở bên trong vũng bùn Triệu gia này sao? Có mấy lời ông vẫn nên nói trước, tránh cho có người khác không biết kiểm điểm.
 
-Mặc dù lời này nói với Triệu Tình Lam, nhưng Triệu Tĩnh Nguyên cũng hiểu đây là đang cảnh cáo ông ta, trên mặt cũng có chút không nén được giận, đứa nhỏ này không biết làm nũng, cho nên cho tới bây giờ ông ta vẫn thích Yên Nhi, Nhiên Nhi nhiều hơn một chút, nhưng mặc kệ nói thế nào, cũng không nói đến chuyện bị người khác ức hiếp, nàng là đại tiểu thư, trong phủ này còn ai có thể trêu chọc nàng? Nàng không ức hiếp người khác thì đã không tệ rồi.
+Mặc dù lời này nói với Triệu Tình Lam, nhưng Triệu Tĩnh Nguyên cũng hiểu đây là đang cảnh cáo ông ta, trên mặt cũng có chút không nén được giận, đứa nhỏ này không biết làm nũng, cho nên cho tới bây giờ ông ta vẫn thích Yên Nhi, Nhiên Nhi nhiều hơn một chút, nhưng mặc kệ nói thế nào, cũng không nói đến chuyện bị người khác ức hiếp, nàng là Đại tiểu thư, trong phủ này còn ai có thể trêu chọc nàng? Nàng không ức hiếp người khác thì đã không tệ rồi.
 
 “Ca ca, chúng ta đi thôi!” Trong thời gian nói chuyện, Sầm Mộ Vân đã mang theo nha đầu đi ra, chỉ cầm bọc quần áo nhỏ nhất.
 
@@ -62,6 +62,6 @@ Chu thị lại biết, bà là Cáo Mệnh tam phẩm, nhưng Sầm Mộ Nam l�
 
 “Thì ra là thông gia đại nhân đến, đã đến như vậy rồi, sao không uống trà ở trong phòng?” Chu thị nghe tình trạng hỗn loạn bên này nên mới tới, đương nhiên cũng nhìn thấy túi đồ trên tay nha đầu bên cạnh Sầm Mộ Vân, tuy nhiên bà làm bộ như không nhìn thấy gì, chỉ làm như không có chuyện gì xảy ra cười thân mật thắm thiết nói.
 
-“Không, hôm nay ta tới đây nhận muội muội số khổ của chúng ta trở về Khánh quốc công phủ, còn những chuyện khác, đương nhiên ngày sau sẽ có người đến quý phủ xử lý, cáo từ.” Mặc dù không có thành kiến quá lớn đối với Chu thị, nhưng Sầm Mộ Nam cũng thật sự không thể nói thích, vì vậy thái độ cũng lạnh lùng.
+“Không, hôm nay ta tới đây nhận muội muội số khổ của chúng ta trở về Khánh Quốc công phủ, còn những chuyện khác, đương nhiên ngày sau sẽ có người đến quý phủ xử lý, cáo từ.” Mặc dù không có thành kiến quá lớn đối với Chu thị, nhưng Sầm Mộ Nam cũng thật sự không thể nói thích, vì vậy thái độ cũng lạnh lùng.
 
 Nói xong, không chút khách khí trực tiếp mang theo Sầm Mộ Vân đi qua trước mặt Chu thị, Sầm Mộ Vân đi tới trước rất cung kính dập đầu một cái với Chu thị, coi như bà làm tất cả cấp bậc lễ nghĩa cuối cùng của nàng dâu.

@@ -16,7 +16,7 @@ excerpt: "“Ngoại tổ mẫu.” Trong lúc mọi người ngồi đây đang
 
 Triệu Tình Lam vừa nhìn cũng đoán ra đây chính là người vừa được nhắc đến, ngoại sinh nữ của Ninh lão phu nhân. Quả nhiên là nữ tử xuất thân danh môn, xét cho cùng thì cũng không giống với những nữ tử xuất thân bình thường khác, giờ thấy nàng, Triệu Tình Lam chợt có cảm giác tự ti, mặc cảm. Bên người Ninh Mặc Hiên có nữ tử như vậy, Ninh lão thái thái cũng nhìn quen nữ tử như vậy rồi, sao có thể để ý đến một người bình thường như nàng đây.
 
-“Nhuế Tuyết, con đã tới rồi.” Ninh lão phu nhân nhìn người mới tới, cười nói: “Đã đến rồi thì qua gặp khách quý trước đi, đây là lão thái thái phủ Khánh quốc công, con gọi Sầm tổ mẫu là được.”
+“Nhuế Tuyết, con đã tới rồi.” Ninh lão phu nhân nhìn người mới tới, cười nói: “Đã đến rồi thì qua gặp khách quý trước đi, đây là lão thái thái phủ Khánh Quốc công, con gọi Sầm tổ mẫu là được.”
 
 “Con chào Sầm tổ mẫu ạ.” Nữ tử hướng về phía Sầm mẫu nhẹ nhàng hành lễ, quả nhiên một vẻ đoan trang lễ độ.
 
@@ -42,7 +42,7 @@ Lúc này Triệu Tình Lam có chút chợt hiểu vì sao Ninh Mặc Hiên l�
 
 Triệu Tình Lam đứng dậy, chào Sầm mẫu và Ninh lão phu nhân, sau đó đi theo lối cửa sau ra ngoài. Mấy nha đầu đã sớm cầm áo choàng đứng chờ ở cửa, đợi mấy người mặc xong mới đi ra.
 
-Mới ra tới bên ngoài đã ngửi thấy từng đợt hương mai truyền đến không dứt, Triệu Tình Lam giương mắt nhìn, cách không xa là những thảm hoa giống như đám mây đỏ, có lẽ đó chính là vườn mai phủ Ninh quốc công.
+Mới ra tới bên ngoài đã ngửi thấy từng đợt hương mai truyền đến không dứt, Triệu Tình Lam giương mắt nhìn, cách không xa là những thảm hoa giống như đám mây đỏ, có lẽ đó chính là vườn mai phủ Ninh Quốc công.
 
 Bên này bảy tám người mang theo nha đầu của mình, trùng trùng điệp điệp cũng tới mười mấy người, dọc theo đường đi cười cười nói nói tiến về phía vườn mai. Còn chưa vào vườn, từ xa đã ngửi được một trận thơm ngát, quanh quẩn như có như không, chỉ nhàn nhạt như muốn gọi người đến gần, càng gần lại càng thấm tận đáy lòng.
 

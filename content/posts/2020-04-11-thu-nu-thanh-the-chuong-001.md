@@ -36,15 +36,15 @@ Lúc này Triệu Tình Yên mới giật mình vừa rồi lúc mình đắc ý
 
 “Ngươi cũng đã đạt được ước muốn, áp chế lại ta, tại sao còn nhất định muốn ta phải chết?” Triệu Tình Lam thật sự không rõ, tại sao nàng ta muốn hùng hổ doạ người như vậy?
 
-“Tỷ tỷ thân ái của ta, có lẽ ngươi quên mất, từ nhỏ đến lớn, vật của ngươi thì ta đều muốn, chỉ tiếc ngươi là con vợ cả ta là thứ xuất, ta giành chỉ vì ngươi, mặc dù về sau vị trí của chúng ta từng thay đổi, nhưng ta không ngờ chính là, cho dù mẫu thân ngươi làm ra chuyện như vậy, Dục Thân Vương Phủ cũng chưa từng từ hôn, nhưng ta thích Thế tử của Dục Thân Vương thật lâu, nếu như ngươi không chết, sao ta có thể quang minh chính đại vào cửa?” Triệu Tình Yên hung tợn nhìn Triệu Tình Lam nói.
+“Tỷ tỷ thân ái của ta, có lẽ ngươi quên mất, từ nhỏ đến lớn, vật của ngươi thì ta đều muốn, chỉ tiếc ngươi là con vợ cả ta là thứ xuất, ta giành chỉ vì ngươi, mặc dù về sau vị trí của chúng ta từng thay đổi, nhưng ta không ngờ chính là, cho dù mẫu thân ngươi làm ra chuyện như vậy, Dục Thân vương phủ cũng chưa từng từ hôn, nhưng ta thích thế tử của Dục Thân vương thật lâu, nếu như ngươi không chết, sao ta có thể quang minh chính đại vào cửa?” Triệu Tình Yên hung tợn nhìn Triệu Tình Lam nói.
 
-Từ nhỏ đến lớn, nàng ta vẫn không thể so với Triệu Tình Lam, điều này làm cho trong lòng của nàng ta vẫn hận, không ngờ cho dù đến cuối cùng khi Triệu Tình Lam không có gì cả, còn có thể đến Dục Thân Vương Phủ làm Thế tử phi đoan trang, mà bản thân mình lại bị chỉ định cho thứ tử là một ma bệnh, ai biết, nàng ta còn chưa từng qua cửa, ma bệnh kia đã đi đời nhà ma rồi, để cho một hoàng hoa khuê nữ tốt đẹp như nàng ta thủ tiết.
+Từ nhỏ đến lớn, nàng ta vẫn không thể so với Triệu Tình Lam, điều này làm cho trong lòng của nàng ta vẫn hận, không ngờ cho dù đến cuối cùng khi Triệu Tình Lam không có gì cả, còn có thể đến Dục Thân vương phủ làm thế tử phi đoan trang, mà bản thân mình lại bị chỉ định cho thứ tử là một ma bệnh, ai biết, nàng ta còn chưa từng qua cửa, ma bệnh kia đã đi đời nhà ma rồi, để cho một hoàng hoa khuê nữ tốt đẹp như nàng ta thủ tiết.
 
-Thật vất vả mới câu được Thế tử Phủ Dục Thân Vương, hiện tại nhất định phải khiến cho Triệu Tình Lam chết rồi, mình mới có thể quang minh chính đại vào cửa. Nếu không cả đời nàng ta này thật sự có thể cái gì cũng bị hủy.
+Thật vất vả mới câu được thế tử phủ Dục Thân vương, hiện tại nhất định phải khiến cho Triệu Tình Lam chết rồi, mình mới có thể quang minh chính đại vào cửa. Nếu không cả đời nàng ta này thật sự có thể cái gì cũng bị hủy.
 
 “Ngươi lại có thể tồn tại ý định này.” Trong khoảng thời gian ngắn, Triệu Tình Lam không biết mình nên nói cái gì nữa, từ nhỏ cô muội muội này đã thích tranh cùng mình, tuy nhiên chưa bao giờ nghĩ tới, nàng lại có thể coi trọng tỷ phu của mình.
 
-Chỉ có điều, trừ mình là Thế tử phi ra, chỉ sợ nàng ta cũng không biết cái gì đi, bằng không nhất định không có khả năng mong đợi muốn chỗ ngồi của mình, cũng được, mấy năm qua cuộc sống sống không bằng chết của mình đã quá đủ rồi, hôm nay chết rồi, ngược lại cũng sạch sẽ. Nếu như có tiếc nuối đó chính là mình biết mẫu thân oan khuất, lại không thể rửa sạch được oan ức cho mẫu thân.
+Chỉ có điều, trừ mình là thế tử phi ra, chỉ sợ nàng ta cũng không biết cái gì đi, bằng không nhất định không có khả năng mong đợi muốn chỗ ngồi của mình, cũng được, mấy năm qua cuộc sống sống không bằng chết của mình đã quá đủ rồi, hôm nay chết rồi, ngược lại cũng sạch sẽ. Nếu như có tiếc nuối đó chính là mình biết mẫu thân oan khuất, lại không thể rửa sạch được oan ức cho mẫu thân.
 
 Nhìn vẻ mặt Triệu Tình Lam xám như tro tàn, không có một chút ý tứ phản kháng nữa, sao Triệu Tình Yên có thể bỏ qua cơ hội như vậy, chỉ cười ác độc tiến lên cạy cằm Triệu Tình Lam ra, rưới rượu độc đã sớm chuẩn bị tốt vào, mắt thấy tỷ tỷ của mình ngã xuống trước mắt mình, lúc này mới hài lòng rời đi, trước khi đi vẫn không quên giũ vạt áo tinh xảo đẹp đẽ của mình, chỉ sợ dính cái gì đó không sạch sẽ.
 
@@ -86,7 +86,7 @@ Trong lòng Thúy Vũ biết đây là lần cuối cùng hai mẫu tử gặp n
 
 Triệu Tình Lam dẫn Thúy Vũ vội vàng đến Hành Hương viên mà mẫu thân ở, ở cửa quả nhiên có ma ma đang trông coi, Triệu Tình Lam nhận ra hai ma ma này, chính là hai ma ma bên cạnh nãi nãi, nghĩ đến không phải là người của Lộ di nương bên kia, cho nên Triệu Tình Lam hít sâu một hơi, đi đến trước hai người này nói: “Làm phiền hai vị ma ma, ta muốn vào gặp mẫu thân của ta được không?”
 
-Hai người này liếc nhau, đại tiểu thư đã mở miệng, lẽ ra không thể không cho vào, nhưng lão thái thái bên kia rất nghiêm khắc, hiện tại phu nhân là tội nhân, ai cũng không thể gặp, bản thân hai người nên làm như thế nào cho phải?
+Hai người này liếc nhau, Đại tiểu thư đã mở miệng, lẽ ra không thể không cho vào, nhưng lão thái thái bên kia rất nghiêm khắc, hiện tại phu nhân là tội nhân, ai cũng không thể gặp, bản thân hai người nên làm như thế nào cho phải?
 
 “Hai vị ma ma thương tình để tiểu thư nhà ta vào một chút đi, cái khác không biết, nhưng coi như trước kia tiểu thư đối xử với hạ nhân chúng ta rất tốt mà mắt nhắm mắt mở?” Thúy Vũ vôi vàng tiến lên nói. Vừa nói vừa nhét một ít bạc vụn lúc nãy trước khi ra cửa có lấy vào trong tay Hoàng ma ma ở tương đối gần.
 

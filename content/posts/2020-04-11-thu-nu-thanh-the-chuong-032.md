@@ -18,7 +18,7 @@ Cảm giác của Ninh Mặc Hiên đối với nữ tử trước mặt này ho
 
 Hơn nữa Ninh Mặc Hiên chỉ cần một cái liếc mắt, vừa vặn thấy Triệu Tình Yên xoay mòng mòng, lại nhìn hướng nàng nhìn chằm chằm chính là chỗ hắn tới, vì vậy đoán chừng, người con gái trước mặt này không có ý tốt đối với Triệu Tình Lam, vì vậy cũng cười nhạt một tiếng.
 
-Nghe nói, Triệu gia có ái thiếp diệt thê, thiếp thất và nữ nhi của thiếp thất đố kị chánh thất và đích nữ phía trên, như vậy không khó tưởng tượng, vị trước mặt chính là nữ nhi ngạo mạn do thiếp thất của Triệu gia sinh ra. Quả nhiên không phải là cái gì cao quý sinh ra, quả thực là có khác biệt trời vực với Triệu Tình Lam có ngoại tổ phụ là Khánh quốc công.
+Nghe nói, Triệu gia có ái thiếp diệt thê, thiếp thất và nữ nhi của thiếp thất đố kị chánh thất và đích nữ phía trên, như vậy không khó tưởng tượng, vị trước mặt chính là nữ nhi ngạo mạn do thiếp thất của Triệu gia sinh ra. Quả nhiên không phải là cái gì cao quý sinh ra, quả thực là có khác biệt trời vực với Triệu Tình Lam có ngoại tổ phụ là Khánh Quốc công.
 
 “Tại hạ nhất thời rẽ nhầm đường, bất tri bất giác đã đến hậu viện của quý phủ, kính xin tiểu thư tha lỗi.” Ninh Mặc Hiên cũng không phải là người thiện lương gì, cho nên lúc này tự nhiên trong lòng cũng chứa chủ ý xấu.
 

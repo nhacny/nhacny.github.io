@@ -14,7 +14,7 @@ excerpt: "Nhất minh kinh nhân: bỗng nhiên nổi tiếng; gáy một tiến
 
 Nhất minh kinh nhân: bỗng nhiên nổi tiếng; gáy một tiếng ai nấy đều kinh ngạc ([Sử ký – Hoạt kê liệt truyện]: thử điểu bất phi tắc dĩ, nhất phi xung thiên: bất minh tắc dĩ, nhất minh kinh nhân. Ví với bình thường không có biểu hiện gì đặc biệt, nhưng khi làm thì có thành tích khiến mọi người kinh ngạc).
 
-Chu thị không nói thêm gì nữa, Triệu Tĩnh Nguyên ngồi một mình cũng cảm thấy rất không thú vị, liền cười xòa nói: “Nhi tử biết, mẫu thân thích nha đầu Lam Nhi này, chẳng qua là gần đây nha đầu kia có chút thay đổi, không giống trước kia, làm việc không có chừng mực, hôm nay Sầm thị đi Khánh quốc công phủ, nhi tử nghĩ, không bằng để Lộ thị tới dạy nàng cũng được.”
+Chu thị không nói thêm gì nữa, Triệu Tĩnh Nguyên ngồi một mình cũng cảm thấy rất không thú vị, liền cười xòa nói: “Nhi tử biết, mẫu thân thích nha đầu Lam Nhi này, chẳng qua là gần đây nha đầu kia có chút thay đổi, không giống trước kia, làm việc không có chừng mực, hôm nay Sầm thị đi Khánh Quốc công phủ, nhi tử nghĩ, không bằng để Lộ thị tới dạy nàng cũng được.”
 
 Chu thị không thể tin được nhìn nhi tử của mình, hắn lại nói được những lời như vậy? Tự mình nói nửa ngày, nói thẳng như vậy mà hắn không để trong lòng chút nào, lúc này còn nói để Lam Nhi đi theo Lộ thị, cũng không sợ Lộ thị muốn mạng của đứa nhỏ này.
 

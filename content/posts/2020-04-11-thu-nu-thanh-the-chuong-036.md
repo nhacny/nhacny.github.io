@@ -16,7 +16,7 @@ Triệu Tình Lam cáo bệnh, cộng thêm Ninh Mặc Hiên giúp một tay, th
 
 Mặc dù Triệu Tình Lam vui vẻ vì được thanh nhà, nhưng là nữ tử đoan trang mỗi ngày cũng chỉ có thể ngồi ở trong phòng của mình, ngay cả cửa sổ cũng không thể mở, cuối cùng cảm thấy một ngày thật nhàm chán, có chút buồn bã, lúc nhàm chán nhất cũng chỉ có thể viết chữ để giết thời gian thôi.
 
-Có điều mặc dù Triệu Tình Lam là người của Vạn An hầu phủ, nhưng không lúc nào trong lòng không nghĩ tới chuyện phải làm thế nào mới có thể giúp mình và mẫu thân thoát khỏi khốn cục này, hôm nay mình cáo bệnh không tới Khánh Quốc công phủ, để lại cho mẫu thân thiếu đi một chút băn khoăn, hi vọng mẫu thân có thể hiểu lòng mình rồi làm theo ý của mình.
+Có điều mặc dù Triệu Tình Lam là người của Vạn An Hầu phủ, nhưng không lúc nào trong lòng không nghĩ tới chuyện phải làm thế nào mới có thể giúp mình và mẫu thân thoát khỏi khốn cục này, hôm nay mình cáo bệnh không tới Khánh Quốc công phủ, để lại cho mẫu thân thiếu đi một chút băn khoăn, hi vọng mẫu thân có thể hiểu lòng mình rồi làm theo ý của mình.
 
 Có điều sao trong lòng Triệu Tình Lam không biết, cùng cách vào lúc này là chuyện khó cỡ nào. Có thể nghĩ được, nếu bên ngoài phát hiện thì không biết sẽ biến thành dáng vẻ khó nghe như thế nào, mặc dù mỗi ngày vào thời điểm tới đây Ninh thế tử đều nói là không có gì, nhưng làm sao mình không nghĩ tới đây? E là trong lòng mẫu thân băn khoăn rất nhiều, sau đó buông tha mọi thứ, trở lại lồng giam Triệu gia này.
 
@@ -56,7 +56,7 @@ Ninh Mặc Hiên thấy Triệu Tình Lam trả lời như vậy cũng yên tâm
 
 Ninh Mặc Hiên lại rất kinh ngạc, lời đồn đại về Triệu gia hôm nay đã rất nhiều rồi, mà vị Triệu Tình Lam này vẫn còn muốn thả thêm sao, không sợ lời đồn đại đánh sụp Triệu gia sao? Có điều đây là chuyện của nàng, chỉ cần nàng muốn, mình để ý giúp một tay là được: “Tiểu thư có chuyện gì, nói rõ ra là được.”
 
-“Ta muốn lui hôn sự với Dục thân vương phủ, không biết Thế tử có biện pháp gì tốt khiến Dục thân Vương phủ từ hôn không?”
+“Ta muốn lui hôn sự với Dục Thân vương phủ, không biết thế tử có biện pháp gì tốt khiến Dục Thân vương phủ từ hôn không?”
 
 Triệu Tình Lam biết, ở bên ngoài mình không có người để dựa vào, trước mắt cũng chỉ có thể dựa vào Ninh Mặc Hiên để chu toàn, bọn họ xuất thân quý tộc giống nhau, không biết chừng sẽ có biện pháp.
 
@@ -64,6 +64,6 @@ Mặc dù không hiểu hành động này của Triệu Tình Lam có ý nghĩa
 
 “Nếu đã như vậy, tiểu thư cứ dựa theo phương thuốc này uống thêm mấy ngày, tĩnh dưỡng vài ngày thì không còn gì đáng ngại nữa, bản thế tử cáo từ.” Ninh Mặc Hiên nhận ủy thác của Triệu Tình Lam, thấy lời cần nói đều đã nói, vì vậy có ý nói lớn tiếng.
 
-“Cảm ơn thế tử, Thúy Vũ, em giúp ta đưa Thế tử ra ngoài.” Triệu Tĩnh Lam hợp tác cười nói.
+“Cảm ơn thế tử, Thúy Vũ, em giúp ta đưa thế tử ra ngoài.” Triệu Tĩnh Lam hợp tác cười nói.
 
 Thúy Vũ tất nhiên là ước có cơ hội thấy Ninh Mặc Hiên nhiều hơn, bởi vì từ ngày mai trở đi Ninh Mặc Hiên sẽ không tới nữa, trong lòng đang không thoải mái, liền nghe thấy Triệu Tình Lam để nàng đưa Ninh Mặc Hiên ra ngoài, vì vậy vội vàng đồng ý, cho tới tận lúc Ninh Mặc Hiên đi rồi, trên mặt vẫn còn mang theo nụ cười. Người ngoài lại cảm thấy có lẽ vì tiểu thư lành bệnh, cho nên Thúy Vũ mới có thể cười như vậy.

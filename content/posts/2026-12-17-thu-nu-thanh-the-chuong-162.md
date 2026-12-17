@@ -14,7 +14,7 @@ excerpt: "“Mẫu thân, nếu người muốn Dịch Quận vương phủ có 
 
 “Mẫu thân, nếu người muốn Dịch Quận vương phủ có người nối dõi hương hỏa, chỉ cần tìm trong tông tộc một đứa trẻ thích hợp nhận làm con thừa tự chẳng phải là được sao? Cần gì nhất định phải tìm một thiếp thất đặt trong nhà.” Triệu Tình Lam cũng đành có bệnh vái tứ phương, vội nói.
 
-Nghĩ đến những ngày tháng ở Vạn An Hầu phủ trước kia, Triệu Tình Lam không khỏi rùng mình, bây giờ sao có thể để mẫu thân lại rơi vào cảnh khốn khó như thế một lần nữa. Nghĩ lại hồi ở Vạn An Hầu phủ, mẫu thân dù sao vẫn còn có nàng và ca ca, nhưng bây giờ ở Vương phủ, mẫu thân chẳng có gì cả. Nếu xảy ra chuyện gì, thật không biết mẫu thân phải sống tiếp thế nào. Không được, hôm nay dù thế nào cũng phải dập tắt ý nghĩ này của mẫu thân mới được.
+Nghĩ đến những ngày tháng ở Vạn An Hầu phủ trước kia, Triệu Tình Lam không khỏi rùng mình, bây giờ sao có thể để mẫu thân lại rơi vào cảnh khốn khó như thế một lần nữa. Nghĩ lại hồi ở Vạn An Hầu phủ, mẫu thân dù sao vẫn còn có nàng và ca ca, nhưng bây giờ ở vương phủ, mẫu thân chẳng có gì cả. Nếu xảy ra chuyện gì, thật không biết mẫu thân phải sống tiếp thế nào. Không được, hôm nay dù thế nào cũng phải dập tắt ý nghĩ này của mẫu thân mới được.
 
 “Con à, con nói đương nhiên không sai, ta quả thật có thể nhận một đứa trẻ từ nhà khác về để kế thừa Dịch Quận vương phủ, nhưng dù sao đó cũng không phải con ruột của Vương gia. Ta không thể vì tư tâm của mình mà để Vương gia cả đời không có một đứa con ruột bên cạnh. Ta nghĩ, dù chỉ có một nữ nhi cũng tốt, ít nhiều cũng an ủi được lòng Vương gia.” Sầm Mộ Vân cũng thấy rất mâu thuẫn. Những điều Triệu Tình Lam nghĩ tới, bà đương nhiên cũng đã nghĩ tới. Những ngày tháng trước kia quả thật khó sống, nhưng khó sống thì đã sao?
 

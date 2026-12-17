@@ -5,14 +5,14 @@ date: 2020-04-11
 category: Truyện edit
 section: truyen-edit
 featured: false
-excerpt: "“Lam nhi muốn nhờ cữu cữu tìm giúp mẫu thân một tiểu viện ở phụ cận Khánh quốc công phủ, không cần quá lớn, chỉ cần một tiểu viện tam tiến là được. Nếu như Lam nhi có…"
+excerpt: "“Lam nhi muốn nhờ cữu cữu tìm giúp mẫu thân một tiểu viện ở phụ cận Khánh Quốc công phủ, không cần quá lớn, chỉ cần một tiểu viện tam tiến là được. Nếu như Lam nhi có…"
 ---
 
 ## Chương 50: Cữu sanh mật đàm 3
 
 *Editor: Búnn & tử đinh hương*
 
-“Lam nhi muốn nhờ cữu cữu tìm giúp mẫu thân một tiểu viện ở phụ cận Khánh quốc công phủ, không cần quá lớn, chỉ cần một tiểu viện tam tiến là được. Nếu như Lam nhi có thể may mắn ở lại kinh thành, con sẽ ở cùng với mẫu thân. Nhưng nếu Lam nhi không thể ở lại kinh thành, hy vọng cữu cữu có thể cho biểu tỷ Vũ Dung và biểu muội Vũ Lạc thỉnh thoảng đến chơi với mẫu thân. Đây là chút hiếu tâm của con đối với mẫu thân, mong cữu cữu giúp đỡ.” Triệu Tình Lam vừa nói vừa quỳ xuống dập đầu lạy Sầm Mộ Nam ba lạy.
+“Lam nhi muốn nhờ cữu cữu tìm giúp mẫu thân một tiểu viện ở phụ cận Khánh Quốc công phủ, không cần quá lớn, chỉ cần một tiểu viện tam tiến là được. Nếu như Lam nhi có thể may mắn ở lại kinh thành, con sẽ ở cùng với mẫu thân. Nhưng nếu Lam nhi không thể ở lại kinh thành, hy vọng cữu cữu có thể cho biểu tỷ Vũ Dung và biểu muội Vũ Lạc thỉnh thoảng đến chơi với mẫu thân. Đây là chút hiếu tâm của con đối với mẫu thân, mong cữu cữu giúp đỡ.” Triệu Tình Lam vừa nói vừa quỳ xuống dập đầu lạy Sầm Mộ Nam ba lạy.
 
 “Hài tử, con làm cái gì vậy? Mẫu thân con là muội muội ta, chăm sóc cho nó là việc ta nên làm, con như vậy khiến cữu cữu cảm thấy xấu hổ. Năm đó nhìn sai người, để mẫu thân con phải chịu tội nhiều năm đã khiến ta cảm thấy đau xót, con còn như vậy, ta biết đối mặt với con và mẫu thân con như thế nào đây.” Sầm Mộ Nam vội vàng nâng Tình Lam dậy, nói: “Hài tử, chuyện lần này đã khiến con trưởng thành nhiều, không giống trước kia nữa rồi.”
 
@@ -40,7 +40,7 @@ Trước khi rời đi, Triệu Tình Lam đã cố gắng thu lại tâm tình 
 
 “Tỷ là đến tìm muội đó, vừa nãy qua phòng muội, thấy nha hoàn nói phụ thân ta mời muội qua đây nên mới vội vàng đến đây.” Vũ Dung vừa nói vừa thân mật kéo tay Triệu Tình Lam.
 
-Sầm Mộ Nam chỉ có một phòng thê tử, sinh được ba người con trai, ba người con gái, trưởng nữ Vũ Nguyên đã tiến cung làm phi, trưởng tử Ngọc Kỳ đã thành gia, hiện đang làm huyện lệnh huyện Thái Hòa, cách kinh thành không xa. Nhị nhi tử Ngọc Lung cũng đã thành thân nhưng chưa xuất sĩ, ấu tử Ngọc Mân năm nay mười sáu, vẫn chưa thành thân, hiện đang ở nhà ôn luyện bài vở, nhưng cũng đã định sẵn hôn sự với tiểu nữ nhi của Quận vương gia, chỉ chờ đến khi được tuổi sẽ lập tức thành thân. Ngay cả biểu tỷ Vũ Dung năm nay mới mười lăm cũng đã định thân cùng Thế tử Tần quốc công phủ, đợi sau khi biểu ca Ngọc Mân thành thân cũng sẽ gả ra ngoài.
+Sầm Mộ Nam chỉ có một phòng thê tử, sinh được ba người con trai, ba người con gái, trưởng nữ Vũ Nguyên đã tiến cung làm phi, trưởng tử Ngọc Kỳ đã thành gia, hiện đang làm huyện lệnh huyện Thái Hòa, cách kinh thành không xa. Nhị nhi tử Ngọc Lung cũng đã thành thân nhưng chưa xuất sĩ, ấu tử Ngọc Mân năm nay mười sáu, vẫn chưa thành thân, hiện đang ở nhà ôn luyện bài vở, nhưng cũng đã định sẵn hôn sự với tiểu nữ nhi của Quận Vương gia, chỉ chờ đến khi được tuổi sẽ lập tức thành thân. Ngay cả biểu tỷ Vũ Dung năm nay mới mười lăm cũng đã định thân cùng thế tử Tần Quốc công phủ, đợi sau khi biểu ca Ngọc Mân thành thân cũng sẽ gả ra ngoài.
 
 “Tỷ tỷ tới tìm muội nhất định là có chuyện gì gấp gáp rồi, nếu không cũng không cần vất vả đi xa như vậy.” Tình Lam cười nói.
 

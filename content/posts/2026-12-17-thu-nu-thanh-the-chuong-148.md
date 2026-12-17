@@ -16,7 +16,7 @@ Bên này Tĩnh Xu lại rất thích Triệu Tình Lam, bởi vậy lúc nói c
 
 Nhuế Tuyết trong lòng bất bình, nhưng dù sao cũng là nữ tử được dạy dỗ chu đáo, dù trong lòng không vui đến đâu cũng không đến mức nói ra lời khó nghe. Có điều nếu không nói gì thì lại thấy uất ức vô cùng, bởi vậy chỉ cười nói: “Người thì tốt đấy, chỉ là dù sao xuất thân thấp kém, so với Ninh Quốc công phủ thì có phần không ra gì. Cũng khó cho ngoại tổ mẫu và cữu mẫu lại thích đến vậy.”
 
-Tĩnh Nhàn dù sao cũng lớn tuổi hơn, nhận ra mối quan hệ vi diệu trong đó, bởi vậy cười nói: “Biểu tỷ nói phải, dù là từ Vương phủ gả sang, nhưng dù sao cũng không phải Quận chúa của Vương phủ, luận thân phận thì quả thật có phần không xứng với biểu ca. Có điều đã được trưởng bối công nhận, có thể thấy cũng có chút bản lĩnh.”
+Tĩnh Nhàn dù sao cũng lớn tuổi hơn, nhận ra mối quan hệ vi diệu trong đó, bởi vậy cười nói: “Biểu tỷ nói phải, dù là từ vương phủ gả sang, nhưng dù sao cũng không phải Quận chúa của vương phủ, luận thân phận thì quả thật có phần không xứng với biểu ca. Có điều đã được trưởng bối công nhận, có thể thấy cũng có chút bản lĩnh.”
 
 Năm đó tấm lòng của Nhuế Tuyết biểu tỷ đối với biểu ca, nàng cũng biết. Chỉ là không ngờ cuối cùng biểu ca bỗng quyết định cưới một nữ tử danh tiếng chẳng mấy tốt đẹp như vậy, lại bỏ qua Nhuế Tuyết biểu tỷ lớn lên cùng nhau từ nhỏ. Tuy nói khi đó cũng chỉ có Nhuế Tuyết biểu tỷ thích biểu ca, biểu ca chẳng có đáp lại gì, nhưng ngoại tổ mẫu cũng thích Nhuế Tuyết biểu tỷ, vốn tưởng dù biểu ca vô ý thì chuyện này mười phần cũng đã chắc đến tám chín. Có thể thấy quả nhiên thế sự vô thường, nhiều chuyện e là đã sớm được định sẵn trong số mệnh.
 
@@ -34,9 +34,9 @@ Người ngồi cùng Thục Nghi là một vị tẩu tẩu trong bản gia, c�
 
 Người này nghe Thục Nghi nói xong thì vô cùng kinh ngạc, liền hạ thấp giọng hỏi: “Ngày thường ta nghe người ta nói, nhà con dâu ngươi đã sa sút từ lâu, hơn nữa phụ thân nó còn sủng thiếp diệt thê, giáng chính thất đang yên đang lành xuống làm thiếp, liên lụy đứa nhỏ này cũng thành thứ nữ, sao lại còn có của hồi môn như vậy? Ra tay thế này, cho dù là nhà chưa sa sút e cũng khó mà lấy ra được.”
 
-“Tuy con dâu ta là nữ nhi Triệu gia, nhưng ngươi cũng biết, là cưới từ Vương phủ về. Dịch Quận vương dưới gối trống trải, đối với con bé rất mực thương yêu, những thứ hôm nay ngươi thấy đều là của hồi môn Vương phủ cho con bé. Hôm thành thân ngươi cũng có mặt, những hòm của hồi môn kia ngươi cũng tận mắt nhìn thấy rồi.” Thục Nghi cũng hạ giọng nói.
+“Tuy con dâu ta là nữ nhi Triệu gia, nhưng ngươi cũng biết, là cưới từ vương phủ về. Dịch Quận vương dưới gối trống trải, đối với con bé rất mực thương yêu, những thứ hôm nay ngươi thấy đều là của hồi môn vương phủ cho con bé. Hôm thành thân ngươi cũng có mặt, những hòm của hồi môn kia ngươi cũng tận mắt nhìn thấy rồi.” Thục Nghi cũng hạ giọng nói.
 
-“Ta vốn tưởng chẳng qua chỉ là mấy thứ bình thường mà thôi, sao biết được bên trong lại chứa đồ tốt như vậy. Xem ra Vương gia quả thật thương yêu thật lòng, chỉ tiếc, nếu con bé là cô nương của Vương phủ thì tốt rồi.” Lúc nói lời này, trong lòng người phụ nữ ấy quả có mấy phần tiếc nuối.
+“Ta vốn tưởng chẳng qua chỉ là mấy thứ bình thường mà thôi, sao biết được bên trong lại chứa đồ tốt như vậy. Xem ra Vương gia quả thật thương yêu thật lòng, chỉ tiếc, nếu con bé là cô nương của vương phủ thì tốt rồi.” Lúc nói lời này, trong lòng người phụ nữ ấy quả có mấy phần tiếc nuối.
 
 “Đó đều là chuyện phiếm thôi, quan trọng là Mặc Hiên và Lam nhi hai đứa tâm đầu ý hợp, vậy là đủ rồi. Dù sao chúng sống tốt mới là hạnh phúc nhất. Môn đệ gia sản tuy quan trọng, nhưng nói trắng ra, rốt cuộc cũng chẳng đáng là bao.”
 

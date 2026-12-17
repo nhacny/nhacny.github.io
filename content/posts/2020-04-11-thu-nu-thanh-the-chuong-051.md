@@ -40,9 +40,9 @@ Chỉ có điều, dù người phía sau cách đó khá xa, nhưng đoàn ngư
 
 Trên đường có không ít người chú ý đến đoàn người này, trong đó không thiếu mấy vị thiếu gia, công tử trẻ tuổi. Dù sao ai cũng có thể nhìn ra, đoàn xe như vậy chắc chắn là tiểu thư cao môn đại hộ nào đó xuất phủ.
 
-Trong đó có một người từ lúc các nàng xuất phủ đã đi theo, đó chính là Thế tử Lan thân vương phủ Sở Bác Niên.
+Trong đó có một người từ lúc các nàng xuất phủ đã đi theo, đó chính là thế tử Lan Thân vương phủ Sở Bác Niên.
 
-Từ ngày Sở Bác Niên vô tình gặp được Triệu Tình Lam trên đường, sau đó theo nàng đến Sầm gia, mấy ngày nay vẫn luôn lượn lờ trước cổng Khánh quốc công phủ, mong ngóng thấy mặt giai nhân lần nữa. Không ngờ hôm nay lại thấy một đoàn xe ngựa xuất môn theo lối cổng chính, trực giác nói cho Sở Bác Niên biết, người hắn muốn gặp có ở trên xe ngựa cho nên lập tức đi theo.
+Từ ngày Sở Bác Niên vô tình gặp được Triệu Tình Lam trên đường, sau đó theo nàng đến Sầm gia, mấy ngày nay vẫn luôn lượn lờ trước cổng Khánh Quốc công phủ, mong ngóng thấy mặt giai nhân lần nữa. Không ngờ hôm nay lại thấy một đoàn xe ngựa xuất môn theo lối cổng chính, trực giác nói cho Sở Bác Niên biết, người hắn muốn gặp có ở trên xe ngựa cho nên lập tức đi theo.
 
 “Bây giờ chúng ta đi đâu?” Nói chuyện là thứ nữ đại lão gia Sầm gia, Vũ Như. Nàng là người nhỏ tuổi nhất trong mấy tỷ muội, cho nên tính tình còn rất trẻ con, còn rất ham chơi. Mấy tỷ muội đối với tiểu muội muội này cũng rất yêu thương, hàng ngày đều quan tâm chăm sóc nàng, không vì nàng là thứ nữ mà xem thương.
 

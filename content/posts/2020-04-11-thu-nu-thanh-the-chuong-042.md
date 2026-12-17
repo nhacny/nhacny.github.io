@@ -1,18 +1,18 @@
 ---
-title: "[Thứ nữ thành thê] Chương 42: Khánh quốc công phủ (2)"
+title: "[Thứ nữ thành thê] Chương 42: Khánh Quốc công phủ (2)"
 slug: thu-nu-thanh-the-chuong-42
 date: 2020-04-11
 category: Truyện edit
 section: truyen-edit
 featured: false
-excerpt: "Hiện nay Khánh quốc công phủ là Ngụy thị làm đương gia, nghe Sầm mẫu nói vậy vội vàng đứng dậy cười nói: “Dạ, nhi tức đã biết, chắc chắn sẽ an bài thật tốt cho chất nữ.”…"
+excerpt: "Hiện nay Khánh Quốc công phủ là Ngụy thị làm đương gia, nghe Sầm mẫu nói vậy vội vàng đứng dậy cười nói: “Dạ, nhi tức đã biết, chắc chắn sẽ an bài thật tốt cho chất nữ.”…"
 ---
 
-## Chương 42: Khánh quốc công phủ (2)
+## Chương 42: Khánh Quốc công phủ (2)
 
 *Editor: Búnn & tử đinh hương*
 
-Hiện nay Khánh quốc công phủ là Ngụy thị làm đương gia, nghe Sầm mẫu nói vậy vội vàng đứng dậy cười nói: “Dạ, nhi tức đã biết, chắc chắn sẽ an bài thật tốt cho chất nữ.”
+Hiện nay Khánh Quốc công phủ là Ngụy thị làm đương gia, nghe Sầm mẫu nói vậy vội vàng đứng dậy cười nói: “Dạ, nhi tức đã biết, chắc chắn sẽ an bài thật tốt cho chất nữ.”
 
 Ngụy thị vốn là người tốt, hơn nữa nàng cũng biết rõ, dạo này bà bà vì chuyện của tiểu cô tử mà vẫn luôn lo lắng, hiện tại ngoại sinh nữ tới, có lẽ cũng là chuyện tốt, nàng là nàng dâu, những chuyện nhỏ như vậy vẫn có thể vì bà bà mà cố gắng.
 
@@ -32,7 +32,7 @@ Mọi người ở đây đều biết tính cách Triệu Tình Lam trước gi
 
 “Cái này Lam nhi ngàn lần không dám nhận.” Triệu Tình Lam vội vàng nói: “Các vị cữu mẫu đã ban thưởng cho Lam nhi rất nhiều rồi, nay người cũng ban cho khiến Lam nhi nào dám nhận. Huống chi mấy nha đầu của đại cữu mẫu ban cho chắc chắn đều là nhất đẳng nha hoàn, nhưng bên Lam nhi đã có hai nhất đẳng nha hoàn rồi, cũng không thể vô cớ giáng cấp, mà không giáng cấp họ thì lại không thể an trí cho hai vị tỷ tỷ này.”
 
-“Lam nhi à, ngạn ngữ có câu, trưởng giả ban thưởng, không thể không nhận. Nếu đại cữu mẫu đã đưa cho con hai đứa nha đầu, con nhận lấy là được. Cho dù có về bên kia con cũng không cần lo lắng, bọn họ vẫn là người Khánh quốc công phủ, tiền tiêu hàng tháng của họ con cũng không cần quan tâm, chỉ cần sắp xếp các nàng bên người là được.” Sầm mẫu mở miệng nói.
+“Lam nhi à, ngạn ngữ có câu, trưởng giả ban thưởng, không thể không nhận. Nếu đại cữu mẫu đã đưa cho con hai đứa nha đầu, con nhận lấy là được. Cho dù có về bên kia con cũng không cần lo lắng, bọn họ vẫn là người Khánh Quốc công phủ, tiền tiêu hàng tháng của họ con cũng không cần quan tâm, chỉ cần sắp xếp các nàng bên người là được.” Sầm mẫu mở miệng nói.
 
 Triệu Tình Lam khẽ động suy nghĩ lập tức hiểu rõ, hai nha đầu này chỉ sợ lai lịch không đơn giản vậy, có lẽ các nàng là do ngoại tổ mẫu dụng tâm an bài cho mình, xem ra đại cữu mẫu đúng là tâm phúc bên người ngoại tổ mẫu rồi. Thôi, nếu ngoại tổ mẫu đã nói vậy, nàng cũng thuận nước đẩy thuyền nhận lấy hai người bọn họ, người ngoại tổ mẫu an bài chắc chắn sẽ không hại nàng.
 
@@ -60,4 +60,4 @@ Bên này Sâm Mộ Vân giữ lại Hồng Linh, muốn hỏi nàng một số 
 
 “Làm khó con bé rồi.” Sầm Mộ Vân đã sớm nghĩ đến những điều này, nhưng khi nghe Hồng Linh nói vẫn không nén được mà đỏ mắt.
 
-“Nghe ta nói đã, cô nãi nãi ngươi cũng đừng khóc, con bé chịu uất ức cũng chỉ là nhất thời thôi. Mặc kệ người khác nói gì, ngoại sinh nữ của Khánh quốc công phủ chúng ta không phải là người mà người khác có thể ức hiếp.” Sầm gia Tam phu nhân xuất thân hoàng thương, thủa nhỏ cũng từng phụ giúp phụ huynh buôn bán nên lời nói ra cũng rất thẳng thắn.
+“Nghe ta nói đã, cô nãi nãi ngươi cũng đừng khóc, con bé chịu uất ức cũng chỉ là nhất thời thôi. Mặc kệ người khác nói gì, ngoại sinh nữ của Khánh Quốc công phủ chúng ta không phải là người mà người khác có thể ức hiếp.” Sầm gia Tam phu nhân xuất thân hoàng thương, thủa nhỏ cũng từng phụ giúp phụ huynh buôn bán nên lời nói ra cũng rất thẳng thắn.

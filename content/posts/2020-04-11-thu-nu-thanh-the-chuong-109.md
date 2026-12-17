@@ -14,7 +14,7 @@ excerpt: "“Đương nhiên là ta biết mình nói gì, cả đời này chư
 
 “Đương nhiên là ta biết mình nói gì, cả đời này chưa bao giờ ta hiểu mình muốn gì, đang làm gì như bây giờ.” Ninh Mặc Hiên chân thành nói.
 
-“Đại ca là Thế tử Ninh quốc công phủ, địa vị cao quý, tương lai tam thê tứ thiếp mới xem như là đủ thể diện. Giờ trong kinh thành đừng nói là hậu duệ quý tộc, ngay cả một huyện lệnh nho nhỏ như phụ thân muội cũng có bốn phòng thiếp thất rồi.”
+“Đại ca là thế tử Ninh Quốc công phủ, địa vị cao quý, tương lai tam thê tứ thiếp mới xem như là đủ thể diện. Giờ trong kinh thành đừng nói là hậu duệ quý tộc, ngay cả một huyện lệnh nho nhỏ như phụ thân muội cũng có bốn phòng thiếp thất rồi.”
 
 “Không phải ai cũng giống phụ thân muội, Lam nhi, muội phải tin tưởng rằng trên đời này vẫn có tình cảm đích thực.” Ninh Mặc Hiên có chút sốt ruột nói: “Đời này ta đã nhận định muội, thì sẽ mãi mãi không xa không rời, chỉ một mình muội mà thôi.”
 

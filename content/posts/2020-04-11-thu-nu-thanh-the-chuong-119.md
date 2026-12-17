@@ -1,5 +1,5 @@
 ---
-title: "[Thứ nữ thành thê] Chương 119: Quốc Công phu nhân"
+title: "[Thứ nữ thành thê] Chương 119: Quốc công phu nhân"
 slug: thu-nu-thanh-the-chuong-119
 date: 2020-04-11
 category: Truyện edit
@@ -8,7 +8,7 @@ featured: false
 excerpt: "“Các ngươi náo nhiệt như vậy, chắc cũng chơi đủ rồi, nhất là Vũ Như, nhìn xem y phục đều ướt cả, chẳng may có cảm lạnh phải uống thuốc, đến lúc đó cũng đừng kêu khổ.”…"
 ---
 
-## Chương 119: Quốc Công phu nhân
+## Chương 119: Quốc công phu nhân
 
 *Editor: Búnn & tử đinh hương*
 
@@ -86,7 +86,7 @@ Mặc dù Triệu Tình Lam sớm có chuẩn bị về mặt tư tưởng, như
 
 “Hài tử này, sao lại xấu hổ vậy, thôi, ta cũng không ép con nữa, ta hiểu là được rồi, chung quy con cũng không phản đối làm nhi tức phụ nhà ta.”
 
-“Phu nhân, thực ra Tình Lam thật không dám có cái ý nghĩ này, Tình Lam tự biết xuất thân mình ti tiện, căn bản không xứng làm nhi tức phụ phủ Ninh quốc công. Vừa rồi thái độ của Ninh lão phu nhân như vậy có nghĩa gì, Tình Lam cũng có thể thấy rõ.” Lúc nói lời này, Triệu Tình Lam có chút cảm giác chua xót trong lòng, nàng quả thật rất thích Ninh Mặc Hiên, tuy nhiên nàng cũng biết mình không có khả năng gả vào làm nhi tức phụ phủ Ninh quốc công, chỉ tính riêng cửa của Ninh lão phu nhân nàng đã không qua được rồi.
+“Phu nhân, thực ra Tình Lam thật không dám có cái ý nghĩ này, Tình Lam tự biết xuất thân mình ti tiện, căn bản không xứng làm nhi tức phụ phủ Ninh Quốc công. Vừa rồi thái độ của Ninh lão phu nhân như vậy có nghĩa gì, Tình Lam cũng có thể thấy rõ.” Lúc nói lời này, Triệu Tình Lam có chút cảm giác chua xót trong lòng, nàng quả thật rất thích Ninh Mặc Hiên, tuy nhiên nàng cũng biết mình không có khả năng gả vào làm nhi tức phụ phủ Ninh Quốc công, chỉ tính riêng cửa của Ninh lão phu nhân nàng đã không qua được rồi.
 
 “Thật là làm khó con, lão thái thái nhà ta đúng là không đồng ý chuyện của hai đứa, con cũng thấy rồi đó. Nhuế Tuyết chính là nữ nhi của cô cô Mặc Hiên, cũng là tôn tức phụ mà lão thái thái nhà ta nhìn trúng, dù cho Mặc Hiên không nói chuyện của hai đứa thì lão thái thái vẫn sẽ vậy thôi.” Ninh phu nhân cũng có chút bất đặc dĩ, không hiểu lão thái thái đang nghĩ gì nữa, hôm nay bà cẩn thận quan sát, phát hiện hài tử Tình Lam này mọi mặt đều ổn, Nhuế Tuyết dù tốt nhưng lại có chút khô khan, khó tránh Mặc Hiên không thích, ngay bản thân bà nhìn cũng cảm thấy mệt mỏi.
 

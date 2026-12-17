@@ -132,7 +132,7 @@ Hai người vừa nói xong thì nghe thấy âm thanh ồn ào ầm ĩ từ d�
 
 “Nàng ấy là người ngoại tổ mẫu ban cho muội trước khi đến huyện Sơn Nam này, đương nhiên là toàn tâm toàn ý đối tốt với muội rồi.” Đối với việc này Triệu Tình Lam rất tự tin, nàng tin tưởng tuyệt đối, ngoại tổ mẫu sẽ không đưa nha đầu không tốt cho nàng.
 
-“Khó trách, nàng ta thấy ta nhưng lại không thấy lạ, thì ra là người Khánh quốc công phủ.” Ninh Mặc Hiên hiểu rõ, nói.
+“Khó trách, nàng ta thấy ta nhưng lại không thấy lạ, thì ra là người Khánh Quốc công phủ.” Ninh Mặc Hiên hiểu rõ, nói.
 
 “Nguyệt Hoa không chỉ biết võ công, nàng còn hiểu một chút về y thuật, nhưng không sâu. Hôm nay muội nang theo nàng ra ngoài chính là để xem một chút xem có người nhiễm bệnh hay không. Mặc dù không nhất định sẽ giúp được gì, nhưng cũng coi như là đã cố gắng.” Triệu Tình Lam đang nói thì thấy tiểu nhị đi lên.
 

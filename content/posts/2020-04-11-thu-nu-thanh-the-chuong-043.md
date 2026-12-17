@@ -5,14 +5,14 @@ date: 2020-04-11
 category: Truyện edit
 section: truyen-edit
 featured: false
-excerpt: "“Nghe ta nói đã, cô nãi nãi ngươi cũng đừng khóc, con bé chịu uất ức cũng chỉ là nhất thời thôi. Mặc kệ người khác nói gì, ngoại sinh nữ của Khánh quốc công phủ chúng ta…"
+excerpt: "“Nghe ta nói đã, cô nãi nãi ngươi cũng đừng khóc, con bé chịu uất ức cũng chỉ là nhất thời thôi. Mặc kệ người khác nói gì, ngoại sinh nữ của Khánh Quốc công phủ chúng ta…"
 ---
 
 ## Chương 43: Quyết định
 
 *Editor: Búnn & tử đinh hương*
 
-“Nghe ta nói đã, cô nãi nãi ngươi cũng đừng khóc, con bé chịu uất ức cũng chỉ là nhất thời thôi. Mặc kệ người khác nói gì, ngoại sinh nữ của Khánh quốc công phủ chúng ta không phải là người mà người khác có thể ức hiếp.” Sầm gia Tam phu nhân xuất thân hoàng thương, thủa nhỏ cũng từng phụ giúp phụ huynh buôn bán nên lời nói ra cũng rất thẳng thắn.
+“Nghe ta nói đã, cô nãi nãi ngươi cũng đừng khóc, con bé chịu uất ức cũng chỉ là nhất thời thôi. Mặc kệ người khác nói gì, ngoại sinh nữ của Khánh Quốc công phủ chúng ta không phải là người mà người khác có thể ức hiếp.” Sầm gia Tam phu nhân xuất thân hoàng thương, thủa nhỏ cũng từng phụ giúp phụ huynh buôn bán nên lời nói ra cũng rất thẳng thắn.
 
 “Đúng vậy, nếu Triệu gia đã bất nhân, chúng ta cũng không cần giữ nghĩa. Nói thế nào đi chăng nữa thì Lam nhi cũng là con cháu nhà bọn họ, nhưng ngay cả con cháu nhà mình họ còn có thể đối xử như vậy, chúng ta còn có thể hy vọng gì ở bọn họ đây?” An thị cũng nghiêm túc nói: “Lúc trước con còn muốn cố gắng duy trì quan hệ thông gia với bên ấy, nhưng hôm nay cũng đã hiểu rõ rồi, thông gia như vậy giờ cũng không cần nữa.”
 
@@ -20,7 +20,7 @@ Lão gia đã nhiều lần nói về Triệu gia nhưng nàng còn không tin, 
 
 “Hai vị tẩu tẩu có lẽ không biết, bọn họ đây là đang cố ý, bởi vì muội ầm ĩ muốn hòa ly, khiến cho bọn họ mất hết mặt mũi, nên chỉ có thể dùng tình mẫu tử để ép muội thỏa hiệp. Ai cũng biết, Lam nhi là đứa con muội thương yêu nhất. Giờ nhìn con bé phải chịu uất ức, đương nhiên muội sẽ vì nó mà chấp nhận mọi chuyện.” Sầm Mộ Vân hiểu rất rõ suy nghĩ của Triệu gia. Lúc này biết được hoàn cảnh của nữ nhi, nàng chỉ mong mình có thể lập tức trở về, thay nữ nhi chịu đựng những uất ức ấy. Đứa nhỏ này từ bé đã không được phụ thân yêu thích, nhưng lại được nàng dụng tâm che chở, nào phải chịu qua những chuyện như vậy, mấy hôm nay làm khó cho con bé rồi, thảo nào trông lại gầy hơn trước.
 
-“Thực ra cũng không hẳn vậy, mặc dù lần này là bọn họ cố ý, nhưng nói bọn họ đối xử không tốt với mẫu nữ bọn muội cũng không sai. Trước kia muội là đương gia chủ mẫu, bọn họ không thể làm gì Lam nhi được, nhưng hiện tại lại khác, chưa chắc bọn họ đã không phải thực lòng muốn ngược đãi con bé. Muội cũng nói rồi đó thôi, trước giờ Triệu Tĩnh Nguyên vẫn thiên vị Lộ thị và nữ nhi của nàng ta. Giờ e rằng Triệu gia đã là thiên hạ của Lộ thị rồi, những ngày sắp tới của Lam nhi làm sao có thể tốt được. Cái khác không nói, bọn hạ nhân đứa nào không đạp thấp dựa cao, nay muội bị giáng cấp, Lam nhi không có chỗ dữa vào, làm sao có thể không bị khi dễ cơ chứ?” An thị xuất thân vô cùng tốt, nhiều năm sống trong cao môn đại hộ, đối với những chuyện như thế này đều hiểu rõ. Cao môn đại hộ có nơi nào sạch sẽ, ngay cả Khánh quốc công phủ, sau lưng cũng không thiếu chút chuyện bẩn thỉu.
+“Thực ra cũng không hẳn vậy, mặc dù lần này là bọn họ cố ý, nhưng nói bọn họ đối xử không tốt với mẫu nữ bọn muội cũng không sai. Trước kia muội là đương gia chủ mẫu, bọn họ không thể làm gì Lam nhi được, nhưng hiện tại lại khác, chưa chắc bọn họ đã không phải thực lòng muốn ngược đãi con bé. Muội cũng nói rồi đó thôi, trước giờ Triệu Tĩnh Nguyên vẫn thiên vị Lộ thị và nữ nhi của nàng ta. Giờ e rằng Triệu gia đã là thiên hạ của Lộ thị rồi, những ngày sắp tới của Lam nhi làm sao có thể tốt được. Cái khác không nói, bọn hạ nhân đứa nào không đạp thấp dựa cao, nay muội bị giáng cấp, Lam nhi không có chỗ dữa vào, làm sao có thể không bị khi dễ cơ chứ?” An thị xuất thân vô cùng tốt, nhiều năm sống trong cao môn đại hộ, đối với những chuyện như thế này đều hiểu rõ. Cao môn đại hộ có nơi nào sạch sẽ, ngay cả Khánh Quốc công phủ, sau lưng cũng không thiếu chút chuyện bẩn thỉu.
 
 Hơn nữa nam nhân vốn vô tình, tình cảm nói thay đổi lập tức thay đổi, dù có hao hết tâm tư cũng không thể giữ lại. Huống chi Triệu Tĩnh Nguyên có tình cảm với Lộ thị nhiều năm như vậy cũng coi như là tình sâu như biển. Sầm Mộ Vân có muốn vãn hồi lại chút tình cảm phu thê cũng khó mà làm được. Hiện tại người cũng chẳng có ở đây, chuyện cũng đã đến mức như vậy rồi, Triệu Tĩnh Nguyên hận nàng còn không kịp làm sao có thể đối tốt với Lam nhi? Chẳng qua nếu nàng trở về bên ấy, mọi chuyện lại càng không xong, Triệu Tĩnh Nguyên nếu không nghĩ cách hành hạ nàng mới là lạ.
 

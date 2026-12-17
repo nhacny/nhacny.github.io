@@ -68,6 +68,6 @@ Lộ di nương than khóc kể lể, tự nhiên khiến nghi ngờ trong lòng
 
 “Tất nhiên là ta tin nàng rồi. Trà Trà, nhiều năm như vậy mà ta không hiểu nàng sao?” Trong giọng nói của Triệu Tĩnh Nguyên lại có thêm chút sủng ái ở bên trong.
 
-“Mẫu thân, không phải sự việc này đã rõ ràng rồi sao, là lỗi của Lưu thị, kéo mầm tai họa này ra ngoài đánh chết là được, đừng để ảnh hưởng đến thanh danh của hầu phủ chúng ta.” Lúc này giọng điệu của Triệu Tĩnh Nguyên vô cùng nghiêm khắc, hoàn toàn không giống với lúc nói chuyện với Lộ thị.
+“Mẫu thân, không phải sự việc này đã rõ ràng rồi sao, là lỗi của Lưu thị, kéo mầm tai họa này ra ngoài đánh chết là được, đừng để ảnh hưởng đến thanh danh của Hầu phủ chúng ta.” Lúc này giọng điệu của Triệu Tĩnh Nguyên vô cùng nghiêm khắc, hoàn toàn không giống với lúc nói chuyện với Lộ thị.
 
 Nghe lời này, Triệu Tình Lam thở dài trong lòng, quả nhiên là kết cục như vậy

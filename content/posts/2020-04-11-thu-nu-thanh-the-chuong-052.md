@@ -12,13 +12,13 @@ excerpt: "Đối với việc có thể ra ngoài dạo chơi, Tình Lam mặc d
 
 *Editor: Búnn & tử đinh hương*
 
-Đối với việc có thể ra ngoài dạo chơi, Tình Lam mặc dù cảm thấy có chút vui mừng nhưng trong lòng vẫn không tránh khỏi phiền muộn. Cuộc sống như vậy có lẽ chỉ có ngày hôm nay mà thôi, sau này trở về Triệu gia, oán hận của tổ mẫu và phụ thân, lại thêm Dục thân vương phủ từ hôn, nàng khẳng định sống không yên được. Mặc dù trước đó nàng rất tự tin cam đoan với mẫu thân nhưng thực ra chuyện này nàng còn chưa nghĩ ra biện pháp đối ứng. Thôi thì chỉ cần thoát khỏi Dục thân vương phủ, những chuyện khác đều có thể đi một bước tính một bước.
+Đối với việc có thể ra ngoài dạo chơi, Tình Lam mặc dù cảm thấy có chút vui mừng nhưng trong lòng vẫn không tránh khỏi phiền muộn. Cuộc sống như vậy có lẽ chỉ có ngày hôm nay mà thôi, sau này trở về Triệu gia, oán hận của tổ mẫu và phụ thân, lại thêm Dục Thân vương phủ từ hôn, nàng khẳng định sống không yên được. Mặc dù trước đó nàng rất tự tin cam đoan với mẫu thân nhưng thực ra chuyện này nàng còn chưa nghĩ ra biện pháp đối ứng. Thôi thì chỉ cần thoát khỏi Dục Thân vương phủ, những chuyện khác đều có thể đi một bước tính một bước.
 
 Kiếp này không thể lại bi thảm như kiếp trước được, cùng lắm thì chịu vất vả mấy năm, nàng có ngoại tộc đứng sau, mẫu thân chắc chắn sẽ không bỏ mặc nàng.
 
 Ai cũng không để ý, nãy giờ Sở Bác Niên vẫn cưỡi ngựa chậm rãi đi theo đoàn xe.
 
-Đến cổng Vương ký, xe ngựa dừng lại một chút, phu xe đi tới mua mấy xâu mứt quả sau đó lại tiếp tục đánh xe về phía trước, đi thêm một đoạn thì ngừng lại, lấy ra băng ghế đặt dưới xe ngựa cho các vị tiểu thư bước xuống. Ở phía sau, bọn nha đầu đã xuống xe từ sớm, vội vàng đến bên hầu hạ tiểu thư của họ. Có khác chăng thì chính là mấy vị tiểu thư Khánh quốc công phủ chỉ mang một nha hoàn, chỉ có Tình Lam mang theo hai nha hoàn là Thúy Vũ và Hồng Linh.
+Đến cổng Vương ký, xe ngựa dừng lại một chút, phu xe đi tới mua mấy xâu mứt quả sau đó lại tiếp tục đánh xe về phía trước, đi thêm một đoạn thì ngừng lại, lấy ra băng ghế đặt dưới xe ngựa cho các vị tiểu thư bước xuống. Ở phía sau, bọn nha đầu đã xuống xe từ sớm, vội vàng đến bên hầu hạ tiểu thư của họ. Có khác chăng thì chính là mấy vị tiểu thư Khánh Quốc công phủ chỉ mang một nha hoàn, chỉ có Tình Lam mang theo hai nha hoàn là Thúy Vũ và Hồng Linh.
 
 Trong suy nghĩ của Tình Lam, cuộc sống tương lại của nàng thế nào thật khó nói, vậy nên nàng muốn mang theo Thúy Vũ và Hồng Linh ra ngoài vui vẻ một ngày. Dù sao hai người này cũng chưa từng được ra ngoài dạo phố, ở tuổi này, không muốn tham gia náo nhiệt mới lạ.
 

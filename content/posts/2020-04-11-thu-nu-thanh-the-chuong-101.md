@@ -98,10 +98,10 @@ Hồng Linh lanh lợi, sớm đã đi phòng bếp đun nước, chuẩn bị c
 
 “Vậy thì tốt, phụ mẫu ta còn nói gì nữa không?”
 
-“Lão gia nói, tình huống bên này nguy hiểm, công tử cần phải tự mình cẩn trọng.” Lâm Miện nhắc lại lời của Lão quốc công cho Ninh Mặc Hiên.
+“Lão gia nói, tình huống bên này nguy hiểm, công tử cần phải tự mình cẩn trọng.” Lâm Miện nhắc lại lời của lão Quốc công cho Ninh Mặc Hiên.
 
 “Phụ thân có hỏi tình huống bên này không?” Thật ra điều Ninh Mặc Hiên muốn biết là phụ thân hắn có hỏi tới tình hình quan lại hiện nay ở huyện Sơn Nam này không.
 
-“Lão gia có hỏi, cũng hỏi tình hình quản lý của Triệu đại nhân ở đây, nô tài đã nói qua với lão gia, bởi vì bệnh dịch, ngay cả nữ nhi ruột thịt Triệu đại nhân cũng đuổi ra ngoài, lúc ấy lão gia rất tức giận, chỉ nói hổ dữ cũng không ăn thịt con, người như vậy thật không đáng là quan phụ mẫu một phương, còn nói bên Khánh quốc công phủ nếu biết chuyện này chắc chắn sẽ không bỏ quả, đến lúc đó, lão gia cũng sẽ giúp một tay thêm vào.” Lâm Miện nói lại ý của Lão quốc công cho Ninh Mặc Hiên.
+“Lão gia có hỏi, cũng hỏi tình hình quản lý của Triệu đại nhân ở đây, nô tài đã nói qua với lão gia, bởi vì bệnh dịch, ngay cả nữ nhi ruột thịt Triệu đại nhân cũng đuổi ra ngoài, lúc ấy lão gia rất tức giận, chỉ nói hổ dữ cũng không ăn thịt con, người như vậy thật không đáng là quan phụ mẫu một phương, còn nói bên Khánh Quốc công phủ nếu biết chuyện này chắc chắn sẽ không bỏ quả, đến lúc đó, lão gia cũng sẽ giúp một tay thêm vào.” Lâm Miện nói lại ý của lão Quốc công cho Ninh Mặc Hiên.
 
 Hết chương 101!

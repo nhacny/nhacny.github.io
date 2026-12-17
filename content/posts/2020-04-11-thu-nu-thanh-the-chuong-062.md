@@ -20,9 +20,9 @@ Chu thị thấy nhi tử nói đúng nỗi lòng bản thân, hơi thở cũng 
 
 “Nhi tử đã biết, mẫu thân cứ việc yên tâm, nhi tử nhất định sẽ cố gắng gấp bội, cố gắng để mẫu thân sớm có thể trở về đây.” Triệu Tĩnh Nguyên thấy mẫu thân dần trở nên tốt hơn, lúc này mới dám đứng lên, cười nói.
 
-“Tổ mẫu, con nghe nói Nhị tỷ tự ý lui hôn với Dục thân vương phủ! Quả thực là quá to gan rồi, là một thiên kim Hầu phủ, sao tỷ ấy có thể làm ra sự tình như vậy được chứ?” Triệu Tình Yên từ bên ngoài chạy vào nói.
+“Tổ mẫu, con nghe nói Nhị tỷ tự ý lui hôn với Dục Thân vương phủ! Quả thực là quá to gan rồi, là một thiên kim Hầu phủ, sao tỷ ấy có thể làm ra sự tình như vậy được chứ?” Triệu Tình Yên từ bên ngoài chạy vào nói.
 
-Vừa rồi nàng ở trong sân nghe được tin Triệu Tình Lam từ hôn, trong lòng vô cùng cao hứng, bấy lâu nay Triệu Tình Lam được tổ mẫu coi trọng chẳng phải lò do nàng ta là Thế tử phi tương lai của Dục thân vương phủ hay sao? Giờ thì hay rồi, ngày tháng tốt đẹp nàng ta không muốn, lại cứ muốn rước lấy nhục nhã, nàng sao có thể bỏ qua cơ hội tốt lần này?
+Vừa rồi nàng ở trong sân nghe được tin Triệu Tình Lam từ hôn, trong lòng vô cùng cao hứng, bấy lâu nay Triệu Tình Lam được tổ mẫu coi trọng chẳng phải lò do nàng ta là thế tử phi tương lai của Dục Thân vương phủ hay sao? Giờ thì hay rồi, ngày tháng tốt đẹp nàng ta không muốn, lại cứ muốn rước lấy nhục nhã, nàng sao có thể bỏ qua cơ hội tốt lần này?
 
 Vậy nên Triệu Tình Yên mới vội vội vàng vàng chạy tới, mục đích chủ yếu là muốn nhìn Triệu Tình Lam bị xử phạt, kết quả nhìn thấy Triệu Tình Lam đang quỳ gối trước mặt tổ mẫu, mặc dù không giống với dáng vẻ bi thảm như trong tưởng tượng của nàng nhưng trong lòng Triệu Tình Yên vẫn âm thầm vui vẻ, nhân lúc này nàng lại thêm chút dầu vào lửa, Triệu Tình Lam có bản lãnh bằng giời cũng không thoát nổi.
 

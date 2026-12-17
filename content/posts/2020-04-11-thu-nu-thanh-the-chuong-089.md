@@ -80,7 +80,7 @@ Triệu Tình Lam lắc đầu nói: “Thôi, ta nói chưa chắc phụ thân 
 
 “Không có việc gì, chuyện này Ninh thế tử sẽ xem xét xử lý, ta tin huynh ấy có thể tìm ra phương thuốc chữa trị, cũng có thể tìm phụ thân nói rõ ràng, khiến phụ thân quan tâm. Như vậy còn tốt hơn nhiều lần so với để ta đi nói.” Triệu Tình Lam nghĩ đến sủng nịnh của Ninh Mặc Hiên đối với mình, trong lòng cảm thấy vui vẻ, đáy mắt đuôi mày đều là nét cười.
 
-“Ninh thế tử? Là thế tử Ninh quốc công phủ? Tiểu thư có gặp Ninh thế tử sao? Bây giờ ngài ấy đang ở huyện Sơn Nam sao?” Thúy Vũ có chút kích động hỏi.
+“Ninh thế tử? Là thế tử Ninh Quốc công phủ? Tiểu thư có gặp Ninh thế tử sao? Bây giờ ngài ấy đang ở huyện Sơn Nam sao?” Thúy Vũ có chút kích động hỏi.
 
 Triệu Tình Lam vẫn luôn biết tâm tư của Thúy Vũ cho nên gật đầu nói: “Gặp ở trên đường, lần này huynh ấy vì thiên tai mà đến, căn bản chính là tự đâm đầu vào phiền phức, nhưng có huynh ấy ở đây ta nghĩ sẽ không có gì đáng ngại, cho nên mới yên tâm trở về cùng Nguyệt Hoa.”
 

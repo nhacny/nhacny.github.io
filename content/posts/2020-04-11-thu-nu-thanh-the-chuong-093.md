@@ -100,7 +100,7 @@ Mọi người vội vàng đứng lên nói đã rõ, lúc này Chu thị mới
 
 “Còn có một việc, nhân đây ta cũng nói luôn, hiện tại ta cũng đã già, thân thể không dùng được nữa, vậy nên sau này mọi chuyện trong nhà sẽ để cho Nhị tiểu thư và Nguyên di nương cùng xử lý, chuyện không quan trọng thì không cần báo đến ta.” Thời điểm mọi người cho là có thể đi được rồi thì lại nghe Chu thị nói.
 
-Nghe được lời này Triệu Tình Yên lập tức biến sắc. Nàng thật không hiểu tại sao phải để cho Triệu Tình Lam xử lý việc nhà, nàng mới là người được gả qua Vương phủ, nếu cần phải học quản gia thì cũng nên là nàng học, sao lại đến lượt nàng ta? Chẳng lẽ tỗ mẫu lớn tuổi nên hồ đồ rồi sao?
+Nghe được lời này Triệu Tình Yên lập tức biến sắc. Nàng thật không hiểu tại sao phải để cho Triệu Tình Lam xử lý việc nhà, nàng mới là người được gả qua vương phủ, nếu cần phải học quản gia thì cũng nên là nàng học, sao lại đến lượt nàng ta? Chẳng lẽ tỗ mẫu lớn tuổi nên hồ đồ rồi sao?
 
 Triệu Tình Lam nghe xong cũng có chút ngoài ý muốn, nàng vốn không có ý nghĩ này, đối với một người trùng sinh như nàng, có quản gia hay không, có học mấy thứ này hay không đều không có ý nghĩa, nhưng nếu tổ mẫu đã nói vậy, nàng cũng chỉ có thể làm mà thôi, nếu không còn không biết tổ mẫu sẽ có ý tưởng gì khác nữa.
 

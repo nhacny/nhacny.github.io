@@ -38,13 +38,13 @@ Mới vừa rồi lúc tiến vào, Ninh Mặc Hiên đã chú ý đến Triệu
 
 Vũ Dung thấy Ninh Mặc Hiên đi về phía bàn các nàng, cũng đứng lên thản nhiên cười nói: “Thật trùng hợp, không ngờ lại gặp Ninh thế tử ở Hương Tất cư này.”
 
-Thấy Vũ Dung đứng dậy làm lễ ra mắt, mấy tỷ muội khác cũng đứng lên, Thế tử Ninh quốc công phủ họ đều biết, nhưng không biết ở bên ngoài hắn lại khách khí như vậy. Xem ra mấy lời đồn đại bên ngoài về hắn cũng không tin được, mà cũng có thể hắn vì mối quan hệ giữa hai nhà nên mới tỏ ra khách khí với bọn họ.
+Thấy Vũ Dung đứng dậy làm lễ ra mắt, mấy tỷ muội khác cũng đứng lên, thế tử Ninh Quốc công phủ họ đều biết, nhưng không biết ở bên ngoài hắn lại khách khí như vậy. Xem ra mấy lời đồn đại bên ngoài về hắn cũng không tin được, mà cũng có thể hắn vì mối quan hệ giữa hai nhà nên mới tỏ ra khách khí với bọn họ.
 
 Triệu Tình Lam cũng nhẹ nhàng cười thi lễ, coi như là chào hỏi.
 
 “Đây không phải Triệu tiểu thư sao? Sức khỏe đã tốt rồi hả? Có cần tại hạ xem mạch cho tiểu thư không?”Ninh Mặc Hiên cười cười nói với Triệu Tình Lam.
 
-“Thời gian trước đã quấy rầy Ninh Thế tử rồi, nhờ phúc khí của ngài tiểu nữ mới có thể khỏi nhanh đến vậy, Tình Lam xin đa tạ Thế tử. Hiện giờ sức khỏe của Tình Lam đã rất tốt.” Triệu Tình Lam cũng cười nói với Ninh Mặc Hiên.
+“Thời gian trước đã quấy rầy Ninh thế tử rồi, nhờ phúc khí của ngài tiểu nữ mới có thể khỏi nhanh đến vậy, Tình Lam xin đa tạ thế tử. Hiện giờ sức khỏe của Tình Lam đã rất tốt.” Triệu Tình Lam cũng cười nói với Ninh Mặc Hiên.
 
 Nhưng không ngờ, hai người bọn họ nói vài câu như vậy vào tai người khác lại thành vấn đề, sau đó có một người đi đến, đứng trước mặt Triệu Tình Lam nói: “Còn tưởng Ninh thế tử nhìn trúng ai, thì ra là vị hôn thê chưa qua cửa nhà ta, chẳng qua hiện tại ta cũng không muốn thú một dâm phụ như vậy. Dù có xinh đẹp thì sao? Vẫn chỉ là một nữ nhân không tuân thủ nữ tắc. Cũng may ta còn chưa thú vào cửa, nếu không chẳng phải sẽ trở thành trò cười lớn nhất kinh thành?”
 

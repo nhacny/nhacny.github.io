@@ -26,15 +26,15 @@ Ninh phu nhân vừa nói xong đã thấy Ninh Mặc Hiên bước vào, khuôn
 
 “Mặc Hiên tới rồi à, con thật biết chọn thời gian để tới đó, là biết chỗ ta có khách quý đi.” Mặc dù Ninh phu nhân đã biết rõ nhưng vẫn không quên trêu chọc nhi tử một phen.
 
-“Triệu Tình Lam gặp qua Thế tử.” Triệu Tình Lam đặt ly trà trong tay xuống, đứng lên thi lễ với Ninh Mặc Hiên.
+“Triệu Tình Lam gặp qua thế tử.” Triệu Tình Lam đặt ly trà trong tay xuống, đứng lên thi lễ với Ninh Mặc Hiên.
 
 “Lam nhi, sao muội lại khách khí với ta vậy.” Ninh Mặc Hiên nhìn Triệu Tình Lam như vậy cảm thấy có chút lạ, hắn cũng không nhớ ra từ lúc nào nha đầu này lại quy củ như vậy, cách hành xử này thật ít thấy.
 
-“Trước kia là ở huyện Sơn Nam còn giờ là ở phủ Ninh quốc công, dù sao cũng không giống nhau được. Hôm nay Tình Lam là khách đến bái phỏng, lễ nghi cần thiết không thể bỏ được, nếu không truyền ra ngoài chỉ e sẽ bị người ta chê trách.” Triệu Tình Lam chậm rãi nói.
+“Trước kia là ở huyện Sơn Nam còn giờ là ở phủ Ninh Quốc công, dù sao cũng không giống nhau được. Hôm nay Tình Lam là khách đến bái phỏng, lễ nghi cần thiết không thể bỏ được, nếu không truyền ra ngoài chỉ e sẽ bị người ta chê trách.” Triệu Tình Lam chậm rãi nói.
 
 Thấy Triệu Tình Lam nói vậy, Ninh Mặc Hiên liền hiểu tâm tư của nàng, nha đầu này chính là bị người ta nói nhiều, giờ lại là lúc bị nhiều người chú ý vì vậy cũng quy củ hơn.
 
-Ninh phu nhân nhìn đôi bích nhân trước mắt, càng nhìn lại càng hài lòng, quả nhiên Mặc Hiên có mắt nhìn người, nữ hài tử như vậy sau này có thể đảm đương trọng trách của phủ Ninh quốc công, nếu thú được nữ hài tử như vậy, cũng coi như là phúc phận của Mặc Hiên.
+Ninh phu nhân nhìn đôi bích nhân trước mắt, càng nhìn lại càng hài lòng, quả nhiên Mặc Hiên có mắt nhìn người, nữ hài tử như vậy sau này có thể đảm đương trọng trách của phủ Ninh Quốc công, nếu thú được nữ hài tử như vậy, cũng coi như là phúc phận của Mặc Hiên.
 
 “Hôm nay không phải có rất nhiều vị tiểu thư đến sao, tại sao mẫu thân chỉ đưa Tình Lam tới đây vậy?” Ninh Mặc Hiên ngồi xuống cười nói.
 
@@ -102,9 +102,9 @@ Ninh lão phu nhân nghĩ cũng biết mình nói chuyện quá mức, vì vậy
 
 “Dạ, nhưng mẫu thân cũng biết, hài tử Mặc Hiên này từ nhỏ tính tình đã quật cường, việc nó đã cho là đúng thì dăm bữa nửa tháng khó mà khuyên được.” Muốn khuyên nhi tử của bà, vẫn là thôi đi, đừng nói không khuyên được, dù có thể khuyên, giữa Nhuế Tuyết và Tình Lam, bà vẫn cảm thấy Tình Lam tốt hơn, ít nhất đứa nhỏ này còn khiến bà cảm thấy có sức sống, không như Nhuế Tuyết, chẳng khác nào cái cọc gỗ.
 
-“Nếu thật sự không khuyên được thì để nó làm thiếp đi, muội muội nó không phải cũng đến phủ Dục thân vương làm thiếp đó sao? Làm thiếp nhà chúng ta cũng không tính là coi thường nó. Nhuế Tuyết trừ thân thể có hơi yếu thì cái gì cũng đều tốt, tính ra chính là người thích hợp nhất cho vị trí tức phụ nhà ta.” Bởi vì Ninh lão phu nhân đang nhắm mắt, lại không thấy Ninh phu nhân trả lời, nên nói tiếp: “Thôi, ngươi cũng bận rộn cả ngày rồi, về nghỉ ngơi trước đi, tối cũng không cần qua đây hầu hạ.”
+“Nếu thật sự không khuyên được thì để nó làm thiếp đi, muội muội nó không phải cũng đến phủ Dục Thân vương làm thiếp đó sao? Làm thiếp nhà chúng ta cũng không tính là coi thường nó. Nhuế Tuyết trừ thân thể có hơi yếu thì cái gì cũng đều tốt, tính ra chính là người thích hợp nhất cho vị trí tức phụ nhà ta.” Bởi vì Ninh lão phu nhân đang nhắm mắt, lại không thấy Ninh phu nhân trả lời, nên nói tiếp: “Thôi, ngươi cũng bận rộn cả ngày rồi, về nghỉ ngơi trước đi, tối cũng không cần qua đây hầu hạ.”
 
-“Dạ!” Ninh phu nhân thấy Ninh lão phu nhân nói vậy, lúc này mới lui xuống, có điều trong đầu lại không đồng ý chút nào với những lời này của Ninh lão phu nhân. Triệu gia có nữ nhi đến phủ Dục thân vương làm thiếp có thể so với chuyện này sao? Mẫu thân ruột của Triệu Tình Yên đó cũng chỉ là kỹ nữ lầu xanh, nhà mẹ đẻ không có địa vị gì. Giờ Triệu gia xuống dốc, không có nơi nương tựa nhưng Triệu Tình Lam lại khác, sau lưng con bé là phủ Khánh quốc công. Nếu bà nhìn không sai thì áo choàng trên người con bé là đồ từ trong cung truyền ra, chỉ sợ có tiền cũng không mua được, từ đó có thể thấy nương nương trong cung cũng rất xem trọng con bé. Nữ hài tử như vậy sao có thể đến nhà bà làm thiếp thất, dù con bé có vì Mặc Hiên mà chịu thiệt cầu toàn thì mấy thế lực phía sau con bé cũng sẽ không đồng ý. Ngoại tôn nữ của phủ Khánh quốc công, chất nữ của Sầm Mộ Nam, biểu muội ruột của Tĩnh phi nương nương, có cái nào mà không phải là mạ một tầng vàng, Triệu Tình Yên kia sao có thể so được.
+“Dạ!” Ninh phu nhân thấy Ninh lão phu nhân nói vậy, lúc này mới lui xuống, có điều trong đầu lại không đồng ý chút nào với những lời này của Ninh lão phu nhân. Triệu gia có nữ nhi đến phủ Dục Thân vương làm thiếp có thể so với chuyện này sao? Mẫu thân ruột của Triệu Tình Yên đó cũng chỉ là kỹ nữ lầu xanh, nhà mẹ đẻ không có địa vị gì. Giờ Triệu gia xuống dốc, không có nơi nương tựa nhưng Triệu Tình Lam lại khác, sau lưng con bé là phủ Khánh Quốc công. Nếu bà nhìn không sai thì áo choàng trên người con bé là đồ từ trong cung truyền ra, chỉ sợ có tiền cũng không mua được, từ đó có thể thấy nương nương trong cung cũng rất xem trọng con bé. Nữ hài tử như vậy sao có thể đến nhà bà làm thiếp thất, dù con bé có vì Mặc Hiên mà chịu thiệt cầu toàn thì mấy thế lực phía sau con bé cũng sẽ không đồng ý. Ngoại tôn nữ của phủ Khánh Quốc công, chất nữ của Sầm Mộ Nam, biểu muội ruột của Tĩnh phi nương nương, có cái nào mà không phải là mạ một tầng vàng, Triệu Tình Yên kia sao có thể so được.
 
 Huống hồ tính tình Mộ Vân bà cũng có chút hiểu rõ, bà ấy dù để Tình Lam gả vào nhà nghèo làm thê cũng nhất định không đồng ý để nữ nhi làm thiếp nhà khác.
 
@@ -116,25 +116,25 @@ Lại nói bên này Sầm mẫu mang mấy cô nương trở lại trong phủ,
 
 “Lão thái thái đâu đã già, chẳng qua là hôm nay thì tiết không tốt, cho nên mới không muốn vận động thôi.” Nhị phu nhân cười, nói.
 
-“Lại nói hôm nay Dịch quận vương vẫn đến, có điều lão thái thái ngài không ở nhà, mà chúng con cũng không thích hợp đi gặp cho nên để Mộ Vân ra tiếp, hai người nói chuyện một hồi lâu, cũng không biết là nói gì nữa.” Đại phu nhân chợt nhớ ra chuyện này, cho nên nói.
+“Lại nói hôm nay Dịch Quận vương vẫn đến, có điều lão thái thái ngài không ở nhà, mà chúng con cũng không thích hợp đi gặp cho nên để Mộ Vân ra tiếp, hai người nói chuyện một hồi lâu, cũng không biết là nói gì nữa.” Đại phu nhân chợt nhớ ra chuyện này, cho nên nói.
 
-“Con có để cho tiểu nha đầu dâng trà, thuận tiện nghe một chút, tựa hồ là nói đến Tình Lam, có điều nghe không được mấy câu, nếu Mộ Vân có thể để tâm đến một mảnh tình ý của Dịch quận vương thì thật tốt.” Tam phu nhân cũng nói: “Từ ngày đại cô nãi nãi nhà chúng ta trở về, cơ hồ mỗi ngày Dịch quận vương đều tới, một ngày cũng không gián đoạn, có thể thấy là rất để tâm.”
+“Con có để cho tiểu nha đầu dâng trà, thuận tiện nghe một chút, tựa hồ là nói đến Tình Lam, có điều nghe không được mấy câu, nếu Mộ Vân có thể để tâm đến một mảnh tình ý của Dịch Quận vương thì thật tốt.” Tam phu nhân cũng nói: “Từ ngày đại cô nãi nãi nhà chúng ta trở về, cơ hồ mỗi ngày Dịch Quận vương đều tới, một ngày cũng không gián đoạn, có thể thấy là rất để tâm.”
 
 “Lời này chúng ta nói một chút thì thôi, chứ đừng để người ngoài nghe được, mấy người các ngươi đều là tẩu tử, lúc nào rảnh cũng nên nói chuyện với Mộ Vân một chút, nó còn trẻ, cả đời không thể cứ sống vậy được.” Hiện giờ người Sầm mẫu lo nhất chính là tiểu nữ nhi này.
 
-“Mấy ngày nay con cũng khuyên muội ấy không ít, nếu không chỉ e hôm nay muội ấy cũng không chịu gặp Dịch quận vương đâu.” Đại phu nhân cười, nói: “Chúng con cũng chỉ có thể âm thầm khuyên nhủ, không dám nói nhiều, bằng không cô nãi nãi lại nghĩ mấy tẩu tử bọn con không dung được nàng, vậy thì thật không tốt.”
+“Mấy ngày nay con cũng khuyên muội ấy không ít, nếu không chỉ e hôm nay muội ấy cũng không chịu gặp Dịch Quận vương đâu.” Đại phu nhân cười, nói: “Chúng con cũng chỉ có thể âm thầm khuyên nhủ, không dám nói nhiều, bằng không cô nãi nãi lại nghĩ mấy tẩu tử bọn con không dung được nàng, vậy thì thật không tốt.”
 
 “Các ngươi nói cũng đúng, thôi, cứ để nó vậy đi. Nếu hai người có duyên phận tự nhiên sẽ ở cùng một chỗ, nếu không thì dù chúng ta có nói gì cũng vô ích.”
 
 “Lão thái thái nói phải, chuyện nhân duyên này tất cả đều phải dựa vào duyên phận.” Tam phu nhân nói.
 
-“Lại nói chuyện nhân duyên, ta chợt nhớ ra, hôm nay nhìn ý của Ninh lão phu nhân thì có vẻ là muốn cầu thân cho Ninh thế tử, tiếc là dòng chính nhà ta Dung nhi và Bình nhi đều đã có hôn phối, mấy đứa khác lại quá nhỏ, bằng không nếu có thể làm thông gia với phủ Ninh quốc công thì thật là chuyện tốt.” Nghĩ đến chuyện này Sầm mẫu lại có chút tiếc nuối.
+“Lại nói chuyện nhân duyên, ta chợt nhớ ra, hôm nay nhìn ý của Ninh lão phu nhân thì có vẻ là muốn cầu thân cho Ninh thế tử, tiếc là dòng chính nhà ta Dung nhi và Bình nhi đều đã có hôn phối, mấy đứa khác lại quá nhỏ, bằng không nếu có thể làm thông gia với phủ Ninh Quốc công thì thật là chuyện tốt.” Nghĩ đến chuyện này Sầm mẫu lại có chút tiếc nuối.
 
 “Con lại cảm thấy Lam nhi vô cùng tốt, không biết ý Ninh gia thế nào.” Nhị phu nhân suy nghĩ một lát rồi lại nói: “Đứa nhỏ Lam nhi này cái gì cũng tốt, so với Dung nhi và Bình nhi còn có nhiều mặt hơn, cái duy nhất không tốt là xuất thân, nếu không phải vì có loại phụ thân như Triệu Tĩnh Nguyên, e là đã tốt hơn nhiều.”
 
 “Hôm nay ta thấy ý của Ninh lão phu nhân có vẻ như là không coi trọng Lam nhi lắm, ngược lại còn thấy bên họ có một ngoại tôn nữ tên Nhuế Tuyết, nhìn cũng là một tiểu mỹ nhân, xem chừng là người hợp ý Ninh lão phu nhân.” Sầm mẫu nói tiếp.
 
-“Nhuế Tuyết này có lẽ chính là tiểu thư của phủ Bác Lăng hầu, con nghe nói tiểu thư của phủ Ninh quốc công gả đến phủ Bác Lăng hầu sinh được hai nhi một nữ, nữ nhi hình như tên là Nhuế Tuyết. Nếu đúng là tiểu thư phủ Bác Lăng hầu thì cũng coi như là môn đăng hộ đối rồi. Có được nhân cử như vậy, có lẽ nhà họ cũng sẽ không chọn nhà khác nữa đâu.” Nhị phu nhân nói.
+“Nhuế Tuyết này có lẽ chính là tiểu thư của phủ Bác Lăng Hầu, con nghe nói tiểu thư của phủ Ninh Quốc công gả đến phủ Bác Lăng Hầu sinh được hai nhi một nữ, nữ nhi hình như tên là Nhuế Tuyết. Nếu đúng là tiểu thư phủ Bác Lăng Hầu thì cũng coi như là môn đăng hộ đối rồi. Có được nhân cử như vậy, có lẽ nhà họ cũng sẽ không chọn nhà khác nữa đâu.” Nhị phu nhân nói.
 
 “Thôi, chuyện nhà người ta chúng ta quan tâm làm gì, chuyện của Diễm Hồng cũng không cần chúng ta quan tâm, nhưng hôn sự của Lam nhi thì không thể không chú ý được.” Đại phu nhân nói.
 

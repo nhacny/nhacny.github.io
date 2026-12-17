@@ -18,7 +18,7 @@ excerpt: "“Mẫu thân, người nói phụ thân đồng ý để Lam nhi the
 
 “Mẫu thân, để phụ thân đồng ý, chắc người cũng phải hao không ít tâm tư đi.” Triệu Tình Lam chỉ cần nhìn mẫu thân đã cảm thấy mới rồi nói chuyện với phụ thân hẳn đã khiến mẫu thân tốn không ít tâm tư, đã từng là người chung chăn chung gối, chuyện đi đến nước này, nếu không phải vì nàng, có lẽ mẫu thân cũng không muốn gặp lại phụ thân nữa.
 
-“Không có gì, ta chỉ đồng ý với phụ thân con, từ nay về sau sẽ không nhắc đến chuyện lúc trước nữa, cũng đảm bảo Khánh quốc công phủ sẽ không nhúng tay vào chuyện của hắn.” Sầm Mộ Vân từ ái sờ tóc nữ nhi, cười nói: “Ta là mẫu thân con, vì con ta nguyện ý làm bất cứ chuyện gì. Có điều lần này tha cho Vân Tụ, mẫu thân có chút không cam tâm.”
+“Không có gì, ta chỉ đồng ý với phụ thân con, từ nay về sau sẽ không nhắc đến chuyện lúc trước nữa, cũng đảm bảo Khánh Quốc công phủ sẽ không nhúng tay vào chuyện của hắn.” Sầm Mộ Vân từ ái sờ tóc nữ nhi, cười nói: “Ta là mẫu thân con, vì con ta nguyện ý làm bất cứ chuyện gì. Có điều lần này tha cho Vân Tụ, mẫu thân có chút không cam tâm.”
 
 Mỗi lần nghĩ đến lòng dạ ác độc đó của Vân Tụ, Sầm Mộ Vân lại cảm thấy có chút không cam tâm, dù sao nếu không phải là may mắn, thì bà đã mất đi nữ nhi này. Nhưng hiện giờ vì có thể mang Lam nhi đi, bà chỉ có thể chấp nhận không so đo chuyện đã qua, vậy nên cũng không thể lại hỏi chuyện của Vân Tụ.
 
@@ -142,7 +142,7 @@ Triệu Tình Lam thầm cảm thán trong lòng, nếu như không phải gia �
 
 “Tại sao? Chẳng lẽ muội thấy ta không tốt, không xứng với muội? Hay muội để ý thân phận của ta?” Trái lại, Ninh Mặc Hiên có chút sốt ruột hỏi, từ ngày nghe được đối thoại của nàng và mẫu thân, hắn vẫn luôn nghĩ, phải làm thế nào để có thể nói cho nàng biết tâm tư của mình.
 
-“Không phải, đại ca rất tốt, sao lại không xứng với muội. Có điều Lam nhi là nữ tử đã bị từ hôn, đồng thời cũng là nữ nhi thứ xuất của một quan viên bị cách chức, đương nhiên là không xứng với thể tử Ninh quốc công phủ.” Triệu Tình Lam lắc đầu, vẻ mặt khó xử, nhưng cuối cùng vẫn nói ra những điều chôn giấu trong lòng.
+“Không phải, đại ca rất tốt, sao lại không xứng với muội. Có điều Lam nhi là nữ tử đã bị từ hôn, đồng thời cũng là nữ nhi thứ xuất của một quan viên bị cách chức, đương nhiên là không xứng với thể tử Ninh Quốc công phủ.” Triệu Tình Lam lắc đầu, vẻ mặt khó xử, nhưng cuối cùng vẫn nói ra những điều chôn giấu trong lòng.
 
 “Muội cảm thấy ta sẽ để ý những chuyện đó sao?” Ninh Mặc Hiên nhíu mày hỏi. Không lẽ trong mắt nàng, hắn là người như vậy? Sẽ để ý nhiều thứ như vậy?
 
@@ -158,7 +158,7 @@ Triệu Tình Lam nghe Ninh Mặc Hiên nói vậy, không biết phải trả l
 
 “Ta đã nghĩ rất lâu rồi, chỉ chờ tin tức của muội thôi.” Ninh Mặc Hiên nhìn Triệu Tình Lam, giọng điệu có chút buông lỏng, vội vàng nói.
 
-“Nhìn mẫu thân, muội có chút sợ chuyện hôn nhân, dù gì thì mẫu thân muội cũng là đích nữ đại tiểu thư Khánh quốc công phủ, nhưng đến cuối cùng cũng gặp phải cảnh ngộ như vậy, huống chi là muội.” Lúc nói những lời này, Triệu Tình Lam khó giấu được sự cô đơn trong mắt.
+“Nhìn mẫu thân, muội có chút sợ chuyện hôn nhân, dù gì thì mẫu thân muội cũng là đích nữ Đại tiểu thư Khánh Quốc công phủ, nhưng đến cuối cùng cũng gặp phải cảnh ngộ như vậy, huống chi là muội.” Lúc nói những lời này, Triệu Tình Lam khó giấu được sự cô đơn trong mắt.
 
 Ninh Mặc Hiên nhìn mà đau lòng, vội nói: “Lam nhi an tâm, ta nhất định sẽ không bạc tình như phụ thân muội, nếu như muội có thể gả cho ta, Ninh Mặc Hiên ta thề với trời đất, đời này chỉ có một thê tử duy nhất là muội.”
 

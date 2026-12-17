@@ -12,15 +12,15 @@ excerpt: "“Nhưng, từ trước tới nay bản Thế tử chỉ làm theo s�
 
 *Editor: Búnn & tử đinh hương*
 
-“Nhưng, từ trước tới nay bản Thế tử chỉ làm theo sở thích, mặc kệ bởi vì nguyên nhân gì tới xem bệnh cho tiểu thư, nhưng nếu như trong lòng ta không thoải mái, ta cũng sẽ không bận tâm người khác như thế nào.” Ninh Mặc Hiên khoan thai tự đắc thưởng thức cây quạt trong tay mình, cười nói.
+“Nhưng, từ trước tới nay bản thế tử chỉ làm theo sở thích, mặc kệ bởi vì nguyên nhân gì tới xem bệnh cho tiểu thư, nhưng nếu như trong lòng ta không thoải mái, ta cũng sẽ không bận tâm người khác như thế nào.” Ninh Mặc Hiên khoan thai tự đắc thưởng thức cây quạt trong tay mình, cười nói.
 
 Xuất thân quý tộc giống nhau, sao Triệu Tình Lam có thể không biết vị thần y trẻ tuổi nổi danh kinh thành này, huống chi Triệu Tình Lam lại sống hơn mấy năm so với người khác,càng biết thêm không ít chuyện của vị thiếu niên anh tài này, trong lòng biết hắn đang nói sự thật.
 
-“Tiểu nữ cảm thấy, lúc này tâm tình của Thế tử cũng không tệ lắm.” Triệu Tình Lam cười cười mà nói ra, “Bởi vì tâm tình không tệ mà Thế tử sẽ giúp tiểu nữ một tay chứ?”
+“Tiểu nữ cảm thấy, lúc này tâm tình của thế tử cũng không tệ lắm.” Triệu Tình Lam cười cười mà nói ra, “Bởi vì tâm tình không tệ mà thế tử sẽ giúp tiểu nữ một tay chứ?”
 
 Ninh thế tử lại tò mò, tại sao tiểu nữ tử này cho rằng bây giờ tâm tình hắn không tệ đây?”Tại sao tiểu thư có thể cho là như vậy?”
 
-“Bởi vì ta vừa mới nghe được tiếng cười khẽ của Thế tử, nghe ra tâm tình Thế tử không tệ.” Đương nhiên Triệu Tình Lam có nắm chắc mới nói như vậy.
+“Bởi vì ta vừa mới nghe được tiếng cười khẽ của thế tử, nghe ra tâm tình thế tử không tệ.” Đương nhiên Triệu Tình Lam có nắm chắc mới nói như vậy.
 
 “Được, ta thừa nhận, tâm tình của ta không tệ, nhưng, cho dù tâm tình của ta không tệ cũng không thể trở thành lý do để ta nhất định phải giúp ngươi. Xưa nay con người của ta không thích làm chuyện lỗ vốn, nếu như ——” Ninh Mặc Hiên như có điều suy nghĩ nhìn rèm trên giường một chút, giống như muốn xuyên thấu.
 
@@ -54,12 +54,12 @@ Mặc dù khẳng định rất rõ ràng rằng Ninh Mặc Hiên đang uy hiế
 
 “Cho dù nói thế nào thì Ninh thế tử cũng là công tử sinh ra ở thế gia, sao lại có thể uy hiếp một tiểu thư khuê các nho nhỏ như ta? Nếu truyền ra, có lẽ mặt mũi của Ninh thế tử cũng khó coi.” Mặc dù đã chuẩn bị lộ diện xong, nhưng nên nói thì nói, Triệu Tình Lam còn một câu chưa nói ra.
 
-“Tiểu thư sai lầm rồi, bản Thế tử vốn cũng không phải là người kim quý gì, đương nhiên cũng không để ý một chút danh dự không đáng bao nhiêu tiền, người bên ngoài thích nói thế nào thì nói thế đó, bản Thế tử nghe thì mắt cũng sẽ không nháy một cái. Ngược lại danh dự của Triệu tiểu thư, chỉ sợ còn đáng tiền hơn mấy phần so với tại hạ.” Nghe lời nói của Triệu Tình Lam, Ninh Mặc Hiên càng cảm thấy cô nương này thú vị, cho nên không nhịn được trêu chọc tiếp.
+“Tiểu thư sai lầm rồi, bản thế tử vốn cũng không phải là người kim quý gì, đương nhiên cũng không để ý một chút danh dự không đáng bao nhiêu tiền, người bên ngoài thích nói thế nào thì nói thế đó, bản thế tử nghe thì mắt cũng sẽ không nháy một cái. Ngược lại danh dự của Triệu tiểu thư, chỉ sợ còn đáng tiền hơn mấy phần so với tại hạ.” Nghe lời nói của Triệu Tình Lam, Ninh Mặc Hiên càng cảm thấy cô nương này thú vị, cho nên không nhịn được trêu chọc tiếp.
 
-“Thật ra thì cũng chỉ là gặp mặt với Thế tử mà thôi, vốn cũng không phải chuyện lớn gì, nhưng hôm nay quần áo của tiểu nữ không chỉnh tề, chỉ sợ dơ bẩn hai mắt của Thế tử, cho nên mới đùn đẩy trốn tránh, nếu như Thế tử nhất định muốn gặp tiểu nữ, ngày khác gặp mặt cũng không phải không được.” Triệu Tình Lam nghĩ tới có thể kéo dài một lát thì một lát đi, dù sao tình trạng hôm nay của nàng thật sự không thích hợp gặp người ngoài.
+“Thật ra thì cũng chỉ là gặp mặt với thế tử mà thôi, vốn cũng không phải chuyện lớn gì, nhưng hôm nay quần áo của tiểu nữ không chỉnh tề, chỉ sợ dơ bẩn hai mắt của thế tử, cho nên mới đùn đẩy trốn tránh, nếu như thế tử nhất định muốn gặp tiểu nữ, ngày khác gặp mặt cũng không phải không được.” Triệu Tình Lam nghĩ tới có thể kéo dài một lát thì một lát đi, dù sao tình trạng hôm nay của nàng thật sự không thích hợp gặp người ngoài.
 
-Ninh Mặc Hiên chỉ cúi đầu trầm tư một chút, sau đó cười nói: “Nếu như thế, ngày mai bản Thế tử còn có thể đến thăm, hi vọng đến lúc đó không cần tìm thêm cớ từ chối mới phải. Về phần tôn tổ mẫu bên này, ta nhất định chu toàn cho tiểu thư.”
+Ninh Mặc Hiên chỉ cúi đầu trầm tư một chút, sau đó cười nói: “Nếu như thế, ngày mai bản thế tử còn có thể đến thăm, hi vọng đến lúc đó không cần tìm thêm cớ từ chối mới phải. Về phần tôn tổ mẫu bên này, ta nhất định chu toàn cho tiểu thư.”
 
 Cũng nghĩ được, vì lừa gạt được những người này, bây giờ mặt mũi của vị Triệu tiểu thư này nhất định nhìn không tốt chút nào, mọi người đều có lòng thích cái đẹp, hắn cũng không cần gắng gượng nữa, nhưng nếu như nàng mắc bệnh nặng, coi như hắn có nghĩa vụ tới chẩn mạch kê đơn cho nàng, cho dù mỗi ngày tới đây một chuyến cũng chẳng có chuyện gì lạ, vả lại chờ một ngày là được.
 
-Triệu Tình Lam cảm thấy đây thật sự là niềm vui ngoài ý muốn, cho nên tất nhiên vô cùng vui vẻ, nhưng mà vẫn không quên dặn dò: “Nếu như thế, còn phải làm phiền Thế tử nói cho cữu cữu ta biết một tiếng, nói ta không sao, để ông ấy không cần lo lắng.”
+Triệu Tình Lam cảm thấy đây thật sự là niềm vui ngoài ý muốn, cho nên tất nhiên vô cùng vui vẻ, nhưng mà vẫn không quên dặn dò: “Nếu như thế, còn phải làm phiền thế tử nói cho cữu cữu ta biết một tiếng, nói ta không sao, để ông ấy không cần lo lắng.”

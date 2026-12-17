@@ -58,7 +58,7 @@ Bởi vì trước đó Triệu Tình Lam vốn không có bệnh nên mấy ng�
 
 “Ah, đến cùng là bệnh gì mà phải nhất định mời Ninh thế tử đến mới có thể trị? Không lẽ là bệnh tương tư?” Triệu Tình Yên ngồi bên cạnh, giọng điệu chua loét nói.
 
-Ninh thế tử đó nàng cũng đã gặp qua vài lần, quả thật là vô cùng tuấn mỹ, chỉ tiếc là nàng và hắn không có chút thân cận gì, nếu như hắn có thể đối với nàng tốt một chút, thì nàng cũng chẳng thèm tới Dục thân vương phủ làm thiếp, cứ trực tiếp đi tìm hắn là được.
+Ninh thế tử đó nàng cũng đã gặp qua vài lần, quả thật là vô cùng tuấn mỹ, chỉ tiếc là nàng và hắn không có chút thân cận gì, nếu như hắn có thể đối với nàng tốt một chút, thì nàng cũng chẳng thèm tới Dục Thân vương phủ làm thiếp, cứ trực tiếp đi tìm hắn là được.
 
 Nghĩ tới nghĩ lui, có lẽ tất cả là do lần trước Ninh thế tử đến trị bệnh cho Triệu Tình Lam rồi nảy sinh tình cảm gì đó nên mới không để ý đến nàng. Giờ nha đầu này cứ khăng khăng đòi Ninh thế tử đến coi bệnh cho nàng ta, thật không biết là nàng ta bệnh thật hay giả nữa.
 
@@ -80,7 +80,7 @@ Triệu Tình Yên thật không muốn qua thăm Triệu Tình Lam, theo ý nà
 
 Chu thị thấy Triệu Tình Yên và Triệu Tình Nhiên có vẻ không muốn đi, nên nói: “Hai đứa còn đứng đây làm gì nữa? Không nghe thấy lời ta vừa nói sao?”
 
-Hai nha đầu này quả nhiên là do tiện nhân Lộ thị kia dạy dỗ, một chút tình thân cũng không có, nói gì thì nói, Triệu Tình Lam vẫn là tỷ tỷ ruột của bọn nó, tại sao bọn nó lại có thể có thái độ như vậy được? Nhất là Tình Yên, cũng sắp phải gả đi làm người của Vương phủ rồi, sao lại không biết đối nhân xử thế chút nào như vậy chứ? Dù trong lòng nó có không thoải mái, chẳng lẽ không thể che giấu một chút? Làm chuyện gì cũng để cho người ta liếc mắt đã nhận ra, sau này đến vương phủ e là khó mà sống yên ổn được.
+Hai nha đầu này quả nhiên là do tiện nhân Lộ thị kia dạy dỗ, một chút tình thân cũng không có, nói gì thì nói, Triệu Tình Lam vẫn là tỷ tỷ ruột của bọn nó, tại sao bọn nó lại có thể có thái độ như vậy được? Nhất là Tình Yên, cũng sắp phải gả đi làm người của vương phủ rồi, sao lại không biết đối nhân xử thế chút nào như vậy chứ? Dù trong lòng nó có không thoải mái, chẳng lẽ không thể che giấu một chút? Làm chuyện gì cũng để cho người ta liếc mắt đã nhận ra, sau này đến vương phủ e là khó mà sống yên ổn được.
 
 Triệu Tình Yên và Triệu Tình Nhiên không còn cách nào khác, đành phải đi theo Chu thị. Thôi thì qua đó xem bộ dáng bệnh tật của nàng ta vậy, như vậy nhìn không cũng thấy sảng khoái rồi. Mà lần này nàng ta bệnh chết luôn đi thì càng tốt.
 
@@ -114,9 +114,9 @@ Trong suy nghĩ của Xảo Nguyên, nàng và Triệu Tình Lam thuộc cùng m
 
 “Nghe nói bình thường Ninh thế tử không dễ dàng xem bệnh cho người khác, chúng ta có thể mời hắn sao? Ngay cả hoàng thân quốc thích trong Kinh thành cũng chưa chắc đã được hắn coi bệnh.” Xảo Nguyên lo lắng nói. Hiện giờ Triệu gia còn có thể diện mời người như vậy đến coi bệnh cho Nhị tiểu thư sao?
 
-“Người khác trong phủ chúng ta thì chưa chắc, nhưng nếu là Tình Lam thì hắn sẽ tới, lần trước có thể giúp trị bệnh, lần này đương nhiên cũng có thể.” Về chuyện này thì Chu thị không lo lắng tẹo nào, quan hệ giữa Khánh quốc công phủ và Ninh quốc công phủ không tệ, mấy đời qua lại, thân tích dây dưa cũng không ít, nể mặt Khánh quốc công phủ, Ninh Mặc Hiên chắc chắn sẽ tới.
+“Người khác trong phủ chúng ta thì chưa chắc, nhưng nếu là Tình Lam thì hắn sẽ tới, lần trước có thể giúp trị bệnh, lần này đương nhiên cũng có thể.” Về chuyện này thì Chu thị không lo lắng tẹo nào, quan hệ giữa Khánh Quốc công phủ và Ninh Quốc công phủ không tệ, mấy đời qua lại, thân tích dây dưa cũng không ít, nể mặt Khánh Quốc công phủ, Ninh Mặc Hiên chắc chắn sẽ tới.
 
-Nghe Chu thị nói vậy, Xảo Nguyên cũng nhớ ra, thật vậy, trước kia khi phu nhân còn chưa rời đi, quan hệ giữa Triệu gia và Ninh quốc công phủ cũng coi như là tốt. Tiếc rằng hiện giờ phu nhân đã rời đi, quan hệ giữa hai nhà cũng vì thế mà không còn. Nhưng Nhị tiểu thư là nữ nhi ruột của phu nhân, vậy nên đương nhiên sẽ không giống những người khác, trước kia Ninh thế tử coi bệnh cho tiểu thư cũng là do phu nhân phó thác, vậy nên lần này chắc Ninh thế tử vẫn sẽ nể mặt phu nhân mà đến thôi. Nghĩ xong, Xảo Nguyên gật gật đầu tỏ ý đã hiểu, sau đó cũng không nói gì thêm.
+Nghe Chu thị nói vậy, Xảo Nguyên cũng nhớ ra, thật vậy, trước kia khi phu nhân còn chưa rời đi, quan hệ giữa Triệu gia và Ninh Quốc công phủ cũng coi như là tốt. Tiếc rằng hiện giờ phu nhân đã rời đi, quan hệ giữa hai nhà cũng vì thế mà không còn. Nhưng Nhị tiểu thư là nữ nhi ruột của phu nhân, vậy nên đương nhiên sẽ không giống những người khác, trước kia Ninh thế tử coi bệnh cho tiểu thư cũng là do phu nhân phó thác, vậy nên lần này chắc Ninh thế tử vẫn sẽ nể mặt phu nhân mà đến thôi. Nghĩ xong, Xảo Nguyên gật gật đầu tỏ ý đã hiểu, sau đó cũng không nói gì thêm.
 
 Lúc đến cửa phòng Triệu Tình Lam, Nguyệt Hoa đã sớm không còn ở đó, chỉ còn Hồng Linh canh chừng bên người Triệu Tình Lam cứ khóc mãi không ngừng.
 

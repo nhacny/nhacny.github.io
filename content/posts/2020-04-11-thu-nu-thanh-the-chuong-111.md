@@ -16,11 +16,11 @@ Trong lòng Triệu Tình Lam sao có thể không khó chịu, bản thân nàn
 
 “Hài tử, khổ cho con rồi. Mẫu thân biết, trong lòng con khổ sở, nhưng nếu không vậy mẫu thân sợ sau này con còn phải chịu tổn thương lớn hơn bây giờ.” Trong lòng Sầm Mộ Vân thực sự lo sợ, nửa đời này bà phải chịu nhiều đau khổ đường nhân duyên nên không hy vọng nữ nhi sẽ dẫm phải vết xe đổ của bà.
 
-Dù Ninh gia và Khánh quốc công phủ môn đăng hậu đối, nhưng Lam nhi lại không phải tiểu thư phủ Khánh quốc công, nếu Lam nhi là tiểu thư phủ Khánh quốc công thì đã không phải suy nghĩ nhiều, đó chính là một mối duyên tốt nhiều người chúc mừng, nhưng đáng tiếc Lam nhi lại không phải, dù hiện giờ Lam nhi có sống với bà thì cũng không thể thay đổi được sự thật, con bé vẫn luôn là người Triệu gia.
+Dù Ninh gia và Khánh Quốc công phủ môn đăng hậu đối, nhưng Lam nhi lại không phải tiểu thư phủ Khánh Quốc công, nếu Lam nhi là tiểu thư phủ Khánh Quốc công thì đã không phải suy nghĩ nhiều, đó chính là một mối duyên tốt nhiều người chúc mừng, nhưng đáng tiếc Lam nhi lại không phải, dù hiện giờ Lam nhi có sống với bà thì cũng không thể thay đổi được sự thật, con bé vẫn luôn là người Triệu gia.
 
 “Mẫu thân, con biết là người cũng chỉ vì muốn tốt cho con, vậy nên con sẽ luôn nhắc nhở chính mình, Ninh Mặc Hiên không phải là người mà con có thể với tới.” Triệu Tình Lam cầm tay mẫu thân, nói.
 
-“Hài tử, trên đời này hôn nhân cần phải môn đăng hậu đối, nếu hai người không xứng đôi nhưng vẫn miễn cưỡng đến với nhau thì sẽ không thể nào hạnh phúc được. Mặc dù con là nữ nhi của ta, nhưng con cũng là nữ nhi Triệu gia, lúc người khác nhắc đến con, sẽ không nói con là ngoại sinh nữ của phủ Khánh quốc công, mà sẽ nói con là tiểu thư Vạn an hầu, con cũng biết đó, từ sau khi xảy ra những chuyện trước kia, trong mắt người khác Triệu gia là cái dạng gì, mà con cũng không tránh khỏi bị ảnh hưởng.” Sầm Mộ Vân cầm ngược lại tay nữ nhi, lần nói chuyện này giữa hai mẫu nữ, có những lúc trong lòng bà không tránh khỏi thương cảm, để cho nữ nhi mới mười mấy tuổi phải nhận thức những điều này, người làm mẫu thân như bà thật thất trách, lẽ ra hài tử này phải được hưởng cuộc sống tươi đẹp trong vòng tay che chở của gia đình mới đúng.
+“Hài tử, trên đời này hôn nhân cần phải môn đăng hậu đối, nếu hai người không xứng đôi nhưng vẫn miễn cưỡng đến với nhau thì sẽ không thể nào hạnh phúc được. Mặc dù con là nữ nhi của ta, nhưng con cũng là nữ nhi Triệu gia, lúc người khác nhắc đến con, sẽ không nói con là ngoại sinh nữ của phủ Khánh Quốc công, mà sẽ nói con là tiểu thư Vạn An Hầu, con cũng biết đó, từ sau khi xảy ra những chuyện trước kia, trong mắt người khác Triệu gia là cái dạng gì, mà con cũng không tránh khỏi bị ảnh hưởng.” Sầm Mộ Vân cầm ngược lại tay nữ nhi, lần nói chuyện này giữa hai mẫu nữ, có những lúc trong lòng bà không tránh khỏi thương cảm, để cho nữ nhi mới mười mấy tuổi phải nhận thức những điều này, người làm mẫu thân như bà thật thất trách, lẽ ra hài tử này phải được hưởng cuộc sống tươi đẹp trong vòng tay che chở của gia đình mới đúng.
 
 “Mẫu thân, sao con lại không biết, dù cho con có muốn hay không, vẫn không thể phủ nhận mình chính là nữ nhi Triệu gia.” Đời này kiếp này nàng chỉ có thể mang theo cái gông xiềng mang tên Triệu gia mà sống qua ngày.
 
@@ -36,13 +36,13 @@ Sáng sớm hôm sau, Nguyệt Hoa và Mạc Hàm kéo nhau đi chợ, không l�
 
 “Hay là chúng ta qua chỗ ngoại tổ mẫu con trước, lần này ta đi lâu như vậy, trong lòng ngoại tổ mẫu con nhất định là sẽ nhớ, hơn nữa cũng tiện đường mang luôn những thứ đồ này qua đó.” Sầm Mộ Vân có chút nhớ mẫu thân của bà, ban đầu lúc rời Kinh thành cũng là vội vội vàng vàng, chỉ cho người gửi mẫu thân một phong thư, đoán chừng mẫu thân nhận được thư như vậy sẽ lo lắng cho bà và nữ nhi, giờ bà đưa Lam nhi vẫn bình an đến đó mới có thể khiến mẫu thân an tâm được.
 
-Không lâu sau, xe ngựa đã đến trước cổng phủ Khánh quốc công.
+Không lâu sau, xe ngựa đã đến trước cổng phủ Khánh Quốc công.
 
 “Dì, đã đến rồi.” Ninh Mặc Hiên đứng bên ngoài, nói.
 
-Sầm Mộ Vân vén rèm, nhìn ra bên ngoài, quả nhiên là đã đến cổng phủ Khánh quốc công.
+Sầm Mộ Vân vén rèm, nhìn ra bên ngoài, quả nhiên là đã đến cổng phủ Khánh Quốc công.
 
-“Tiểu chất không hỏi đã đưa dì đến phủ Khánh quốc công, dì sẽ không để ý chứ ạ? Chẳng qua tiểu chất nghĩ Sầm nãi nãi không có tin tức của hai người thời gian dài như vậy nhất định sẽ rất nhớ, mà giờ trở lại, có lẽ dì cũng muốn qua gặp nãi nãi và mấy vị thúc thúc.” Ninh Mặc Hiên nhìn Sầm Mộ Vân, hỏi.
+“Tiểu chất không hỏi đã đưa dì đến phủ Khánh Quốc công, dì sẽ không để ý chứ ạ? Chẳng qua tiểu chất nghĩ Sầm nãi nãi không có tin tức của hai người thời gian dài như vậy nhất định sẽ rất nhớ, mà giờ trở lại, có lẽ dì cũng muốn qua gặp nãi nãi và mấy vị thúc thúc.” Ninh Mặc Hiên nhìn Sầm Mộ Vân, hỏi.
 
 “Quả nhiên là một hài tử biết săn sóc, ngươi nói đúng, thời gian này ta không ở đây nhất định sẽ khiến mẫu thân lo lắng, giờ trở lại, đương nhiên là phải đến thỉnh an rồi.” Sầm Mộ Vân thực lòng yêu thích Ninh Mặc Hiên, khuôn mặt tràn đầy vui vẻ, nói: “Trên cái xe ngựa phía sau là quà cho phụ mẫu ngươi, ngươi mang về trước, giúp dì chảo hỏi, qua mấy ngày dì sẽ sang thăm mẫu thân ngươi.”
 
@@ -52,9 +52,9 @@ Triệu Tình Lam là một người cẩn thận, ban đầu lúc chọn mua đ
 
 “Ngươi vừa đi là đi một thời gian dài như vậy, chắc phụ mẫu ngươi cũng rất lo lắng, ngươi nhanh về thỉnh an họ đi, cũng để cho họ an tâm.” Sầm Mộ Vân gật đầu nói.
 
-Ninh Mặc Hiên nhìn về phía xe ngựa, nhưng không thấy Triệu Tình Lam ló đầu ra, vì vậy chỉ có thể lưu luyến cáo từ, lên ngựa, đi về phía phủ Ninh quốc công.
+Ninh Mặc Hiên nhìn về phía xe ngựa, nhưng không thấy Triệu Tình Lam ló đầu ra, vì vậy chỉ có thể lưu luyến cáo từ, lên ngựa, đi về phía phủ Ninh Quốc công.
 
-Bên này Nguyệt Minh tiến lên gõ cửa, người tới thấy là Nguyệt Minh, lại nghe nói là đại tiểu thư mang theo biểu tiểu thư trở lại, trong lòng không biết là vui vẻ đến đâu rồi, vội vàng mở, một mặt bảo gã sai vặt vào thông báo cho Sầm mẫu, một mặt tiến lên giúp mẫu nữ Triệu Tình Lam xuống ngựa, đồng thời giúp chuyển những thứ khác vào trong.
+Bên này Nguyệt Minh tiến lên gõ cửa, người tới thấy là Nguyệt Minh, lại nghe nói là Đại tiểu thư mang theo biểu tiểu thư trở lại, trong lòng không biết là vui vẻ đến đâu rồi, vội vàng mở, một mặt bảo gã sai vặt vào thông báo cho Sầm mẫu, một mặt tiến lên giúp mẫu nữ Triệu Tình Lam xuống ngựa, đồng thời giúp chuyển những thứ khác vào trong.
 
 Sầm mẫu nhận được tin vội vàng ra cổng viện của mình chờ, khi thấy được hai mẫu nữ Sầm Mộ Vân và Triệu Tình Lam, Sầm mẫu vội vàng tiến lên ôm lấy nữ nhi, lão lệ tung hoành.
 

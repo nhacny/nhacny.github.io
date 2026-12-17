@@ -116,7 +116,7 @@ Triệu Tình Lam cũng cảm thấy có lý nên đồng ý, chỉ có Vũ Như
 
 “Lam tỷ tỷ, đại ca ca này là ai vậy?” Vũ Như nhịn một thời gian lâu như vậy, cuối cùng không kìm được hỏi.
 
-“Huynh ấy là Ninh Mặc Hiên, Thế tử phủ Ninh quốc công, có điều Như nhi à, lát nữa dù gặp ai bọn muội cũng không được nói là chúng ta vừa gặp Ninh thế tử nhé, muội phải nhớ kỹ, nãy giờ chỉ có bốn người chúng ta ngồi đây đắp người tuyết thôi đó.” Triệu Tình Lam không quên dặn dò lại Vũ Như một lần nữa.
+“Huynh ấy là Ninh Mặc Hiên, thế tử phủ Ninh Quốc công, có điều Như nhi à, lát nữa dù gặp ai bọn muội cũng không được nói là chúng ta vừa gặp Ninh thế tử nhé, muội phải nhớ kỹ, nãy giờ chỉ có bốn người chúng ta ngồi đây đắp người tuyết thôi đó.” Triệu Tình Lam không quên dặn dò lại Vũ Như một lần nữa.
 
 “Không thể nói với bất kỳ ai sao? Ngay cả Dung tỷ tỷ và Bình tỷ tỷ cũng không thể nói sao?” Vũ Như trừng to mắt hỏi.
 

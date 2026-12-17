@@ -20,17 +20,17 @@ excerpt: "“Nhi tử ra mắt mẫu thân!” Ngay cả không phải là mẫu
 
 “Chuyện gấp gáp mà khiến hôm nay ngươi phải tới đây để nói là chuyện gì?” Chu thị nhận ly trà trong tay nha đầu, nói câu được câu không, thổi bọt phía trên ly trà.
 
-Triệu Tĩnh Hồng đã sớm dự liệu, Chu thị sẽ không cho mình sắc mặt tốt, nhưng chuyện hôm nay rất khẩn cấp, chuyến này mình không thể không đi, bằng không, hầu phủ này bị phá hủy, đối với người làm quan như mình mà nói thì dù thế nào cũng không phải là chuyện tốt.
+Triệu Tĩnh Hồng đã sớm dự liệu, Chu thị sẽ không cho mình sắc mặt tốt, nhưng chuyện hôm nay rất khẩn cấp, chuyến này mình không thể không đi, bằng không, Hầu phủ này bị phá hủy, đối với người làm quan như mình mà nói thì dù thế nào cũng không phải là chuyện tốt.
 
-“Mẫu thân, nhi tử ở trong triều có nghe nói, Khánh quốc công phủ đã tố cáo Vạn An hầu phủ lên đại đường hình bộ, Lưu đại nhân của Hình bộ đã nhận vụ án này, bảo là sẽ điều tra kỹ chuyện trong Vạn An hầu phủ có người hạ độc tẩu tử.” Triệu Tĩnh Hồng cẩn thận nói.
+“Mẫu thân, nhi tử ở trong triều có nghe nói, Khánh Quốc công phủ đã tố cáo Vạn An Hầu phủ lên đại đường hình bộ, Lưu đại nhân của Hình bộ đã nhận vụ án này, bảo là sẽ điều tra kỹ chuyện trong Vạn An Hầu phủ có người hạ độc tẩu tử.” Triệu Tĩnh Hồng cẩn thận nói.
 
-Cái này luôn là chuyện nhà của đại ca, dù là mình là đệ đệ cũng không tiện nói thêm cái gì, nhất là khi mẹ cả ở bên này chắc chắn sẽ có suy nghĩ khác. Nhưng đối nghịch với Khánh quốc công phủ, một Vạn An Hầu phủ nho nhỏ thật sự sẽ không chịu được.
+Cái này luôn là chuyện nhà của đại ca, dù là mình là đệ đệ cũng không tiện nói thêm cái gì, nhất là khi mẹ cả ở bên này chắc chắn sẽ có suy nghĩ khác. Nhưng đối nghịch với Khánh Quốc công phủ, một Vạn An Hầu phủ nho nhỏ thật sự sẽ không chịu được.
 
 Tất nhiên Chu thị đã sớm dự đoán được chuyện sẽ xảy ra, chỉ là không ngờ lại trực tiếp đến Hình bộ, lần này Sầm gia không có ý định lưu lại mặt mũi cho nhà bọn họ rồi. Sầm Mộ Vân này cũng là uổng phí sự yêu thích bao nhiêu năm này dành cho nàng rồi.
 
 “Còn nữa, hình như cũng đã cáo trạng đại ca tội sủng thiếp diệt thê nữa.” Đây mới là trọng tội, theo luật pháp trên triều đình, thê tử là thê tử, thiếp thất là thiếp thất, như chuyện trong phủ đại ca đúng là không thể chấp nhận được, cũng là do đại tẩu hiền đức, nếu không vì chuyện này, đại ca đã sớm bị thân bại danh liệt. Có thể tới hôm nay mới bộc phát, cũng coi như là đại tẩu không làm người khác thất vọng.
 
-Chu thị không ngờ, Khánh quốc công phủ sẽ nói cả chuyện này ra, dù sao nữ nhi nhà mình ra ngoài cũng là chuyện không tốt, đè ép còn không kịp nữa là, làm sao có thể nói chuyện này ra? Đến lúc đó, gây ra chút sóng gió thì đối với ai cũng không tốt. Chu thị thật sự không đoán được dụng ý của Khánh Quốc công phủ.
+Chu thị không ngờ, Khánh Quốc công phủ sẽ nói cả chuyện này ra, dù sao nữ nhi nhà mình ra ngoài cũng là chuyện không tốt, đè ép còn không kịp nữa là, làm sao có thể nói chuyện này ra? Đến lúc đó, gây ra chút sóng gió thì đối với ai cũng không tốt. Chu thị thật sự không đoán được dụng ý của Khánh Quốc công phủ.
 
 “Chuyện này mong mẫu thân sẽ khuyên nhủ đại ca, thật sự không cần vì một nữ nhân mà dẫn đến tai hoạ ngập đầu. Nghe nói nhân chứng đã được đưa đến Hình bộ, ít ngày nữa sẽ mở công đường thẩm tra.” Triệu Hồng Tĩnh nhìn Chu thị nói.
 
@@ -40,7 +40,7 @@ Nhìn dáng vẻ, mẫu thân cũng không kinh ngạc khi biết chuyện này,
 
 Dù trong lòng Chu thị không muốn thừa nhận chuyện này nhưng vẫn phải khẳng định, năng lực bây giờ của Triệu Tĩnh Hồng ở bên trên, cách xa Triệu Tĩnh Nguyên, dựa vào nhi tử của mình thì chuyện này tuyệt đối sẽ không trở về bình thường. Vẫn phải dựa vào Triệu Tĩnh Hồng thì may ra, nghĩ đến hẳn là Triệu Tĩnh Hồng cũng hiểu chuyện này cho nên mới có thể vội vã tới đây nói với mình, Hầu phủ sụp đổ, đối với mỗi người Triệu gia đều không tốt, dù là đã ra khỏi phủ ở nơi khác.
 
-Triệu Tĩnh Hồng nghe lời mẹ cả nói, trong lòng không nhịn được nghĩ thầm, nói thẳng để cho mình giúp một tay, nhưng bây giờ nói như vậy, muốn giúp đỡ gì đó cũng không thể chỉ dùng miệng nói một chút là có thể, chuyện này phải có vàng tươi óng ánh, bạc trắng sáng bóng làm trụ cột, nếu không ai sẽ giúp đỡ? Thời gian đầu mình ra ngoài xây phủ, hầu phủ cũng không cho mình cái gì, bây giờ gia nghiệp của mình cũng là mình góp lên từng chút từng chút một, cũng không thể vì chuyện này mà bị đào sạch đi, thê tử, nhi nữ của mình sẽ sống như thế nào? Nhưng nhìn mẹ cả thì hẳn là không có chút ý muốn lấy bạc ra đưa cho mình.
+Triệu Tĩnh Hồng nghe lời mẹ cả nói, trong lòng không nhịn được nghĩ thầm, nói thẳng để cho mình giúp một tay, nhưng bây giờ nói như vậy, muốn giúp đỡ gì đó cũng không thể chỉ dùng miệng nói một chút là có thể, chuyện này phải có vàng tươi óng ánh, bạc trắng sáng bóng làm trụ cột, nếu không ai sẽ giúp đỡ? Thời gian đầu mình ra ngoài xây phủ, Hầu phủ cũng không cho mình cái gì, bây giờ gia nghiệp của mình cũng là mình góp lên từng chút từng chút một, cũng không thể vì chuyện này mà bị đào sạch đi, thê tử, nhi nữ của mình sẽ sống như thế nào? Nhưng nhìn mẹ cả thì hẳn là không có chút ý muốn lấy bạc ra đưa cho mình.
 
 Nhưng Triệu Tĩnh Hồng cũng không nói ra miệng như vậy, chỉ nói: “Đây là tự nhiên, nhi tử và đại ca vốn là huynh đệ, chuyện của đại ca chính là chuyện của nhi tử, dĩ nhiên nhi tử sẽ tận tâm tận lực đi quan sát. Nếu không có chuyện gì khác, nhi tử cáo từ trước.”
 
@@ -50,7 +50,7 @@ Nhưng Triệu Tĩnh Hồng cũng không nói ra miệng như vậy, chỉ nói:
 
 “Lão thái thái, hay là viết thư gửi cho phu nhân, mấu chốt của chuyện này là ở chỗ này.” Lan thị vội vàng nói với Chu thị.
 
-Chu thị nghe xong cảm thấy cũng đúng, để Lan thị chuẩn bị giấy bút, sau đó tự mình viết một bức thư, sau đó để Lan thị cho người mang đến Khánh quốc công phủ cho Sầm Mộ Vân.
+Chu thị nghe xong cảm thấy cũng đúng, để Lan thị chuẩn bị giấy bút, sau đó tự mình viết một bức thư, sau đó để Lan thị cho người mang đến Khánh Quốc công phủ cho Sầm Mộ Vân.
 
 Khoảng cách giữa hai phủ cũng không xa, đến trưa, bên này liền có thư gửi lại.
 
@@ -58,7 +58,7 @@ Khoảng cách giữa hai phủ cũng không xa, đến trưa, bên này liền 
 
 “Hồi bẩm lão thái thái, có gặp được phu nhân, có điều phu nhân nói, hiện tại ngài ấy không tiện tới phủ chúng ta. Có điều phu nhân nói, nếu tiểu thư bị bệnh phải trị liệu cho thật tốt mới đó, không bao lâu sau thế tử Ninh Quốc công phủ sẽ đích thân tới phủ chúng ta thăm bệnh cho tiểu thư một chút.” Gã sai vặt lanh lợi đáp lại.
 
-Chu thị và Lan thị nhìn nhau, sao Sầm Mộ Vân nhận được tin Triệu Tình Lam bị bệnh mà không có chút hoang mang, lại còn tìm được người đến khám bệnh, chẳng lẽ nàng ta lo là mình đang nói láo? Chẳng qua nếu không tin mình, đợi Thế tử Ninh Mặc Hiên của Ninh Quốc công phủ tới đây, dĩ nhiên sẽ rõ ràng.
+Chu thị và Lan thị nhìn nhau, sao Sầm Mộ Vân nhận được tin Triệu Tình Lam bị bệnh mà không có chút hoang mang, lại còn tìm được người đến khám bệnh, chẳng lẽ nàng ta lo là mình đang nói láo? Chẳng qua nếu không tin mình, đợi thế tử Ninh Mặc Hiên của Ninh Quốc công phủ tới đây, dĩ nhiên sẽ rõ ràng.
 
 “Đi xuống đi.” Lan thị cho gã sai mặt mấy đồng tiền, sau đó để hắn đi xuống.
 

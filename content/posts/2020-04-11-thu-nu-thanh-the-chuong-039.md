@@ -26,13 +26,13 @@ Lúc này Chu thị mới cảm thấy yên tâm, đứa nhỏ này mới bao l�
 
 Triệu Tình Lam cũng không tin tưởng trong lòng nãi nãi thực sự nghĩ như vậy, người hai nhà đã náo loạn đến mức này, đoán chừng ngoại tổ mẫu bên kia cũng đã chết tâm, làm sao còn tốt bụng như vậy.
 
-“Lam nhi thay ngoại tổ mẫu cảm ơn nãi nãi quan tâm. Ngày mai đến Khánh quốc công phủ Lam nhi nhất định sẽ chuyển lời hỏi thăm của nãi nãi đến ngoại tổ mẫu.” Triệu Tình Lam cười nói với Chu thị, sau đó lại nói: “Nếu nãi nãi không còn chuyện gì khác, Lam nhi xin phép về trước nghỉ ngơi, thuận tiện thu thập chút đồ. Cháu gái còn đang mang bệnh, những thứ cần chuẩn bị cũng nhiều hơn một chút.”
+“Lam nhi thay ngoại tổ mẫu cảm ơn nãi nãi quan tâm. Ngày mai đến Khánh Quốc công phủ Lam nhi nhất định sẽ chuyển lời hỏi thăm của nãi nãi đến ngoại tổ mẫu.” Triệu Tình Lam cười nói với Chu thị, sau đó lại nói: “Nếu nãi nãi không còn chuyện gì khác, Lam nhi xin phép về trước nghỉ ngơi, thuận tiện thu thập chút đồ. Cháu gái còn đang mang bệnh, những thứ cần chuẩn bị cũng nhiều hơn một chút.”
 
 “Cháu đi đi, ngày mai cũng không cần đến thỉnh an, dùng xong điểm tâm sẽ có kiệu đến đón cháu.” Chu thị gật gật đầu nói.
 
 Triệu Tình Lam cười hành lễ, mang theo nha đầu trở lại trong sân của mình.
 
-Triệu Tình Lam nửa nằm nửa ngồi trên kháng, nhìn hai nha đầu cẩn thận thu dọn hành lý nàng cũng có chút suy nghĩ. Vào thời điểm nhạy cảm như thế này nàng lại đi Khánh quốc công phủ quả thật có chút không tiện đối mặt với mọi người bên ấy. Nếu như cữu cữu, cữu mẫu cùng các huynh đệ tỷ muội coi nàng là nữ nhi của mẫu thân thì không sao, nhưng nếu coi nàng là nữ nhi Triệu gia thì tình cảnh quả thật là khó khăn. Lần này đến đó bái phỏng nửa điểm sơ sẩy cũng không thể có. Huống chi sau này khi mẫu thân cùng cách, tương lai tạm thời cũng phải ở lại Khánh quốc công phủ.
+Triệu Tình Lam nửa nằm nửa ngồi trên kháng, nhìn hai nha đầu cẩn thận thu dọn hành lý nàng cũng có chút suy nghĩ. Vào thời điểm nhạy cảm như thế này nàng lại đi Khánh Quốc công phủ quả thật có chút không tiện đối mặt với mọi người bên ấy. Nếu như cữu cữu, cữu mẫu cùng các huynh đệ tỷ muội coi nàng là nữ nhi của mẫu thân thì không sao, nhưng nếu coi nàng là nữ nhi Triệu gia thì tình cảnh quả thật là khó khăn. Lần này đến đó bái phỏng nửa điểm sơ sẩy cũng không thể có. Huống chi sau này khi mẫu thân cùng cách, tương lai tạm thời cũng phải ở lại Khánh Quốc công phủ.
 
 Ai u, nhị tỷ nơi này thật nhàn rỗi, so với trước kia mỗi ngày náo nhiệt thật không giống nha.” Triệu Tình Lam đang suy nghĩ thì nghe thấy một âm thanh âm dương quái khí vang lên, ngoài Triệu Tình Yên còn có thể là ai.
 
@@ -56,29 +56,29 @@ Nhìn Triệu Tình Lam một chút biểu cảm cũng không có, Triệu Tình
 
 “Muội chớ nói đùa, Ninh thế tử là ai, ta lại là người nào, sao muội lại có thể nói những lời như vậy được? Nếu như ta đem những lời muội nói chuyển đến chỗ tổ mẫu, tổ mẫu sẽ nghĩ sao?” Triệu Tình Lam thấy Triệu Tình Yên càng nói càng quá đáng lập tức nhìn chằm chằm Triệu Tình Yên, nghiêm nghị nói.
 
-Triệu Tình Yên cũng biết rõ, nếu lời nàng nói bị tổ mẫu nghe được, chỉ e sẽ không tha thứ cho nàng. Triệu Tình Lam dù sao cũng là thế tử phi chưa qua cửa của Dục thân vương phủ. Thôi cứ để cho nàng ta đắc ý vài ngày đi, đợi mấy ngày nữa hôn sự này không còn, để xem nàng ta lấy cái gì để mà phách lối.
+Triệu Tình Yên cũng biết rõ, nếu lời nàng nói bị tổ mẫu nghe được, chỉ e sẽ không tha thứ cho nàng. Triệu Tình Lam dù sao cũng là thế tử phi chưa qua cửa của Dục Thân vương phủ. Thôi cứ để cho nàng ta đắc ý vài ngày đi, đợi mấy ngày nữa hôn sự này không còn, để xem nàng ta lấy cái gì để mà phách lối.
 
 “Muội chẳng qua là nghe mấy nha đầu bên ngoài nói luyên thuyên nên mới thuận miệng nói vậy, tỷ cần gì phải làm phiền đến tổ mẫu. Nếu tỷ không thích nghe, sau này muội sẽ không nói nữa, nhưng nếu là người khác lắm miệng, muội cũng không quản được đâu.” Triệu Tình Yên cười nói.
 
-“Muội muội chỉ cần quản tốt cái miệng của mình là được. Nếu như không…, muội cũng biết đó, ta bên này có bị vu oan thế nào cũng không quan trọng, nhưng nếu để cho người của Dục thân vương phủ nghe được những lời này, chỉ sợ cái miệng nhỏ xinh đẹp của muội sẽ có chút chuyện đó. Triệu Tình Lam vừa cúi đầu nghịch nghịch ngón tay của mình vừa không nặng không nhẹ nói với Triệu Tình Yên.
+“Muội muội chỉ cần quản tốt cái miệng của mình là được. Nếu như không…, muội cũng biết đó, ta bên này có bị vu oan thế nào cũng không quan trọng, nhưng nếu để cho người của Dục Thân vương phủ nghe được những lời này, chỉ sợ cái miệng nhỏ xinh đẹp của muội sẽ có chút chuyện đó. Triệu Tình Lam vừa cúi đầu nghịch nghịch ngón tay của mình vừa không nặng không nhẹ nói với Triệu Tình Yên.
 
 Hết chương 38!
 
 Chương 39: Nghèo thì tâm tư phải đổi
 
-“Muội muội chỉ cần quản tốt cái miệng của mình là được. Nếu như không…, muội cũng biết đó, ta bên này có bị vu oan thế nào cũng không quan trọng, nhưng nếu để cho người của Dục thân vương phủ nghe được những lời này, chỉ sợ cái miệng nhỏ xinh đẹp của muội sẽ có chút chuyện đó. Triệu Tình Lam vừa cúi đầu nghịch nghịch ngón tay của mình vừa không nặng không nhẹ nói với Triệu Tình Yên.
+“Muội muội chỉ cần quản tốt cái miệng của mình là được. Nếu như không…, muội cũng biết đó, ta bên này có bị vu oan thế nào cũng không quan trọng, nhưng nếu để cho người của Dục Thân vương phủ nghe được những lời này, chỉ sợ cái miệng nhỏ xinh đẹp của muội sẽ có chút chuyện đó. Triệu Tình Lam vừa cúi đầu nghịch nghịch ngón tay của mình vừa không nặng không nhẹ nói với Triệu Tình Yên.
 
-Tuy trên mặt vẫn bình tĩnh nhưng trong lòng Triệu Tình Lam lại có chút khổ sở. Không ngờ lúc này nàng lại phải dựa vào Dục thân vương phủ – cái nơi mà cả đời nàng không muốn nhớ đến, mới có thể khiến cho muội muội đáng ghét này ngậm miệng, thật đúng là đáng buồn mà. Nàng dù được sống lại, muốn trải qua cuộc sống khác trước, nhưng vẫn là thân bất do kỷ, nhiều lúc cũng bất lực.
+Tuy trên mặt vẫn bình tĩnh nhưng trong lòng Triệu Tình Lam lại có chút khổ sở. Không ngờ lúc này nàng lại phải dựa vào Dục Thân vương phủ – cái nơi mà cả đời nàng không muốn nhớ đến, mới có thể khiến cho muội muội đáng ghét này ngậm miệng, thật đúng là đáng buồn mà. Nàng dù được sống lại, muốn trải qua cuộc sống khác trước, nhưng vẫn là thân bất do kỷ, nhiều lúc cũng bất lực.
 
-Chỉ là hôm nay Triệu Tình Yên tới ngược lại cũng nhắc nhở nàng, kiếp trước Triệu Tình Yên bất chấp hậu quả muốn phá hư cuộc sống của nàng để có thể tiến vào Dục thân vương phủ. Đời này, nàng không muốn dính líu đến Dục thân vương phủ, nhưng nếu có cơ hội nàng nhất định sẽ cố gắng hết sức “giúp đỡ” Triệu Tình Yên, để cho nàng ta trở thành nữ nhân của Dục Thân vương phủ, trải qua cuộc sống mà nàng ta mong muốn.
+Chỉ là hôm nay Triệu Tình Yên tới ngược lại cũng nhắc nhở nàng, kiếp trước Triệu Tình Yên bất chấp hậu quả muốn phá hư cuộc sống của nàng để có thể tiến vào Dục Thân vương phủ. Đời này, nàng không muốn dính líu đến Dục Thân vương phủ, nhưng nếu có cơ hội nàng nhất định sẽ cố gắng hết sức “giúp đỡ” Triệu Tình Yên, để cho nàng ta trở thành nữ nhân của Dục Thân vương phủ, trải qua cuộc sống mà nàng ta mong muốn.
 
-Triệu Tình Yên nghe vậy quả nhiên ngậm miệng lại. Đối với nàng, Triệu Tình Lam không đủ để khiến nàng sợ, nhưng Dục thân vương phủ lại khác, tuy chỉ là họ hàng xa của hoàng thượng nhưng dù sao cũng là võng thế Thân vương (tước vị thân vương được truyền đời, không bị giáng cấp ở các thế hệ tiếp theo), một tiểu thư khuê các nho nhỏ như nàng đắc tội không nổi. Đành nhẫn nại thêm vài ngày, đợi Triệu Tình Lam và Dục thân vương phủ không còn quan hệ, lúc đó nàng lại đến. Hiện tại nàng và Triệu Tình Lam giống nhau, nhưng vị hôn phu sau này nàng nhất định tìm một mối tốt, đè ép Triệu Tình Lam không ngóc nổi đầu mới thôi.
+Triệu Tình Yên nghe vậy quả nhiên ngậm miệng lại. Đối với nàng, Triệu Tình Lam không đủ để khiến nàng sợ, nhưng Dục Thân vương phủ lại khác, tuy chỉ là họ hàng xa của Hoàng thượng nhưng dù sao cũng là võng thế Thân vương (tước vị thân vương được truyền đời, không bị giáng cấp ở các thế hệ tiếp theo), một tiểu thư khuê các nho nhỏ như nàng đắc tội không nổi. Đành nhẫn nại thêm vài ngày, đợi Triệu Tình Lam và Dục Thân vương phủ không còn quan hệ, lúc đó nàng lại đến. Hiện tại nàng và Triệu Tình Lam giống nhau, nhưng vị hôn phu sau này nàng nhất định tìm một mối tốt, đè ép Triệu Tình Lam không ngóc nổi đầu mới thôi.
 
 “Muội muội lỡ lời, tỷ tỷ không nên tức giận. Tỷ tỷ hãy an tâm dưỡng bệnh, muội muội cáo từ.” Triệu Tình Yên vênh váo tự đắc bước đi ra ngoài.
 
 “Hừ! Người gì mà, tự nhiên chạy đến viện chúng ta diễu võ dương oai! Thật tự cho mình là nhất mà. Chẳng qua là ỷ vào vị di nương hồ ly tinh của nàng ta mà thôi”. Hồng Linh giận đùng đùng nhìn về bóng lưng Triệu Tình Yên nói.
 
-“Quên đi, Hồng Linh, so đo với loại người như thế thì có ích lợi gì, ngươi đi lấy đồ ăn đi. Chúng ta ăn sớm một chút rồi nghỉ ngơi, sáng sớm mai còn phải đi Khánh quốc công phủ, ta không muốn mẫu thân thấy ta uể oải, không có tinh thần.” Triệu Tình Lam cũng lười so đo với Triệu Tình Yên, nàng còn đang nghĩ ngày mai sang Khánh quốc công phủ phải nói chuyện với mẫu thân như thế nào. Cũng nhân tiện tìm nhị cữu cữu, nhờ người nghĩ biện pháp làm thế nào để có thể lui thành công mối hôn sự với Dục thân vương phủ.
+“Quên đi, Hồng Linh, so đo với loại người như thế thì có ích lợi gì, ngươi đi lấy đồ ăn đi. Chúng ta ăn sớm một chút rồi nghỉ ngơi, sáng sớm mai còn phải đi Khánh Quốc công phủ, ta không muốn mẫu thân thấy ta uể oải, không có tinh thần.” Triệu Tình Lam cũng lười so đo với Triệu Tình Yên, nàng còn đang nghĩ ngày mai sang Khánh Quốc công phủ phải nói chuyện với mẫu thân như thế nào. Cũng nhân tiện tìm nhị cữu cữu, nhờ người nghĩ biện pháp làm thế nào để có thể lui thành công mối hôn sự với Dục Thân vương phủ.
 
 “Dạ, tiểu thư!” Hồng Linh vâng lời để đồ trong tay xuống, sau đó đi phòng bếp.
 

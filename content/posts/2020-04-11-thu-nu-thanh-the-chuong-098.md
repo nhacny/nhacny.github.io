@@ -5,18 +5,18 @@ date: 2020-04-11
 category: Truyện edit
 section: truyen-edit
 featured: false
-excerpt: "Ninh Mặc Hiên nghĩ một chút, xem ra hắn suy nghĩ quá đơn giản rồi, nói không chừng Triệu Tĩnh Nguyên sẽ dùng chuyện này tới uy hiếp phụ thân, uy hiếp Khánh quốc công…"
+excerpt: "Ninh Mặc Hiên nghĩ một chút, xem ra hắn suy nghĩ quá đơn giản rồi, nói không chừng Triệu Tĩnh Nguyên sẽ dùng chuyện này tới uy hiếp phụ thân, uy hiếp Khánh Quốc công…"
 ---
 
 ## Chương 98: Giúp chữa bệnh
 
 *Editor: Búnn & tử đinh hương*
 
-Ninh Mặc Hiên nghĩ một chút, xem ra hắn suy nghĩ quá đơn giản rồi, nói không chừng Triệu Tĩnh Nguyên sẽ dùng chuyện này tới uy hiếp phụ thân, uy hiếp Khánh quốc công phủ, bắt bọn họ giúp hắn phục hồi nguyên chức. Ngay cả sống chết của nữ nhi hắn còn không quan tâm, thì làm sao còn để ý danh dự của nàng?
+Ninh Mặc Hiên nghĩ một chút, xem ra hắn suy nghĩ quá đơn giản rồi, nói không chừng Triệu Tĩnh Nguyên sẽ dùng chuyện này tới uy hiếp phụ thân, uy hiếp Khánh Quốc công phủ, bắt bọn họ giúp hắn phục hồi nguyên chức. Ngay cả sống chết của nữ nhi hắn còn không quan tâm, thì làm sao còn để ý danh dự của nàng?
 
 Xem ra muốn tính toán tốt hơn, vẫn phải đợi thêm mấy ngày, xem Kinh thành chuyền đến tin tức gì đã. Sầm di biết được những gì nữ nhi gặp phải khi ở đây chắc chắc sẽ nghĩ biện pháp. Trước đó Sầm di đã nói qua mấy lần, điều bà lo lắng nhất chính là Tình Lam phải chịu ủy khuất.
 
-Có điều Ninh Mặc Hiên cũng tính đến chuyện nếu phía Kinh thành không có phản ứng gì, thì hắn cũng sẽ nghĩ cách đưa Triệu Tình Lam trở lại Kinh thành, mặc dù nói Triệu gia có thể vin vào chuyện này để lợi dụng thậm chí là uy hiếp Ninh quốc công phủ, nhưng nếu người Triệu gia dám làm vậy, đương nhiên cũng sẽ phải trả giá đắt vì những gì mình làm. Hắn cũng chỉ quản những chuyện hắn quan tâm, những người hắn để ý, còn những người khác, trong lòng hắn không đáng một đồng.
+Có điều Ninh Mặc Hiên cũng tính đến chuyện nếu phía Kinh thành không có phản ứng gì, thì hắn cũng sẽ nghĩ cách đưa Triệu Tình Lam trở lại Kinh thành, mặc dù nói Triệu gia có thể vin vào chuyện này để lợi dụng thậm chí là uy hiếp Ninh Quốc công phủ, nhưng nếu người Triệu gia dám làm vậy, đương nhiên cũng sẽ phải trả giá đắt vì những gì mình làm. Hắn cũng chỉ quản những chuyện hắn quan tâm, những người hắn để ý, còn những người khác, trong lòng hắn không đáng một đồng.
 
 Ngày hôm đó, Ninh Mặc Hiên đang xây dựng mấy lều tạm dùng cho việc chẩn bệnh thì gặp hai nha dịch vội vàng đi tới.
 
@@ -58,7 +58,7 @@ Ninh Mặc Hiên vẫn như cũ mang người của mình tất bật làm việ
 
 Bên này Triệu Tĩnh Nguyên nghe hai nha dịch truyền lời, tức giận đến suýt ngất, sao ngày đó Triệu Tình Lam ngã bệnh hắn vội vã tới, đã vậy còn bất chấp nguy hiểm đưa đi, hiện giờ dù chưa có chữa khỏi hẳn nhưng nghe nói cũng là dụng tâm điều trị, vậy mà giờ lại không chịu đến? Chẳng lẽ thể diện của hắn còn không bằng Triệu Tình Lam?
 
-Nghĩ đến điều này, Triệu Tĩnh Nguyên vô cùng không vui, nói gì thì nói hắn cũng là phụ thân của Triệu Tình Lam, làm gì có chuyện phụ thân lại không bằng nữ nhi cơ chứ? Dù Triệu Tình Lam có Khánh quốc công phủ chống lưng cho nàng, nhưng cũng không thể cứ vậy mà từ chối hắn. Có điều, nói đi nói lại thì tính tình này của Ninh Mặc Hiên hắn cũng đã sớm biết, đừng nói bản thân hắn chỉ là Huyện lệnh của cái huyện Sơn Nam nho nhỏ này, dù là đại nhân vật chạm đến có thể phỏng tay trong Triều cũng không nhất định mời được hắn ta đến chữa trị. Thôi, hắn cũng không nhất định phải mời hắn ta đến trị bệnh, bệnh tình của Xảo Nguyên xem ra không đến nỗi quá nghiêm trọng, đi tìm một vị đại phu khác trong thành vậy, cũng chẳng phải chỉ có một mình hắn ta có thể chữa bệnh.
+Nghĩ đến điều này, Triệu Tĩnh Nguyên vô cùng không vui, nói gì thì nói hắn cũng là phụ thân của Triệu Tình Lam, làm gì có chuyện phụ thân lại không bằng nữ nhi cơ chứ? Dù Triệu Tình Lam có Khánh Quốc công phủ chống lưng cho nàng, nhưng cũng không thể cứ vậy mà từ chối hắn. Có điều, nói đi nói lại thì tính tình này của Ninh Mặc Hiên hắn cũng đã sớm biết, đừng nói bản thân hắn chỉ là Huyện lệnh của cái huyện Sơn Nam nho nhỏ này, dù là đại nhân vật chạm đến có thể phỏng tay trong Triều cũng không nhất định mời được hắn ta đến chữa trị. Thôi, hắn cũng không nhất định phải mời hắn ta đến trị bệnh, bệnh tình của Xảo Nguyên xem ra không đến nỗi quá nghiêm trọng, đi tìm một vị đại phu khác trong thành vậy, cũng chẳng phải chỉ có một mình hắn ta có thể chữa bệnh.
 
 Vậy nên Triệu Tĩnh Nguyên lại sai hai người đi mời một vị đại phu khác, một lúc sau thì mời được một lão đại phu để kiểu râu dê tới. Sau một hồi kiểm tra chỉ nói Nguyên di nương đã có thai, cũng không có gì đáng ngại, chỉ cần an tâm dưỡng thai là được.
 

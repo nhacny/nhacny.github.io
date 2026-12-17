@@ -30,7 +30,7 @@ Quả nhiên, chỉ mấy ngày sau, bên phía lều tạm đã bắt đầu v�
 
 “Ta không muốn đi, nhưng nếu ta không đến đó thì sẽ không thể mang theo con đi được, nếu không thể đưa con đi, vậy chẳng phải chuyến đi này của ta là vô ích sao? Cả đoạn đường vất vả chẳng phải sẽ thành vô nghĩa sao?” Sầm Mộ Vân lắc đầu, nhẹ nhàng mà kiên nghị, nói.
 
-“Mẫu thân, dù người đi cũng vậy thôi, phụ thân sẽ không dễ dàng để nữ nhi rời đi đâu. Thứ nhất, nói gì thì nói nữ nhi cũng là sợi dây liên lạc cuối cùng giữa Triệu gia và Khánh quốc công phủ, chỉ cần nữ nhi còn ở đây, mặc kệ làm cái gì, Khánh quốc công phủ cũng nhìn mặt mũi nữ nhi mà cho mấy phần thể diện. Thứ hai, hiện giờ nữ nhi đã nhiêu đó tuổi, cũng đã đến tuổi nghị thân, nếu như có thể tìm nhà tốt, cho dù là thiếp thất, chỉ cần có lợi với Triệu gia, như vậy cũng là đủ rồi.” Triệu Tình Lam cũng đã suy nghĩ thông suốt, ngay cả Triệu Tình Yên được phụ thân yêu thích nhất cũng có thể bị gả đi làm thiếp, huống chi là Triệu Tình Lam nàng. Chỉ sợ là nếu thật có một ngày như vậy, phụ thân cũng chẳng thèm nhíu mày mà đồng ý luôn thôi. Huống chi chỉ dựa vào việc nàng là ngoại sinh nữ của Khánh quốc công phủ, biểu muội của Tĩnh phi nương nương, tương lai muốn kết thân cũng sẽ dễ dàng tìm được người trong sạch.
+“Mẫu thân, dù người đi cũng vậy thôi, phụ thân sẽ không dễ dàng để nữ nhi rời đi đâu. Thứ nhất, nói gì thì nói nữ nhi cũng là sợi dây liên lạc cuối cùng giữa Triệu gia và Khánh Quốc công phủ, chỉ cần nữ nhi còn ở đây, mặc kệ làm cái gì, Khánh Quốc công phủ cũng nhìn mặt mũi nữ nhi mà cho mấy phần thể diện. Thứ hai, hiện giờ nữ nhi đã nhiêu đó tuổi, cũng đã đến tuổi nghị thân, nếu như có thể tìm nhà tốt, cho dù là thiếp thất, chỉ cần có lợi với Triệu gia, như vậy cũng là đủ rồi.” Triệu Tình Lam cũng đã suy nghĩ thông suốt, ngay cả Triệu Tình Yên được phụ thân yêu thích nhất cũng có thể bị gả đi làm thiếp, huống chi là Triệu Tình Lam nàng. Chỉ sợ là nếu thật có một ngày như vậy, phụ thân cũng chẳng thèm nhíu mày mà đồng ý luôn thôi. Huống chi chỉ dựa vào việc nàng là ngoại sinh nữ của Khánh Quốc công phủ, biểu muội của Tĩnh phi nương nương, tương lai muốn kết thân cũng sẽ dễ dàng tìm được người trong sạch.
 
 “Đó cũng là điều mẫu thân lo lắng, vậy nên mặc kệ thế nào, ta cũng phải thử một lần.”
 
@@ -70,7 +70,7 @@ Dù sao phu nhân bỗng nhiên xuất hiện ở chỗ này cũng rất kỳ l�
 
 “Ngươi nói cái gì? Là ai tới?” Chu thị nghe được tin tức, nhất thời không tiêu hóa được, nghi ngờ bản thân nghe nhầm.
 
-“Lão thái quân, là phu nhân, cô nãi nãi của Khánh quốc công phủ tới, đang chờ ở cửa đợi gặp ngài ạ.” Một nha đầu tiến vào chuyển lời.
+“Lão thái quân, là phu nhân, cô nãi nãi của Khánh Quốc công phủ tới, đang chờ ở cửa đợi gặp ngài ạ.” Một nha đầu tiến vào chuyển lời.
 
 “Nàng ta không phải nên ở Kinh thành sống cho tốt cuộc sống của mình sao, tự nhiên chạy đến đây làm gì?” Chu thị có chút nghi ngờ, nhìn Lan thị.
 

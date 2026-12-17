@@ -26,7 +26,7 @@ Triệu Tĩnh Nguyên vội gật đầu nói dạ, không dám cãi nửa câu.
 
 “Vâng, thưa mẫu thân. Người vất vả cả buổi sáng chắc cũng mệt rồi, vẫn nên về nghỉ chút đi ạ.” Triệu Tĩnh Nguyên nhìn mẫu thân, thấy trên mặt bà có chút mệt mỏi, vì vậy vội nói: “Chuyện bên này cứ để nhi tử lo, nhi tử chắc chắn sẽ xử lý ổn thỏa.”
 
-“Nguyên nhi, có một lời ta vẫn muốn nhắc nhở ngươi một chút, lúc trước ngươi cảm thấy Mộ Vân làm ngươi mất hết thể diện, lại còn hại chết Lộ thị cho nên trong lòng có ý kiến với nàng ta. Nhưng hôm nay hẳn ngươi cũng đã nhìn ra, ban đầu Mộ Vân đã giúp ngươi được những gì. Dù ngươi thừa nhận hay không thừa nhận thì việc làm hiền tế của Khánh quốc công phủ cũng giúp cho tiền đồ của ngươi có nhiều chỗ tốt. Hơn nữa giờ nghĩ lại, lúc ấy Mộ Vân làm vậy cũng không sai, dù sao đối với nữ nhân mà nói, danh tiết là quan trọng nhất, nàng ta làm như vậy cũng là vì bảo vệ danh tiết của mình. Nếu như ngươi còn nghĩ đến tiền đồ của mình, thì lần này nàng ta tới đây chính là một cơ hội, nếu ngươi có thể làm cho nàng ta hồi tâm chuyển ý thì ngày trở lại Kinh thành phục chức của ngươi cũng sắp tới rồi.” Chu thị nói ra suy nghĩ của mình.
+“Nguyên nhi, có một lời ta vẫn muốn nhắc nhở ngươi một chút, lúc trước ngươi cảm thấy Mộ Vân làm ngươi mất hết thể diện, lại còn hại chết Lộ thị cho nên trong lòng có ý kiến với nàng ta. Nhưng hôm nay hẳn ngươi cũng đã nhìn ra, ban đầu Mộ Vân đã giúp ngươi được những gì. Dù ngươi thừa nhận hay không thừa nhận thì việc làm hiền tế của Khánh Quốc công phủ cũng giúp cho tiền đồ của ngươi có nhiều chỗ tốt. Hơn nữa giờ nghĩ lại, lúc ấy Mộ Vân làm vậy cũng không sai, dù sao đối với nữ nhân mà nói, danh tiết là quan trọng nhất, nàng ta làm như vậy cũng là vì bảo vệ danh tiết của mình. Nếu như ngươi còn nghĩ đến tiền đồ của mình, thì lần này nàng ta tới đây chính là một cơ hội, nếu ngươi có thể làm cho nàng ta hồi tâm chuyển ý thì ngày trở lại Kinh thành phục chức của ngươi cũng sắp tới rồi.” Chu thị nói ra suy nghĩ của mình.
 
 Sau khi trải qua nhiều sóng gió như vậy, Chu thị đã có thể từ từ nhìn rõ một số chuyện, trong lòng cũng bắt đầu hối hận, cho nên nếu không muốn tiếp tục phải trải qua cuộc sống như thế này nữa thì biện pháp tốt nhất chính là khiến cho Sầm Mộ Vân hồi tâm chuyển ý, lúc ấy mọi chuyện sẽ lại trở lại giống như trước kia.
 
@@ -82,7 +82,7 @@ Ninh Mặc Hiên vừa đi vừa nghĩ thầm, không hiểu tình huống bây 
 
 Lần này cách hành xử của phụ thân đã thực sự gây tổn thương nghiêm trọng đến mẫu thân, chạm phải giới hạn của mẫu thân, thù mới hận cũ gộp lại, mẫu thân có thể dễ dàng bỏ qua chó Triệu gia mới là lạ đó.
 
-Lẽ ra, người khác muốn kiện Huyện thái gia, chắc chắn là phải chịu đòn, nhưng mẫu thân lại khác, bà là đại tiểu thư Khánh quốc công phủ, nếu bà phải chịu đòn thì chắc chắn Khánh quốc công phủ sẽ không để yên, cho nên mẫu thân mới có thể không sợ.
+Lẽ ra, người khác muốn kiện Huyện thái gia, chắc chắn là phải chịu đòn, nhưng mẫu thân lại khác, bà là Đại tiểu thư Khánh Quốc công phủ, nếu bà phải chịu đòn thì chắc chắn Khánh Quốc công phủ sẽ không để yên, cho nên mẫu thân mới có thể không sợ.
 
 “Lam nhi, muội qua tửu lâu đối diện ngồi một chút, ta và Nguyệt Minh ở đây nhìn, có chuyện gì sẽ qua tìm muội.” Nhìn mọi người đã chuẩn bị lên công đường, Ninh Mặc Hiên nói.
 
@@ -94,7 +94,7 @@ Triệu Tình Lam suy nghĩ một chút, cảm thấy cũng đúng, vì vậy li
 
 “Chuyện gì, sao lại vội vàng vậy.”
 
-“Lão thái quân, phu nhân, a, không phải, là đại tiểu thư Khánh quốc công phủ kiện lão gia nhà gia trên công đường rồi.” Gã sai vặt vội vàng nói với Chu thị.
+“Lão thái quân, phu nhân, a, không phải, là Đại tiểu thư Khánh Quốc công phủ kiện lão gia nhà gia trên công đường rồi.” Gã sai vặt vội vàng nói với Chu thị.
 
 “Ngươi nói cái gì? Kiện ai trên công đường cơ?” Chu thị không tin nổi lỗ tai mình nữa, hỏi.
 

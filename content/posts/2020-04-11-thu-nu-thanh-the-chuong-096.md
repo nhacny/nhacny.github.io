@@ -64,7 +64,7 @@ Ninh Mặc Hiên cẩn thận đặt Triệu Tình Lam lên giường, sau đó 
 
 Ninh Mặc Hiên cẩn thận nói rõ những việc cần chú ý, nếu mấy người này cũng nhiễm bệnh, hắn làm sao mà chăm sóc hết được, mấy người này đều là nữ hài tử, một người hữu dụng cũng không có, vậy mà người Triệu coi bộ rất yên tâm đi. Nếu Sầm di ở Kinh thành biết nữ nhi của mình như vậy trong lòng nghĩ sao đây? Hẳn là thương nàng phải chịu nhiều khổ sở.
 
-Có lẽ hắn nên viết cho Sầm di một phong thư, nói rõ tình huống của Lam nhi ở đây, để bà nghĩ biện pháp khiến Tình Lam có thể hồi kinh, hắn tin chắc nếu người Khánh quốc công phủ biết những chuyện Tình Lam gặp phải, chắc chắn sẽ không để cho nàng tiếp tục phải ở lại đây chịu khổ.
+Có lẽ hắn nên viết cho Sầm di một phong thư, nói rõ tình huống của Lam nhi ở đây, để bà nghĩ biện pháp khiến Tình Lam có thể hồi kinh, hắn tin chắc nếu người Khánh Quốc công phủ biết những chuyện Tình Lam gặp phải, chắc chắn sẽ không để cho nàng tiếp tục phải ở lại đây chịu khổ.
 
 “Công tử, nơi này không được như huyện nha, muốn cái gì cũng đều không có, công tử chẩn mạch xong rồi thì nhanh viết đơn thuốc, nô tỳ đi hốt thuốc, biết đâu vẫn kịp giờ.” Nguyệt Minh nhìn sắc trời bên ngoài, thúc giục nói.
 
@@ -130,9 +130,9 @@ Lâm Miện dù không biết công tử nhà mình muốn chuyển tin gì, nh�
 
 “Mẫu thân Nhị tiểu thư là người rất quan trọng sao?” Lâm Miện bị hỏi vậy càng mơ hồ, nên hỏi ngược lại.
 
-“Nhị tiểu thư là ngoại sinh nữ của Khánh quốc công phủ, ngươi nói ta có thể không tận tâm tận lực cứu nàng sao?” Ninh Mặc Hiên vừa vội vàng châm cứu cho Triệu Tình Lam vừa nói.
+“Nhị tiểu thư là ngoại sinh nữ của Khánh Quốc công phủ, ngươi nói ta có thể không tận tâm tận lực cứu nàng sao?” Ninh Mặc Hiên vừa vội vàng châm cứu cho Triệu Tình Lam vừa nói.
 
-Lâm Miện thế mới biết, dựa vào giao tình giữa Ninh quốc công phủ và Khánh quốc công phủ thì cũng chẳng có gì lạ khi công tử dụng tâm đến vậy.
+Lâm Miện thế mới biết, dựa vào giao tình giữa Ninh Quốc công phủ và Khánh Quốc công phủ thì cũng chẳng có gì lạ khi công tử dụng tâm đến vậy.
 
 “Ninh thế tử, hiện giờ nơi đây cũng không có cái gì ăn, nô tỳ đi phòng bếp tìm được ít đồ khô này, làm mấy món đơn giản, phiền ngài dùng tạm vậy.”
 

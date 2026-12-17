@@ -40,7 +40,7 @@ Triệu Tình Lam nghe vậy cảm thấy buồn cười, chẳng lẽ tổ mẫ
 
 “Con nói đúng, nhưng đã là thói quen, không phải nửa năm một năm là có thể thay đổi. Chúng ta cũng nên suy nghĩ một chút cho cuộc sống sau này, mọi người cùng ở chung với nhau, cứ như vậy mãi cũng không ổn.”
 
-Chu thị vốn nghĩ tới việc mua một tòa nhà lớn rồi chuyển mọi người qua đó, như vậy cũng bớt chuyện thị phi. Nhưng nghĩ lại thấy nơi này cũng chỉ là chỗ dừng chân tạm thời, không thích hợp để bố trí điền sản. Huống chi dù Van An hầu phủ là vọng tộc trăm năm nhưng ngày càng suy sút, tài sản có thể sử dụng cũng không nhiều, đã vậy lúc hòa ly, hồi môn của Sầm Mộ Vân cũng bị nàng ta mang về hết. Tương lai nếu có trở về Kinh thành còn nhiều khoản cần chi nên không thích hợp chi một khoản như vậy.
+Chu thị vốn nghĩ tới việc mua một tòa nhà lớn rồi chuyển mọi người qua đó, như vậy cũng bớt chuyện thị phi. Nhưng nghĩ lại thấy nơi này cũng chỉ là chỗ dừng chân tạm thời, không thích hợp để bố trí điền sản. Huống chi dù Vạn An Hầu phủ là vọng tộc trăm năm nhưng ngày càng suy sút, tài sản có thể sử dụng cũng không nhiều, đã vậy lúc hòa ly, hồi môn của Sầm Mộ Vân cũng bị nàng ta mang về hết. Tương lai nếu có trở về Kinh thành còn nhiều khoản cần chi nên không thích hợp chi một khoản như vậy.
 
 “Tổ mẫu, bên cạnh Lam nhi có bốn nha đầu, nhưng bên ngài lại chỉ có hai, nghĩ tới nghĩ lui, Lam nhi vẫn cảm thấy bên tổ mẫu như vậy là quá ít, cho nên muốn để hai nha đầu Nguyệt Minh và Nguyệt Hoa qua đây hầu hạ tổ mẫu. Hai người này là do nương nương trong cung ban thưởng, đều là người có bản lĩnh hơn người, vì vậy cũng tỉ mỉ chu đáo hơn rất nhiều, hầu hạ tổ mẫu là thích hợp nhất.” Triệu Tình Lam chẳng quan tâm người Triệu gia muốn sống thế nào, chỉ cười nói với Chu thị.
 

@@ -22,7 +22,7 @@ Sau đó Triệu Tình Lam nhìn như bị bệnh nguy kịch chậm rãi mở m
 
 “Tiểu thư, người á, mặc dù cách này hay, nhưng cũng không đến mức sẽ như vậy, nếu bị thương thân thể thì sao đây? Mặc dù bây giờ thời tiết chưa tính là rất nóng, nhưng rốt cuộc cũng không phải thời điểm giấu mấy lò sưởi trên thân thể, huống chi người giấu nhiều canh giờ như vậy, nhìn mặt mũi này, đôi môi này, đều thành hình dáng gì rồi.” Thúy Vũ đau lòng nói.
 
-Tiểu thư cũng thật sự không dễ dàng, chỉ vì không muốn đi Khánh quốc công phủ, ngay cả biện pháp tự làm tổn thương thân thể cũng nghĩ ra, mọi người trong phủ, một chút ý nghĩ thương tiếc đối với tiểu thư cũng không có. Nhìn lão thái thái một chút, vừa rồi thấy tiểu thư bị bệnh, lại có thể đi như vậy, so với lúc trước thì quả thực tưởng như hai người, có lẽ cũng chỉ vì tiểu thư không thể đi Khánh quốc công phủ.
+Tiểu thư cũng thật sự không dễ dàng, chỉ vì không muốn đi Khánh Quốc công phủ, ngay cả biện pháp tự làm tổn thương thân thể cũng nghĩ ra, mọi người trong phủ, một chút ý nghĩ thương tiếc đối với tiểu thư cũng không có. Nhìn lão thái thái một chút, vừa rồi thấy tiểu thư bị bệnh, lại có thể đi như vậy, so với lúc trước thì quả thực tưởng như hai người, có lẽ cũng chỉ vì tiểu thư không thể đi Khánh Quốc công phủ.
 
 “Tiểu thư, ngược lại nô tỳ rất tò mò, sao người sẽ biết rõ lão đại phu chẩn mạch này nhất định sẽ không chẩn ra được? Người nhiều nhất cũng chỉ khiến cho trên người mình thay đổi thành nóng lên, thoạt nhìn bệnh rất nghiêm trọng, hẳn là mạch tượng không có vấn đề gì mới phải.” Hồng Linh rất tò mò chuyện này, tiểu thư quá thần thông, nàng vẫn còn lo lắng lão đại phu tới thì tiểu thư bị lộ như thế nào nữa, trái tim thật sự treo ở trên cổ họng, lại không nghĩ rằng đã thật sự làm khó lão đại phu.
 
@@ -38,13 +38,13 @@ Sao tiểu thư nhà nàng không thể làm cho người ta bớt lo một chú
 
 Triệu Tình Lam ấp úng trả lời trong miệng, nhưng rốt cuộc người đã đến bên bàn cầm giấy bút lên, sau đó liền viết soạt soạt soạt.
 
-Lại nói sau khi Chu thị đi ra ngoài, nghĩ tới dáng vẻ của Triệu Tình Lam, dù sao vẫn có chút không vui vẻ, bà muốn nha đầu này đi thuyết phục người của Khánh quốc công phủ, hôm nay bệnh thành bộ dạng này, đứng lên cũng thật sự không dễ dàng gì, đây không phải là để lỡ việc sao?
+Lại nói sau khi Chu thị đi ra ngoài, nghĩ tới dáng vẻ của Triệu Tình Lam, dù sao vẫn có chút không vui vẻ, bà muốn nha đầu này đi thuyết phục người của Khánh Quốc công phủ, hôm nay bệnh thành bộ dạng này, đứng lên cũng thật sự không dễ dàng gì, đây không phải là để lỡ việc sao?
 
 “Lão thái thái, nếu theo ý tứ của nô tỳ, ngài cũng không cần phải gấp, tiểu thư ngã bệnh, mặc dù không phải chuyện tốt, nhưng cũng không tính là chuyện xấu.” Lan thị biết tâm tư của chủ tử mình, cho nên khuyên giải an ủi.
 
 Chu thị chậm rãi thở dài một hơi, cùng với có chút bất đắc dĩ: “Ngươi cũng biết tâm tư của ta, ngươi nói hôm nay ta còn có thể dựa vào người nào đây? Không phải là muốn để nha đầu Tình Lam này đi một chuyến giải quyết vấn đề này sao?”
 
-“Lão thái thái, ngài quên, thật ra thì muốn giải quyết chuyện này cũng rất dễ dàng, chỉ cần phu nhân đồng ý trở lại, không phải không có chuyện gì rồi sao? Hôm nay tiểu thư bị bệnh, chỉ cần thông truyền cho phu nhân một cái tin, nô tỳ nghĩ, từ sự thương yêu của phu nhân đối với tiểu thư, nhất định sẽ trở lại.” Lan thị đắc chí vừa lòng mà cười cười nói. Cơ hội tốt như vậy, tại sao có thể không lợi dụng chứ? Chỉ cần phu nhân trở lại, không phải tất cả đều dễ dàng sao? Cho dù Khánh quốc công phủ bên kia tức giận, cũng không thể không chú ý đến mặt mũi của phu nhân. Huống chi bản thân phu nhân cũng không để ý, có lẽ Khánh quốc công phủ cũng sẽ không xen vào nhiều.
+“Lão thái thái, ngài quên, thật ra thì muốn giải quyết chuyện này cũng rất dễ dàng, chỉ cần phu nhân đồng ý trở lại, không phải không có chuyện gì rồi sao? Hôm nay tiểu thư bị bệnh, chỉ cần thông truyền cho phu nhân một cái tin, nô tỳ nghĩ, từ sự thương yêu của phu nhân đối với tiểu thư, nhất định sẽ trở lại.” Lan thị đắc chí vừa lòng mà cười cười nói. Cơ hội tốt như vậy, tại sao có thể không lợi dụng chứ? Chỉ cần phu nhân trở lại, không phải tất cả đều dễ dàng sao? Cho dù Khánh Quốc công phủ bên kia tức giận, cũng không thể không chú ý đến mặt mũi của phu nhân. Huống chi bản thân phu nhân cũng không để ý, có lẽ Khánh Quốc công phủ cũng sẽ không xen vào nhiều.
 
 Chu thị nhìn Lan thị một chút, lại cảm thấy đây là một biện pháp không tệ, đúng vậy, tại sao bà không nghĩ tới chứ? Vấn đề quan trọng chính là Sầm Mộ Vân, nếu như có thể khiến Sầm Mộ Vân trở lại, sau đó bà lấy tình để cảm động, chuyện dễ xử lý hơn nhiều.
 

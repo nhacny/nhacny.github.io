@@ -38,11 +38,11 @@ Triệu Tình Lam thấy vậy trong lòng suy đoán, e rằng Triệu Tình Y�
 
 “Con nói đi, là chuyện gì?” Lúc này tâm tình Chu thị rất tốt, cho nên hòa ái hơn nhiều.
 
-“Tổ mẫu, mặc dù bây giờ còn sớm, nhưng cũng chỉ còn một năm rưỡi nữa là Yên nhi sẽ phải gả qua Dục thân vương phủ rồi. Tổ mẫu cũng biết đấy, châm tuyến của Yên nhi không bằng Nhị tỷ, vì vậy Yên nhi muốn xin tổ mẫu để Nhị tỷ làm giá y hộ Yên nhi.” Triệu Tình Yên ngây thơ nói với Chu thị.
+“Tổ mẫu, mặc dù bây giờ còn sớm, nhưng cũng chỉ còn một năm rưỡi nữa là Yên nhi sẽ phải gả qua Dục Thân vương phủ rồi. Tổ mẫu cũng biết đấy, châm tuyến của Yên nhi không bằng Nhị tỷ, vì vậy Yên nhi muốn xin tổ mẫu để Nhị tỷ làm giá y hộ Yên nhi.” Triệu Tình Yên ngây thơ nói với Chu thị.
 
 Chu thị nghe xong cảm thấy có chút không đúng, sao có thể như vậy được? Giá y của ai người đó tự thêu, sao có thể để tỷ tỷ làm hộ? Châm tuyến không tốt thì còn có nha hoàn trong phòng, để bọn họ làm cũng được, bản thân không làm được không phải còn có kẻ dưới sao? Để cho tỷ tỷ làm là định làm gì?
 
-Không đợi Chu thị nói chuyện, Triệu Tình Yên đã lại nói: “Yên nhi cũng biết, Yên nhi nói lên yêu cầu như vậy là không hợp lý, nhưng Yên nhi chỉ lo đến lúc đó lại khoác lên giá y khó coi làm Triệu gia chúng ta mất hết mặt mũi trước Dục thân vương phủ.” Nàng muốn Triệu Tình Lam làm giá y cho nàng đó, xem nàng ta có thể làm thế nào.
+Không đợi Chu thị nói chuyện, Triệu Tình Yên đã lại nói: “Yên nhi cũng biết, Yên nhi nói lên yêu cầu như vậy là không hợp lý, nhưng Yên nhi chỉ lo đến lúc đó lại khoác lên giá y khó coi làm Triệu gia chúng ta mất hết mặt mũi trước Dục Thân vương phủ.” Nàng muốn Triệu Tình Lam làm giá y cho nàng đó, xem nàng ta có thể làm thế nào.
 
 Triệu Tình Yên vừa nói vừa khiêu khích nhìn Triệu Tình Lam, nàng muốn biết đối mặt với một khiêu khích như vậy, cuối cùng nàng ta có thể làm được gì. Chỉ cần tổ mẫu đồng ý thì chuyện này nàng ta có không muốn cũng phải làm, mà đã nhận làm rồi, hài lòng hay không lại do một câu nói của nàng nha.
 
@@ -50,6 +50,6 @@ Chu thị cảm thấy Triệu Tình Yên nói vậy cũng có lý, cho nên mu�
 
 Triệu Tình Yên thật là hồ đồ, nàng ta cũng không nghĩ xem nàng ta là cái thân phận gì, chỉ là một thiếp thất, giá y cũng đâu thể mặc, còn tưởng bản thân được gả đi làm chính thê, lại còn muốn nàng làm làm giá y cho nàng ta, thật sự là mơ tưởng.
 
-Lúc này Chu thị mới chợt bừng tỉnh, bà sao lại quên mất, đúng vậy, thiếp thất vào phủ quy củ không cần phức tạp, việc gì phải vất vả làm giá y tinh sảo, hơn nữa làm giá y tinh sảo có khi còn khiến cho người của Dục thân vương phủ có ý kiến, thôi, vậy thì cứ tùy tiện làm một bộ y phục so với bình thường trông tươi vui hơn một chút là được.
+Lúc này Chu thị mới chợt bừng tỉnh, bà sao lại quên mất, đúng vậy, thiếp thất vào phủ quy củ không cần phức tạp, việc gì phải vất vả làm giá y tinh sảo, hơn nữa làm giá y tinh sảo có khi còn khiến cho người của Dục Thân vương phủ có ý kiến, thôi, vậy thì cứ tùy tiện làm một bộ y phục so với bình thường trông tươi vui hơn một chút là được.
 
 “Chuyện này không cần nói nữa, nếu con cảm thấy không làm được thì để cho mấy nha đầu trong phòng làm giúp.” Chu thị cười nói với Triệu Tình Yên: “Tình Lam là Nhị tỷ con, mặc dù hiện tại còn chưa định ra hôn sự nhưng trước sau vẫn phải định, hơn nữa nó cũng lớn rồi, định xuống e là sẽ thành thân ngay, nhưng thứ đồ này cũng cần phải chuẩn bị, không cần phải đến khi đó lại luống cuống tay chân. Con cũng biết đó, hiện tại trong nhà chúng ta thiếu người làm, cũng không có người chuyên làm châm tuyến, cho nên chuyện của con con tự lo đi, Nhị tỷ con còn có chuyện của nó.”

@@ -106,6 +106,6 @@ Mấy người Nguyệt Hoa, Thúy Vũ cũng cùng Triệu Tình Lam trở về 
 
 “Cũng bởi vì con đã lớn, nên ta mới lo lắng. Mấy ngày nay mẫu thân cũng nhìn ra, con thích đứa nhỏ Ninh Mặc Hiên, đừng chối, mẫu thân là người từng trải, có thể nhìn ra được. Ta cũng nhìn ra, đứa nhỏ Ninh Mặc Hiên này cũng thích con.” Sầm Mộ Vân quyết định hảo hảo tâm sự với nữ nhi.
 
-“Mẫu thân, người nhìn ra rồi sao? Đúng, con và đại ca thích nhau, nhưng mẫu thân đừng lo lắng, con biết rõ con không xứng với đại ca, cho nên giữa con và đại ca sẽ không có cái gì, chỉ cần qua ngày mai, con trở lại nhà mình, đại ca cũng về Ninh quốc công phủ, sau này sẽ không gặp lại rồi.” Triệu Tình Lam nói vậy, trong lòng không nén nổi chua xót.
+“Mẫu thân, người nhìn ra rồi sao? Đúng, con và đại ca thích nhau, nhưng mẫu thân đừng lo lắng, con biết rõ con không xứng với đại ca, cho nên giữa con và đại ca sẽ không có cái gì, chỉ cần qua ngày mai, con trở lại nhà mình, đại ca cũng về Ninh Quốc công phủ, sau này sẽ không gặp lại rồi.” Triệu Tình Lam nói vậy, trong lòng không nén nổi chua xót.
 
 Hết chương 110!

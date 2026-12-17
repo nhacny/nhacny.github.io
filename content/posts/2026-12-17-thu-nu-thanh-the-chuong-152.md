@@ -52,7 +52,7 @@ Giọng của hai tiểu nha đầu vừa rồi nghe có phần lạ, hẳn khô
 
 Thế nhưng được Tử Tô nhắc nhở như vậy, Triệu Tình Lam cũng chợt hiểu ra. Trong viện của nàng xưa nay chẳng ai lớn tiếng nói chuyện, hôm nay đột nhiên vang lên những tiếng ấy, chẳng phải là cố ý sao? Chỉ không biết trong phủ này rốt cuộc là ai lại có tâm tư như vậy.
 
-“Tiểu thư, người đừng nghĩ ngợi lung tung nữa, cứ nằm nghỉ một lát cho tốt, nghỉ ngơi cho khỏe mới là chuyện chính. Hôm nay vốn là ngày Đoan Ngọ tốt lành, người thế này mà để Vương phi biết được, chẳng phải trong lòng Vương phi lại khó chịu sao?” Hồng Linh khuyên: “Nếu thật không được, ngày mai người nói với phu nhân, về Vương phủ ở mấy ngày, coi như giải khuây.”
+“Tiểu thư, người đừng nghĩ ngợi lung tung nữa, cứ nằm nghỉ một lát cho tốt, nghỉ ngơi cho khỏe mới là chuyện chính. Hôm nay vốn là ngày Đoan Ngọ tốt lành, người thế này mà để Vương phi biết được, chẳng phải trong lòng Vương phi lại khó chịu sao?” Hồng Linh khuyên: “Nếu thật không được, ngày mai người nói với phu nhân, về vương phủ ở mấy ngày, coi như giải khuây.”
 
 Tiểu thư trong lòng khó chịu, tự nhiên phải gặp Vương phi mới khá hơn được. Chỉ là lúc này không biết phu nhân có cho phép không; thứ hai, tiểu thư với cô gia đang bất hòa, cứ thế mà đi e là cũng không hay. Nhưng nếu không đi, tiểu thư ở trong phủ này chỉ thêm nghẹn lòng, với thân thể lại càng không tốt.
 

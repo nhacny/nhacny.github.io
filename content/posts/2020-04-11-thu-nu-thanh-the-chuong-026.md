@@ -20,7 +20,7 @@ Chu thị nghe thấy cũng chỉ thở dài một hồi: “Sao mệnh của nh
 
 Chu thị gật gật đầu nói: “Chỉ không biết đến lúc nào thì Ninh thế tử mới có thể đến, hắn tới, bệnh của nha đầu Tình Lam này cũng được cứu rồi.”
 
-Đại danh Ninh thế tử này ở Kinh Thành không ai không biết, mặc dù Ninh thế tử sinh ra ở Quốc Công Phủ, nhưng từ nhỏ yếu ớt nhiều bệnh, có nhiều lần suýt nữa mất mạng, bất đắc dĩ, Ninh Quốc công mới đưa nhi tử độc nhất này đến Y Tiên Cốc, vốn chỉ vì giữ được một cái mạng, nhưng trời đất xui khiến, ai biết sau khi lành bệnh, liền bị Vô Nhai Tử của Y Tiên Cốc nhìn trúng thu làm đệ tử cuối cùng, thời gian mười năm, nhận toàn bộ chân truyền về y thuật của Vô Nhai Tử, đừng nói là đại phu bình thường, chính là ngự y trong cung cũng không thể nhìn bóng lưng, hiện tại Triệu Tình Lam bệnh nặng, hiển nhiên đại phu Hồi Xuân Đường không nắm chắc có thể cứu được, nếu như Ninh thế tử tới, cũng là chuyến tốt thật lớn.
+Đại danh Ninh thế tử này ở Kinh Thành không ai không biết, mặc dù Ninh thế tử sinh ra ở Quốc công Phủ, nhưng từ nhỏ yếu ớt nhiều bệnh, có nhiều lần suýt nữa mất mạng, bất đắc dĩ, Ninh Quốc công mới đưa nhi tử độc nhất này đến Y Tiên Cốc, vốn chỉ vì giữ được một cái mạng, nhưng trời đất xui khiến, ai biết sau khi lành bệnh, liền bị Vô Nhai Tử của Y Tiên Cốc nhìn trúng thu làm đệ tử cuối cùng, thời gian mười năm, nhận toàn bộ chân truyền về y thuật của Vô Nhai Tử, đừng nói là đại phu bình thường, chính là ngự y trong cung cũng không thể nhìn bóng lưng, hiện tại Triệu Tình Lam bệnh nặng, hiển nhiên đại phu Hồi Xuân Đường không nắm chắc có thể cứu được, nếu như Ninh thế tử tới, cũng là chuyến tốt thật lớn.
 
 Nhưng người bình thường không mời nổi Ninh thế tử, dù là quý nhân trong cung, cũng phải xem tâm tình của hắn có tốt hay không, hôm nay Khánh Quốc công phủ lại có thé mời được một người như vậy ??n Vạn An Hầu phủ nho nhỏ này vì Triệu Tình Lam, Ninh thế tử này cũng coi như hết sức cho Khánh Quốc công phủ một m?i.
 
@@ -32,7 +32,7 @@ Bà nói như vậy, thứ nhất là nghĩ tới bệnh tình của Triệu Tì
 
 Gã sai vặt bên ngoài đáp lời rồi đi truyền lời.
 
-“Lão thái thái, không phải chúng ta nên đến nhìn nhị tiểu thư một chút sao, cũng xem Ninh thế tử này thật sự có thể trị hết bệnh của tiểu thư nhà ta hay không?” Lan thị hỏi.
+“Lão thái thái, không phải chúng ta nên đến nhìn Nhị tiểu thư một chút sao, cũng xem Ninh thế tử này thật sự có thể trị hết bệnh của tiểu thư nhà ta hay không?” Lan thị hỏi.
 
 “Đương nhiên chúng ta phải đi qua, bằng không truyền ra ngoài, người khác lại nói ta làm tổ mẫu thế nào? Cháu gái bệnh nguy kịch, nhưng ta đây làm nãi nãi cũng không đến xem một chút, dĩ nhiên cũng bị người ta nói.” Chu thị không ngốc, Ninh thế tử không phải đại phu bình thường, Ninh Quốc công phủ có thế lực rất mạnh trong triều đình, bản thân còn là hoàng thân quốc thích, nếu hắn nói ra một số lời không tốt, chỉ sợ mặt mũi trong ngoài gì thì bà lại thật sự cũng không có. Đối với Hầu phủ bây giờ mà nói vậy thì không khác nào là hoạ vô đơn chí cả, chuyện như vậy, Chu thị tuyệt đối không làm.
 
@@ -52,7 +52,7 @@ Lan thị đỡ Chu thị đi đến viện của Triệu Tình Lam, lúc Chu th
 
 “Ninh Mặc Hiên gặp qua lão thái thái.” Ninh Mặc Hiên đi vào trong phòng, chỉ thấy một phụ nhân khoảng sáu mươi tuổi ngồi trong phòng, trong lòng biết đây chính là lão thái thái của Vạn An Hầu phủ rồi, cũng chính là mẫu thân của Triệu Tĩnh Nguyên bạc tình. Mặc dù trong lòng Ninh Mặc Hiên khinh thường, nhưng dù sao cũng là con cháu nhà quan, có tu dưỡng tốt đẹp, vì vậy chỉ gắng gượng gặp Chu thị,
 
-Nhưng trong lòng Ninh Mặc Hiên lại có vài phần kính trọng đối với Chu thị, lão phu nhân này làm việc thật đúng là giọt nước cũng không lọt, trước hết bà ta để cho hắn không cần phải đi thăm hỏi bà ta, giờ lại chờ ở nơi này, không phải là vì để cho hắn thấy bà ta quan tâm tới nhị tiểu thư Triệu gia mà hôm qua từ dòng chính nữ đột nhiên biến thành thứ nữ ư, nhưng chỉ bằng kinh nghiệm vài năm của chính mình cũng có thể nhìn ra, nhưng thứ này đều là phần nổi mặt ngoài, chỉ có thể tỏ rõ tâm cơ của người này rất sâu.
+Nhưng trong lòng Ninh Mặc Hiên lại có vài phần kính trọng đối với Chu thị, lão phu nhân này làm việc thật đúng là giọt nước cũng không lọt, trước hết bà ta để cho hắn không cần phải đi thăm hỏi bà ta, giờ lại chờ ở nơi này, không phải là vì để cho hắn thấy bà ta quan tâm tới Nhị tiểu thư Triệu gia mà hôm qua từ dòng chính nữ đột nhiên biến thành thứ nữ ư, nhưng chỉ bằng kinh nghiệm vài năm của chính mình cũng có thể nhìn ra, nhưng thứ này đều là phần nổi mặt ngoài, chỉ có thể tỏ rõ tâm cơ của người này rất sâu.
 
 “Thế tử miễn lễ!” Đối với Ninh Mặc Hiên tao nhã lễ độ, Chu thị rất thích. Không khỏi cẩn thận quan sát người trẻ tuổi trước mắt.
 
@@ -64,4 +64,4 @@ Một hồi lâu, lúc này Chu thị mới giật mình luống cuống, vội 
 
 Đối với Ninh Mặc Hiên mà nói, cũng không hiếm lạ ánh mắt như vậy, nhưng hắn không có ảnh hưởng gì tốt đối với Chu thị, tự nhiên trong lòng cũng có chút không vui, đang định nổi giận, thấy Chu thị thu hồi ánh mắt của bà ta, cũng liền thôi.
 
-“Làm phiền Thế tử xem cho cháu gái nhà ta một chút.” Sau khi Chu thị ho nhẹ, nói tiếp.
+“Làm phiền thế tử xem cho cháu gái nhà ta một chút.” Sau khi Chu thị ho nhẹ, nói tiếp.

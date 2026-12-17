@@ -12,7 +12,7 @@ excerpt: "Nghe được Ninh Mặc Hiên không có ý cưỡng cầu nhất đ�
 
 *Editor: Búnn & tử đinh hương*
 
-Nghe được Ninh Mặc Hiên không có ý cưỡng cầu nhất định phải nhìn thấy dung nhan của mình trong hôm nay, Triệu Tình Lam cảm thấy điều này là niềm vui ngoài ý muốn, cho nên tất nhiên là vô cùng vui mừng. Có điều vẫn không quên dặn dò: “Nếu như thế, còn phải làm phiền Thế tử nói cho cữu cữu ta một tiếng, nói là ta không sao, để ông ấy không cần lo lắng.”
+Nghe được Ninh Mặc Hiên không có ý cưỡng cầu nhất định phải nhìn thấy dung nhan của mình trong hôm nay, Triệu Tình Lam cảm thấy điều này là niềm vui ngoài ý muốn, cho nên tất nhiên là vô cùng vui mừng. Có điều vẫn không quên dặn dò: “Nếu như thế, còn phải làm phiền thế tử nói cho cữu cữu ta một tiếng, nói là ta không sao, để ông ấy không cần lo lắng.”
 
 “Nếu đã đáp ứng tiểu thư, dĩ nhiên là tại hạ nên vì tiểu thư mà làm cho thập toàn thập mỹ, có điều tại hạ cũng hi vọng, ngày mai tiểu thư không nên để cho tại hạ thất vọng mới đúng.” Ninh Mặc Hiên nói xong rồi mới đi ra ngoài.
 
@@ -22,7 +22,7 @@ Chờ âm thanh đóng cửa truyền, lúc này trái tim đang treo ngược c
 
 Thúy Vũ bên này cũng vội vội vàng vàng tiến lên vén rèm giường màu tím nhạt: “Tiểu thư, người không sao chứ? Vừa rồi làm em sợ muốn chết, chỉ sợ vị Ninh thế tử đột nhiên vén rèm lên.”
 
-Vị Ninh thế tử này càng táo bạo càn rỡ hơn lời đồn đãi bên ngoài rất nhiều, có thấy được lời đồn đãi bên ngoài không giả, sợ cũng bởi vì là Thế tử này cao quý, cho nên mới phải lưu tình nhiều, nếu không phải như vậy thì chỉ là cái này còn quá mức hơn rất nhiều.
+Vị Ninh thế tử này càng táo bạo càn rỡ hơn lời đồn đãi bên ngoài rất nhiều, có thấy được lời đồn đãi bên ngoài không giả, sợ cũng bởi vì là thế tử này cao quý, cho nên mới phải lưu tình nhiều, nếu không phải như vậy thì chỉ là cái này còn quá mức hơn rất nhiều.
 
 Triệu Tình Lam khẽ lắc đầu một cái, chỉ là cười nói: “Cái này cũng không phải, mặc dù hành động của vị Ninh thế tử này càn rỡ không kiềm chế được, nhưng dù sao cũng đã từng được gia đình tốt bụng giáo dục, hơn nữa cũng chưa từng nghe nói hắn có lời đồn đãi gì không tốt, vì vậy sẽ không tùy tiện nhấc rèm lên. Huống chi, vị Ninh thế tử này được cữu cữu phó thác mà đến, tự nhiên không thể làm ra chuyện có ảnh hưởng đến danh dự của ta.”
 
@@ -48,7 +48,7 @@ Lúc này Thúy Vũ mới chú ý quần áo của tiểu thư nhà mình xốc 
 
 “Tiểu như, tiểu thư không biết, vị Ninh thế tử này thật sự có sức quyến rũ nam tử nhất trong những người mà Thúy Vũ từng gặp, đảm bảo ngày mai nhất định người sẽ vừa gặp đã thương.” Thúy Vũ cười nói.
 
-“Nha đầu nhà em, càng ngày càng không biết lớn nhỏ, lời này cũng có thể nói bậy sao? Thân phận của ta là gì? Ta là thế tử phi Dục thân vương phủ đặt sinh lễ, tại sao có thể vừa gặp đã thương với nam tử khác?” Lúc Triệu Tình Lam nói những lời này, rõ ràng là bên trong có chút mùi khổ sở: “Có điều, nếu em thích vị Ninh thế tử này, ngày mai ta liền nói với hắn một chút, để sau này em đi theo hắn cũng được.”
+“Nha đầu nhà em, càng ngày càng không biết lớn nhỏ, lời này cũng có thể nói bậy sao? Thân phận của ta là gì? Ta là thế tử phi Dục Thân vương phủ đặt sinh lễ, tại sao có thể vừa gặp đã thương với nam tử khác?” Lúc Triệu Tình Lam nói những lời này, rõ ràng là bên trong có chút mùi khổ sở: “Có điều, nếu em thích vị Ninh thế tử này, ngày mai ta liền nói với hắn một chút, để sau này em đi theo hắn cũng được.”
 
 Triệu Tình Lam không muốn để người khác thấy khổ sở của mình, cho nên vội vàng đổi chủ đề trêu ghẹo Thúy Vũ.
 

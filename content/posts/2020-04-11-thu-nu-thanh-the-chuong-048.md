@@ -32,7 +32,7 @@ Nếu như Chu thị biết quyết định của bà tạo ra hậu quả như 
 
 “Ngày mai ta sẽ bắt tay vào giải quyết chuyện này, qua mấy ngày nhất định sẽ xử lý tốt mọi chuyện.” Biện pháp tốt nhất hiện nay chính là giải quyết dứt khoát mọi chuyện, chứng cứ thu thập được cũng đã khá đầy đủ, chỉ chờ Hình bộ tuyên bố là có thể dứt khoát thoát khỏi quan hệ với Triệu gia. Trải qua chuyện này, Triệu gia cho dù có là thế gia vọng tộc, thì tuyệt đối cũng không thể tiếp tục lưu lại kinh thành nữa.
 
-Mấy ngày nay Triệu Tình Lam ở Sầm gia trôi qua vô cùng thư thái, Thúy Vũ và Hồng Linh cũng rất vui vẻ. Thời gian trước ở Triệu gia, hai nàng dù là nhất đẳng nha hoàn bên người đại tiểu thư nhưng cũng bị không ít kẻ khinh nhờn, giờ đến Sầm gia, mặc dù không phải là phủ đệ nhà mình, nhưng cuộc sống so với trước kia còn tốt hơn rất nhiều.
+Mấy ngày nay Triệu Tình Lam ở Sầm gia trôi qua vô cùng thư thái, Thúy Vũ và Hồng Linh cũng rất vui vẻ. Thời gian trước ở Triệu gia, hai nàng dù là nhất đẳng nha hoàn bên người Đại tiểu thư nhưng cũng bị không ít kẻ khinh nhờn, giờ đến Sầm gia, mặc dù không phải là phủ đệ nhà mình, nhưng cuộc sống so với trước kia còn tốt hơn rất nhiều.
 
 Mỗi ngày Triệu Tình Lam đều cùng mấy vị tỷ muội chơi đùa vui vẻ, thực không muốn nhớ tới chuyện của Triệu gia. Nhưng nàng đoán được, lúc này Triệu gia hẳn là nước sôi lửa bỏng, tổ mẫu chắc chắn không ngờ cho nàng đến Sầm gia lại đưa đến hậu quả này. Nhưng bọn họ bận rộn nàng mới có cơ hội nghỉ ngơi, bằng không Triệu gia đã sớm cho người đến đón nàng rồi, giờ coi như là trộm được mấy ngày thảnh thơi đi.
 

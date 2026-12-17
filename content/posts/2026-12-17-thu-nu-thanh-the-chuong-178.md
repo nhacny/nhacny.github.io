@@ -54,7 +54,7 @@ Làm cha con bấy lâu nay, Triệu Tình Lam đối với Dịch Quận vươn
 
 Nhưng dù có bao nhiêu lời trấn an, Triệu Tình Lam vẫn thấy trong lòng không yên, vì vậy nghĩ một chút rồi nói: “Phụ thân, mẫu thân, hai người có thể dẫn Lam nhi cùng vào cung không? Bằng không Lam nhi thật không yên lòng.”
 
-“Chuyện này…” Sầm Mộ Vân có chút do dự. Nữ nhi của bà tuy gọi Vương gia là phụ thân, nhưng rốt cuộc không phải con ruột của Vương gia, trên người không có phong hiệu nên không thể tùy tiện vào cung. Nhưng tình hình hiện tại, nếu con bé không được vào cung mà chỉ ở trong Vương phủ chờ tin, e rằng trong lòng sẽ vô cùng nóng ruột.
+“Chuyện này…” Sầm Mộ Vân có chút do dự. Nữ nhi của bà tuy gọi Vương gia là phụ thân, nhưng rốt cuộc không phải con ruột của Vương gia, trên người không có phong hiệu nên không thể tùy tiện vào cung. Nhưng tình hình hiện tại, nếu con bé không được vào cung mà chỉ ở trong vương phủ chờ tin, e rằng trong lòng sẽ vô cùng nóng ruột.
 
 “Phụ thân dẫn con vào cung.” Dịch Quận vương nghĩ một chút rồi quyết định.
 

@@ -17,29 +17,29 @@ Suy tính trong lòng rõ ràng, Sầm Mộ Vân cuối cùng cũng đồng ý. 
 
 Chẳng mấy chốc đã đến ngày 26 tháng chạp, ngày Sầm Mộ Vân xuất giá. Tuy đây là lần thứ hai xuất giá, nhưng đối phương lại là Dịch Quận vương tiếng tăm lừng lẫy, hơn nữa lại dụng tâm cấp mặt mũi cho Sầm Mộ Vân, bởi vậy ngược lại rất náo nhiệt. Khiến mọi người càng ngoài ý muốn chính là, ngày kết hôn hôm đó, Ngự giá đích thân đến, hơn nữa còn mang theo Tĩnh phi.
 
-Thấy tình cảnh này, mọi người ở đây từng người không khỏi kinh hãi, thế nhưng Hoàng Thượng tuyệt đối sẽ không để ý, chỉ vừa cười vừa nói “Hôm nay Trấm cùng Tĩnh phi đến, cũng chính là vì chúc mừng Dịch Quận vương, giống như tất cả chư vị ở đây, đều là tân khách đến giúp vui”.
+Thấy tình cảnh này, mọi người ở đây từng người không khỏi kinh hãi, thế nhưng Hoàng thượng tuyệt đối sẽ không để ý, chỉ vừa cười vừa nói “Hôm nay Trấm cùng Tĩnh phi đến, cũng chính là vì chúc mừng Dịch Quận vương, giống như tất cả chư vị ở đây, đều là tân khách đến giúp vui”.
 
-Mọi người thấy Hoàng Thượng như thế, tuy không còn câu nệ như vừa rồi nhưng cũng không thể tự tại như lúc Hoàng Thượng chưa đến.
+Mọi người thấy Hoàng thượng như thế, tuy không còn câu nệ như vừa rồi nhưng cũng không thể tự tại như lúc Hoàng thượng chưa đến.
 
-Dịch Quận vương vốn là công thần, tân Vương phi lại là cô cô của Tĩnh phi, tính ra Dịch Quận vương và Trẫm xem như là cốt nhục chí thân rồi. Chỉ là hôm nay Trẫm ở đây, tựa hồ chư vị đều có chút không được tự nhiên. Mà thôi, Trẫm chỉ đến đưa hạ lễ, bây giờ liền cùng Tĩnh phi hồi cung”. Hoàng Thượng cũng tự nhìn ra được, bởi vậy mới vừa cười vừa nói.
+Dịch Quận vương vốn là công thần, tân Vương phi lại là cô cô của Tĩnh phi, tính ra Dịch Quận vương và Trẫm xem như là cốt nhục chí thân rồi. Chỉ là hôm nay Trẫm ở đây, tựa hồ chư vị đều có chút không được tự nhiên. Mà thôi, Trẫm chỉ đến đưa hạ lễ, bây giờ liền cùng Tĩnh phi hồi cung”. Hoàng thượng cũng tự nhìn ra được, bởi vậy mới vừa cười vừa nói.
 
 “Chúng thần tội đáng muôn chết” Mọi người vội vàng quỳ xuống thỉnh tội
 
-“Xem đi, đây là câu nệ rồi”. Hoàng Thượng cười, phất tay để Thái giám một bên tuyên đọc ý chỉ
+“Xem đi, đây là câu nệ rồi”. Hoàng thượng cười, phất tay để Thái giám một bên tuyên đọc ý chỉ
 
 “Dịch Quận vương phủ tân Phi Sầm thị, tứ phong Nhất phẩm, hưởng bổng lộc Chính Nhất phẩm. Ngoài ra, vì chúc mừng Quận vương phủ đại hỉ, đặc biệt ban thưởng Như Ý nạm vàng một đôi, chúc phu thê Dịch Quận vương niên niên tuế tuế vĩnh hưởng như ý”. Thái giám bên cạnh liền vội vàng tuyên đọc thánh chỉ.
 
-“Trẫm hy vọng phu thê Dịch Quận vương không phụ kỳ vọng của Trẫm”. Hoàng Thượng vừa nhìn Dịch Quận vương tiếp thành chỉ, lại cười nói: “Ở đây còn có chút hạ lễ, là Tĩnh phi chuẩn bị vì Dịch Quận vương, Ái khanh cũng nhận luôn là được”.
+“Trẫm hy vọng phu thê Dịch Quận vương không phụ kỳ vọng của Trẫm”. Hoàng thượng vừa nhìn Dịch Quận vương tiếp thành chỉ, lại cười nói: “Ở đây còn có chút hạ lễ, là Tĩnh phi chuẩn bị vì Dịch Quận vương, Ái khanh cũng nhận luôn là được”.
 
-“Thần tạ Hoàng Thượng, tạ Tĩnh phi nương nương”. Tân nương tử vẫn còn ở tân phòng, cũng không ở đại sảnh, vì vậy chỉ có Dịch Quận vương quỳ xuống tạ ân.
+“Thần tạ Hoàng thượng, tạ Tĩnh phi nương nương”. Tân nương tử vẫn còn ở tân phòng, cũng không ở đại sảnh, vì vậy chỉ có Dịch Quận vương quỳ xuống tạ ân.
 
-Mà thoi, hôm nay là ngày đại hỉ của các ngươi, Trẫm sẽ không ở đây chậm trễ thời gian nữa, mùng 3 tháng giêng này, các ngươi cùng nhau tiến cung tạ ân, thuận tiện để Vương phi trò chuyện cùng Tĩnh phi một lát.” Hoàng Thượng cười, liền đứng dậy mang theo Tĩnh phi rời đi.
+Mà thoi, hôm nay là ngày đại hỉ của các ngươi, Trẫm sẽ không ở đây chậm trễ thời gian nữa, mùng 3 tháng giêng này, các ngươi cùng nhau tiến cung tạ ân, thuận tiện để Vương phi trò chuyện cùng Tĩnh phi một lát.” Hoàng thượng cười, liền đứng dậy mang theo Tĩnh phi rời đi.
 
-“Quả nhiên là Dịch Quận vương có mặt mũi, Hoàng Thượng đã thật lâu không đến phủ của thần tử”. Hoàng Thượng vừa rời khỏi, ở đây đã có người bắt đầu bàn tán.
+“Quả nhiên là Dịch Quận vương có mặt mũi, Hoàng thượng đã thật lâu không đến phủ của thần tử”. Hoàng thượng vừa rời khỏi, ở đây đã có người bắt đầu bàn tán.
 
-“Cũng không kì quái, Dịch Quận vương vốn là công thần, nay lại cưới thân cô cô của Tĩnh phi, Hoàng Thượng sao có thể không coi trọng vài phần.”
+“Cũng không kì quái, Dịch Quận vương vốn là công thần, nay lại cưới thân cô cô của Tĩnh phi, Hoàng thượng sao có thể không coi trọng vài phần.”
 
-“Lại nói vị tân Vương phi này, vốn là Phu nhân của Vạn An hầu phủ Triệu Tĩnh Nguyên, ai ngờ Triệu Tĩnh Nguyên vì một thiếp thất, cư nhiên lại động tâm tư hại người, ngược lại hôm nay lại thành toàn nàng trở thành Dịch Quận vương phi. Xét nhân phẩm tài mạo, Dịch Quận vương không biết tốt hơn bao nhiêu lần Triệu Tĩnh Nguyên.”
+“Lại nói vị tân Vương phi này, vốn là Phu nhân của Vạn An Hầu phủ Triệu Tĩnh Nguyên, ai ngờ Triệu Tĩnh Nguyên vì một thiếp thất, cư nhiên lại động tâm tư hại người, ngược lại hôm nay lại thành toàn nàng trở thành Dịch Quận vương phi. Xét nhân phẩm tài mạo, Dịch Quận vương không biết tốt hơn bao nhiêu lần Triệu Tĩnh Nguyên.”
 
 “Triệu Tĩnh Nguyên cũng là một thứ hồ đồ, nữ nhân mà thôi, coi như là yêu thích, cũng không đến mức vì một cái thiếp thất mà muốn ép chết phát thê của chứ. Vô tình vô nghĩa không nói, huống chi phát thê này cũng không phải nữ nhi nhà bình thường, gả cho hắn cũng không vì vinh hoa phú quý hay thứ gì.”
 

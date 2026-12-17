@@ -18,9 +18,9 @@ Nghe lời nói của Ninh Mặc Hiên, trong lòng Triệu Tình Yên đã rấ
 
 Trong lòng Triệu Tình Yên đầy tức giận, mặc dù nàng ta thật sự đi làm khó dễ Triệu Tình Lam, thế nhưng vị Ninh công tử này cần gì phải nói ra? Hơn nữa còn nói trắng ra như vậy, rốt cuộc Triệu Tình Lam chuốc cho hắn canh \*\* gì? Tiểu hồ ly tinh Triệu Tình Lam thật là quá ghê tởm, nàng ta nhất định không thể bỏ qua. Triệu Tình Yên chỉ cầm khăn thêu gấm hoa tinh xảo trong tay vò qua vò lại thiếu chút nữa vò nát.
 
-“Yên Nhi cũng chỉ nghe nói Nhị tỷ tỷ bị bệnh, nên muốn đi qua nhìn một chút thôi, đâu có muốn đi gây khó dễ cho Nhị tỷ tỷ? Nếu như bởi vì Yên Nhi lo lắng bảo vệ nhà, mà ở trong lúc vô tình đắc tội Thế tử, kính xin Thế tử tha lỗi, nhìn trên phân thượng Yên Nhi còn nhỏ tuổi, không nên so đo cùng Yên Nhi.” Triệu Tình Yên nói chuyện chỉ chu môi, một đôi mắt to nháy nháy cũng chứa đầy nước mắt, dáng vẻ xem ra bị uất ức vô hạn.
+“Yên Nhi cũng chỉ nghe nói Nhị tỷ tỷ bị bệnh, nên muốn đi qua nhìn một chút thôi, đâu có muốn đi gây khó dễ cho Nhị tỷ tỷ? Nếu như bởi vì Yên Nhi lo lắng bảo vệ nhà, mà ở trong lúc vô tình đắc tội thế tử, kính xin thế tử tha lỗi, nhìn trên phân thượng Yên Nhi còn nhỏ tuổi, không nên so đo cùng Yên Nhi.” Triệu Tình Yên nói chuyện chỉ chu môi, một đôi mắt to nháy nháy cũng chứa đầy nước mắt, dáng vẻ xem ra bị uất ức vô hạn.
 
-Ninh Mặc hiên nhìn Triệu Tình Yên làm ra dáng vẻ này, trong lòng rất khinh bỉ, nhưng trong miệng lại nói: “Triệu tiểu thư là vì danh dự của Triệu gia, dĩ nhiên không có lỗi gì với bản Thế tử, nhưng bản Thế tử cũng chỉ nói thật mà thôi, nếu như có chỗ khiến Triệu tiểu thư không thoải mái, cũng đừng so đo.”
+Ninh Mặc hiên nhìn Triệu Tình Yên làm ra dáng vẻ này, trong lòng rất khinh bỉ, nhưng trong miệng lại nói: “Triệu tiểu thư là vì danh dự của Triệu gia, dĩ nhiên không có lỗi gì với bản thế tử, nhưng bản thế tử cũng chỉ nói thật mà thôi, nếu như có chỗ khiến Triệu tiểu thư không thoải mái, cũng đừng so đo.”
 
 Nghe lời này, Triệu Tình Yên càng thêm tức giận, nhưng cuối cùng nàng ta vẫn nhịn được, chỉ nói tiếp:”Xưa nay phụ thân là biết Yên Nhi, Yên Nhi chung sống hòa thuận cùng bọn tỷ muội nhất, sao có thể làm ra chuyện như vậy?”
 
@@ -32,7 +32,7 @@ Nói xong, Triệu Tình Yên lui ra ngoài, trực tiếp đi tới trong việ
 
 Nhìn nữ nhi của mình thở phì phò đi tới, Lộ thị vội lại hỏi: “Tam tiểu thư sao vậy? Người nào chọc giận người rồi hả?”
 
-“Di nương, còn không phải là tiện nha đầu Triệu Tình Lam đó, gần đây lại tìm Thế tử Ninh Quốc công phủ làm hậu thuẫn, hôm nay khiến nữ nhi bị uất ức không duyên cớ.” Triệu Tình Yên chỉ oán hận đưa tay ngắt một đóa hoa đang nở rộ tươi đẹp trong chậu bên cạnh, sau đó bóp nát.
+“Di nương, còn không phải là tiện nha đầu Triệu Tình Lam đó, gần đây lại tìm thế tử Ninh Quốc công phủ làm hậu thuẫn, hôm nay khiến nữ nhi bị uất ức không duyên cớ.” Triệu Tình Yên chỉ oán hận đưa tay ngắt một đóa hoa đang nở rộ tươi đẹp trong chậu bên cạnh, sau đó bóp nát.
 
 “Tội gì Tam tiểu thư phải tức giận vì chuyện này, hôm nay mẫu thân nàng ta đã không ở trong phủ, chỉ sợ ngay cả bản thân nàng ta cũng lật không nổi sóng lớn rồi, còn không phải mặc cho chúng ta nắm bóp chơi đùa?” Lộ thị vội cười nói với nữ nhi của mình.
 
@@ -40,7 +40,7 @@ Nhìn nữ nhi của mình thở phì phò đi tới, Lộ thị vội lại h�
 
 Lộ thị nhìn sắc mặt nữ nhi của mình không tốt, nói chuyện cũng không tôn trọng bà lắm, mặc dù trong lòng không có tư vị, nhưng ai bảo bản thân là di nương đây? Muốn cho nữ nhi của mình thay đổi thái độ đối với chính mình, biện pháp duy nhất chính là bà nhất định phải làm thê, nếu không, chỉ sợ cả đời này bà cũng chỉ có thể bị người xem thường.
 
-“Tam tiểu thư yên tâm đi, chuyện này, di nương nhất định sẽ thu xếp tốt. Lão thái quân quan tâm Triệu Tình Lam cũng chỉ bởi vì Triệu Tình Lam là Thế tử phi mà Dục Thân Vương Phủ chọn, nếu như Triệu Tình Lam không được làm Thế tử phi của Dục Thân Vương Phủ, đối với lão thái quân mà nói, cũng không có giá trị lợi dụng, làm sao lão thái quân còn có thể thiên vị nàng ta?” Lộ thị âm trầm mà cười nói.
+“Tam tiểu thư yên tâm đi, chuyện này, di nương nhất định sẽ thu xếp tốt. Lão thái quân quan tâm Triệu Tình Lam cũng chỉ bởi vì Triệu Tình Lam là thế tử phi mà Dục Thân vương phủ chọn, nếu như Triệu Tình Lam không được làm thế tử phi của Dục Thân vương phủ, đối với lão thái quân mà nói, cũng không có giá trị lợi dụng, làm sao lão thái quân còn có thể thiên vị nàng ta?” Lộ thị âm trầm mà cười nói.
 
 “Di nương muốn nghĩ biện pháp chia rẽ mối hôn sự này?” Triệu Tình Yên nhìn Lộ thị hỏi.
 
@@ -54,7 +54,7 @@ Lúc này Lộ thị hoàn toàn còn chưa ý thức được bản thân mình
 
 “Tâm tư của di nương thì dĩ nhiên Yên Nhi biết, về sau Yên Nhi nhất định phải hiếu kính di nương thật tốt. Nhưng muốn phá hỏng mối hôn sự này cũng không phải là chuyện dễ dàng như vậy.” Triệu Tình Yên vội đi lên trước kéo tay mẫu thân của mình rồi nói.
 
-“Bây giờ Triệu Tình Lam cũng không phải nữ nhi con vợ cả như trước, nàng ta cũng chỉ là một nữ nhi thứ xuất, nếu như thanh danh lại cũng không tốt nữa, Dục Thân Vương Phủ còn có thể muốn Thế tử phi như vậy?” Cửa hôn sự này đúng là Triệu gia với cao, đoán chừng Dục Thân Vương Phủ bên kia cũng cảm thấy rất không môn đăng hộ đối, hôm nay lại xảy ra chuyện như vậy, đương nhiên là muốn từ hôn rồi.
+“Bây giờ Triệu Tình Lam cũng không phải nữ nhi con vợ cả như trước, nàng ta cũng chỉ là một nữ nhi thứ xuất, nếu như thanh danh lại cũng không tốt nữa, Dục Thân vương phủ còn có thể muốn thế tử phi như vậy?” Cửa hôn sự này đúng là Triệu gia với cao, đoán chừng Dục Thân vương phủ bên kia cũng cảm thấy rất không môn đăng hộ đối, hôm nay lại xảy ra chuyện như vậy, đương nhiên là muốn từ hôn rồi.
 
 Triệu Tình Yên nghe, cảm thấy di nương của mình nói cũng có đạo lý, cho nên thêm dầu thêm mỡ nói lại chuyện vừa xảy ra với di nương của mình.
 

@@ -16,7 +16,7 @@ Bởi vì dạo này Triệu gia liên tục gặp biến cố nên hai tỷ mu�
 
 “Thì ra là Tứ muội và Lục muội, hôm nay là ngày gì mà có thể gặp hai muội thế này.” Mặc dù Triệu Tình Yên chào hỏi trước nhưng trong giọng nói lại lộ ra vẻ xa cách.
 
-Lộ di nương nhiều năm được sủng ái, do vậy nữ nhi của nàng cũng rất có địa vị, so với Triệu Tình Tuyết và Triệu Tình Mân thì hơn rất nhiều. Cho nên cho dù đều là nữ nhi thứ xuất như nhau nhưng Triệu Tình Yên lại vô cùng xem thường hai muội muội này. Nhất là bây giờ, Triệu Tình Yên đã biết nàng sẽ gả đến Dục thân vương phủ cho nên càng cảm thấy tự hào, đối với hai muội muội không được quan tâm này lại càng tỏ thái độ không khách khí.
+Lộ di nương nhiều năm được sủng ái, do vậy nữ nhi của nàng cũng rất có địa vị, so với Triệu Tình Tuyết và Triệu Tình Mân thì hơn rất nhiều. Cho nên cho dù đều là nữ nhi thứ xuất như nhau nhưng Triệu Tình Yên lại vô cùng xem thường hai muội muội này. Nhất là bây giờ, Triệu Tình Yên đã biết nàng sẽ gả đến Dục Thân vương phủ cho nên càng cảm thấy tự hào, đối với hai muội muội không được quan tâm này lại càng tỏ thái độ không khách khí.
 
 “Tam tỷ tỷ hảo!” Triệu Tình Tuyết và Triệu Tình Mân liếc mắt nhìn nhau sau đó hành lễ với Triệu Tình Yên.
 
@@ -48,7 +48,7 @@ Hai tỷ muội cười cười, nắm tay nhau đi về phía viện của Chu 
 
 Hai tỷ muội đi vào, cười hành lễ với Chu thị, sau đó lại hành lễ với Triệu Tĩnh Nguyên rồi đến Triệu Tình Lam và Triệu Tình Yên. Triệu Tình Lam cười trả lễ nhưng Triệu Tình Yên lại chỉ lạnh lùng nhìn, không có động tác gì.
 
-Chu thị thấy vậy mặc dù rất không vui, nhưng nghĩ đến sau này Triệu Tình Yên gả sang Vương phủ, có một số chuyện phải cẩn thận mà làm nên không trách cứ nàng ta.
+Chu thị thấy vậy mặc dù rất không vui, nhưng nghĩ đến sau này Triệu Tình Yên gả sang vương phủ, có một số chuyện phải cẩn thận mà làm nên không trách cứ nàng ta.
 
 Hành lễ xong, Triệu Tình Tuyết và Triệu Tình Mân nguồi xuống vị trí của mình, không nói gì cả, chỉ lặng lẽ quan sát cảnh vui vẻ hòa thuận trước mắt.
 

@@ -152,7 +152,7 @@ Triệu Tình Lam cảm thấy đứa nhỏ này rất thông minh, nếu như k
 
 “Như vậy cũng được, ta và Ninh thế tử chờ ngươi ở Túy Tiên lâu. Đi nhanh về nhanh, dù cho bệnh gì, ngươi xem xong rồi về tìm chúng ta.” Triệu Tình Lam gật đầu nói.
 
-“Ninh thế tử, lúc nô tỳ không có mặt, phiền Thế tử chăm sóc tiểu thư nhà nô tỳ.” Nguyệt Hoa dám yên tâm rời khỏi là bởi vì nàng biết Ninh Mặc Hiên sẽ chăm sóc thật tốt cho tiểu thư nhà nàng, có khi còn cẩn thận hơn nhiều so với nàng.
+“Ninh thế tử, lúc nô tỳ không có mặt, phiền thế tử chăm sóc tiểu thư nhà nô tỳ.” Nguyệt Hoa dám yên tâm rời khỏi là bởi vì nàng biết Ninh Mặc Hiên sẽ chăm sóc thật tốt cho tiểu thư nhà nàng, có khi còn cẩn thận hơn nhiều so với nàng.
 
 “Ngươi yên tâm, ta sẽ không để cho tiểu thư nhà ngươi gặp chuyện gì.” Ninh Mặc Hiên vô cùng thích nha đầu tẫn trách này, cho nên cười nói.
 

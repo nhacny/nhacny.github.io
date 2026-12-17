@@ -32,13 +32,13 @@ Có một số việc nói gì thì nói cũng là chuyện của người lớn
 
 “Con vẫn còn là một đứa nhỏ, chuyện lần này làm khổ con rồi. Thực ra mẫu thân không lo lắng về ca ca con, nó là nam nhi, nhưng con là nữ nhi, làm sao chịu được giày vò cơ chứ.” Sầm Mộ Vân ôm nữ nhi vào trong ngực. Đứa nhỏ này làm nàng cảm thấy thật đau lòng, nhưng lại không thể không không làm như vậy.
 
-“Mẫu thân đừng suy nghĩ nhiều, dù sau này mẫu thân không còn ở Triệu gia nữa, con vẫn là ngoại sinh nữ của Khánh quốc công phủ, vẫn có thể đến đây thăm ngài. Hơn nữa ca ca đã mười bảy tuổi, một hai năm sau cũng thú thê, chờ ca ca thành gia, Lam nhi sẽ theo ca ca ra ngoài sống. Mà con rồi cũng sẽ xuất giá, sẽ không ở mãi Triệu gia.” Triệu Tình Lam trấn an mẫu thân nàng.
+“Mẫu thân đừng suy nghĩ nhiều, dù sau này mẫu thân không còn ở Triệu gia nữa, con vẫn là ngoại sinh nữ của Khánh Quốc công phủ, vẫn có thể đến đây thăm ngài. Hơn nữa ca ca đã mười bảy tuổi, một hai năm sau cũng thú thê, chờ ca ca thành gia, Lam nhi sẽ theo ca ca ra ngoài sống. Mà con rồi cũng sẽ xuất giá, sẽ không ở mãi Triệu gia.” Triệu Tình Lam trấn an mẫu thân nàng.
 
-Nói đến chuyện này, Sầm Mộ Vân cũng cảm thấy được an ủi, hôn sự của Lam nhi và Dục thân vương phủ đã được định, người Triệu gia làm gì cũng phải cố kỵ mặt mũi của Dục thân vương phủ, đối xử với con bé chắc cũng không đến nỗi nào. Nhưng chỉ lo bên Dục thân vương phủ xảy ra việc ngoài ý muốn, dù sao chuyện lần này cũng không tốt đẹp gì, bọn họ chưa chắc đã không để ý.
+Nói đến chuyện này, Sầm Mộ Vân cũng cảm thấy được an ủi, hôn sự của Lam nhi và Dục Thân vương phủ đã được định, người Triệu gia làm gì cũng phải cố kỵ mặt mũi của Dục Thân vương phủ, đối xử với con bé chắc cũng không đến nỗi nào. Nhưng chỉ lo bên Dục Thân vương phủ xảy ra việc ngoài ý muốn, dù sao chuyện lần này cũng không tốt đẹp gì, bọn họ chưa chắc đã không để ý.
 
 Đến thời gian dùng bữa, người một nhà vui vẻ ăn cơm, cũng không vì chuyện xảy ra với Triệu gia mà cảm thấy khó chịu. Mọi chuyện nếu đã quyết định, chỉ cần dũng cảm đối mặt là được.
 
-Trước khi đến đây, Triệu Tình Lam đã chuẩn bị một ít lễ vật, cũng không phải vật gì trân quý. Đợi đến xế chiều, nàng lần lượt đến các viện bái kiến, đồng thời tặng lễ vật cho mọi người. Điều này khiến cho người Khánh quốc công phủ cảm thấy thân thiết hơn với Triệu Tình Lam, cũng càng thêm yêu thích nàng. Sau khi đi một vòng lớn, Triệu Tình Lam cảm thất mệt mỏi, trở về sân viện Sầm mẫu an bài để nghỉ ngơi.
+Trước khi đến đây, Triệu Tình Lam đã chuẩn bị một ít lễ vật, cũng không phải vật gì trân quý. Đợi đến xế chiều, nàng lần lượt đến các viện bái kiến, đồng thời tặng lễ vật cho mọi người. Điều này khiến cho người Khánh Quốc công phủ cảm thấy thân thiết hơn với Triệu Tình Lam, cũng càng thêm yêu thích nàng. Sau khi đi một vòng lớn, Triệu Tình Lam cảm thất mệt mỏi, trở về sân viện Sầm mẫu an bài để nghỉ ngơi.
 
 “Tiểu thư, mấy vị cữu lão gia đã về, phu nhân sai nha hoàn sang đây mời ngài qua đó.” Hồng Linh đi tới, nhẹ nhàng đánh thức Triệu Tình Lam.
 

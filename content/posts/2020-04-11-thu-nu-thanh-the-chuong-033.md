@@ -32,7 +32,7 @@ Chu thị suy nghĩ xong liền muốn ngăn cản, nhưng đâu còn kịp, ng�
 
 Mặc dù Triệu Tĩnh Nguyên không thông minh, nhưng lúc nghe được ý trong câu nói kia cũng cảm thấy không đúng, Triệu Tĩnh Nguyên nâng mắt nhìn mẫu thân mình, lúc này mới giật mình, vừa rồi mẫu thân ngăn cản minh không phải vì Triệu Tình Lam, mà là mẫu thân nhìn ra được lai lịch của người này.
 
-“Nguyên Nhi, con quá lỗ mãng rồi, vị này là Ninh thế tử Ninh Mặc Hiên của Ninh quốc công phủ, đâu ra tên háo sắc. Thế tử, thật sự xin lỗi, để ngài chịu ủy khuất, đều là cháu gái của ta không tốt, lão thân ở chỗ này thay mặt nàng xin lỗi với thế tử.” Chu thị vội vàng tự mình đứng dậy hành lễ về phía Ninh Mặc Hiên.
+“Nguyên Nhi, con quá lỗ mãng rồi, vị này là Ninh thế tử Ninh Mặc Hiên của Ninh Quốc công phủ, đâu ra tên háo sắc. Thế tử, thật sự xin lỗi, để ngài chịu ủy khuất, đều là cháu gái của ta không tốt, lão thân ở chỗ này thay mặt nàng xin lỗi với thế tử.” Chu thị vội vàng tự mình đứng dậy hành lễ về phía Ninh Mặc Hiên.
 
 Mặc dù Ninh Mặc Hiên không thèm để ý những lời thế tục gì đó, nhưng dù nói thế nào Chu thị cũng được coi là trưởng bối, vì vậy nghiêng người tránh được, sau đó lại nói: “Chuyện này cũng không thể trách lão thái thái, lão thái thái cần gì phải như vậy.” Vừa nói chuyện, Ninh Mặc Hiên cũng không quên nâng mắt nhìn hai phụ tử Triệu Tĩnh Nguyên và Triệu Tình Yên.
 
@@ -42,9 +42,9 @@ Triệu Tĩnh Nguyên không ngờ đây là Ninh thế tử, nhất thời cũn
 
 Triệu Tình Yên liền vội vàng ủy ủy khuất khuất tiến lên nói: “Xin thế tử tha thứ, là Tình Yên không biết. Có điều chuyện này cũng không thể trách Tình Yên, chỉ vì Tình Yên nhìn thấy thế tử đi từ trong sân của Nhị tỷ tỷ ra, sợ Nhị tỷ tỷ làm ra chuyện gì bất lợi cho phủ, nên lúc này mới kinh động tổ mẫu và phụ thân.”
 
-Những lời này vô tình nói ngày thường Triệu Tình Lam có chỗ không biết kiềm chế, bản thân mình chỉ vì danh vọng của hầu phủ mới làm ra chuyện như vậy, nếu như không phải là gặp hai tỷ muội, Ninh Mặc Hiên cảm giác có lẽ mình cũng sẽ có ấn tượng không tốt với Triệu Tình Lam, có điều bây giờ mình rất rõ ràng, biết vị Triệu Tình Yên này trăm phương ngàn kế muốn hãm hại Triệu Tình Lam, cho nên không nhịn được cười lạnh.
+Những lời này vô tình nói ngày thường Triệu Tình Lam có chỗ không biết kiềm chế, bản thân mình chỉ vì danh vọng của Hầu phủ mới làm ra chuyện như vậy, nếu như không phải là gặp hai tỷ muội, Ninh Mặc Hiên cảm giác có lẽ mình cũng sẽ có ấn tượng không tốt với Triệu Tình Lam, có điều bây giờ mình rất rõ ràng, biết vị Triệu Tình Yên này trăm phương ngàn kế muốn hãm hại Triệu Tình Lam, cho nên không nhịn được cười lạnh.
 
-Nghe lời này, Chu thị cũng cau mày, nha đầu này thật sự không biết nặng nhẹ, cũng không chịu ngầm lại một chút, nếu chuyện này bị truyền ra ngoài, sau này Hầu phủ làm gì còn mặt mũi? Đừng nói là hôn sự của Triệu Tình Lam bị liên lụy, e là nữ nhi trong Vạn An hầu phủ cũng khó xuất giá rồi.
+Nghe lời này, Chu thị cũng cau mày, nha đầu này thật sự không biết nặng nhẹ, cũng không chịu ngầm lại một chút, nếu chuyện này bị truyền ra ngoài, sau này Hầu phủ làm gì còn mặt mũi? Đừng nói là hôn sự của Triệu Tình Lam bị liên lụy, e là nữ nhi trong Vạn An Hầu phủ cũng khó xuất giá rồi.
 
 Chỉ có Triệu Tĩnh Nguyên, mới cảm thấy đại khái ngày thường mình thiếu quản giáo với Triệu Tình Lam, cho nên nhất định Triệu Tình Lam làm ra chuyện gì không tốt, cho nên Yên Nhi mới giải thích như vậy.
 

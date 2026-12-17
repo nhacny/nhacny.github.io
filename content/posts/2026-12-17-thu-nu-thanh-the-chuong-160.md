@@ -72,7 +72,7 @@ Sầm Mộ Vân liếc nhìn Tinh Quang một cái. Không hiểu vì sao, Tri�
 
 “Hai đứa khi nào về? Nếu về sớm thì chúng ta phải chuẩn bị sớm.” Vương gia hỏi.
 
-“Nhạc phụ, hôm nay chúng con không về, định ở lại Vương phủ mấy ngày, chỉ không biết nhạc phụ có hoan nghênh chúng con không mời mà đến làm phiền thế này không.” Ninh Mặc Hiên nhìn Triệu Tình Lam cười nói.
+“Nhạc phụ, hôm nay chúng con không về, định ở lại vương phủ mấy ngày, chỉ không biết nhạc phụ có hoan nghênh chúng con không mời mà đến làm phiền thế này không.” Ninh Mặc Hiên nhìn Triệu Tình Lam cười nói.
 
 “Thật sao?” Sầm Mộ Vân kinh ngạc nói: “Nếu vậy thì thật là tốt quá, hiếm khi cả nhà chúng ta đều có mặt, tụ họp thêm hai ngày cũng tốt.”
 

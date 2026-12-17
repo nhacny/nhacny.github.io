@@ -28,9 +28,9 @@ Vẻ mặt của Lan thị đầy lo lắng, nhìn Chu thị, hỏi: “Lão th�
 
 “Đã cho người đi rồi, lão thái quân đừng lo lắng, chỉ cần kéo dài thời gian là được rồi. Có điều hiện giờ phu nhân đã tới, chẳng may chuyện này lộ ra chắc cũng không đến nỗi nào. Mặc dù phu nhân có vẻ không giống trước, nhưng cũng không phải là người ghê gớm gì.” Lan thị có chút không hiểu nổi, trước kia cũng không thấy lão thái quân e dè phu nhân, giờ sao lại trở nên như vậy rồi?
 
-“Dù nàng ta biểu hiện hung thần ác sát ta cũng không sợ, ta chỉ e sợ người đứng sau nàng ta, người cũng đừng quên, nàng ta là người Khánh quốc công phủ. Trước kia nàng ta là người Triệu gia chúng ta, làm cái gì cũng sẽ nghĩ đến Triệu gia chúng ta, nhưng bây giờ chúng ta trở mặt thành thù, làm sao nàng ta còn suy nghĩ cho chúng ta nữa?”
+“Dù nàng ta biểu hiện hung thần ác sát ta cũng không sợ, ta chỉ e sợ người đứng sau nàng ta, người cũng đừng quên, nàng ta là người Khánh Quốc công phủ. Trước kia nàng ta là người Triệu gia chúng ta, làm cái gì cũng sẽ nghĩ đến Triệu gia chúng ta, nhưng bây giờ chúng ta trở mặt thành thù, làm sao nàng ta còn suy nghĩ cho chúng ta nữa?”
 
-“Mặc dù phu nhân là mẫu thân ruột của Nhị tiểu thư, nhưng giờ cũng không còn là người Triệu gia chúng ta, như vậy Nhị tiểu thư và phu nhân cũng không tính là có quan hệ gì, chúng ta có không cho gặp cũng không thể trách chúng ta được. Vậy nên đừng nói là Khánh quốc công phủ, dù là Hoàng thượng thì có thể làm gì được cơ chứ?” Lan thị vẫn là có chút không hiểu, nói.
+“Mặc dù phu nhân là mẫu thân ruột của Nhị tiểu thư, nhưng giờ cũng không còn là người Triệu gia chúng ta, như vậy Nhị tiểu thư và phu nhân cũng không tính là có quan hệ gì, chúng ta có không cho gặp cũng không thể trách chúng ta được. Vậy nên đừng nói là Khánh Quốc công phủ, dù là Hoàng thượng thì có thể làm gì được cơ chứ?” Lan thị vẫn là có chút không hiểu, nói.
 
 Theo quy củ, một khi nữ nhân đã rời đi, thì cho dù là nữ nhi ruột thịt cũng không còn bất kỳ quan hệ gì, nếu phu gia không cho gặp lại, nàng ta cũng không có quyền được gặp, sao trải qua mấy chuyện này, lá gan của lão thái quân lại nhỏ đi vậy.
 

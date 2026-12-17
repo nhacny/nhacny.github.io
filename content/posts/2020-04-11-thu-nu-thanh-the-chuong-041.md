@@ -1,26 +1,26 @@
 ---
-title: "[Thứ nữ thành thê] Chương 41: Khánh quốc công phủ"
+title: "[Thứ nữ thành thê] Chương 41: Khánh Quốc công phủ"
 slug: thu-nu-thanh-the-chuong-41
 date: 2020-04-11
 category: Truyện edit
 section: truyen-edit
 featured: false
-excerpt: "Từ lúc Triệu Tình Lam gặp thế tử Lan thân vương phủ Sở Bác Niên trong lòng vẫn luôn cảm thấy có chút lo lắng bất an cho nên cũng không rảnh bận tâm chuyện khác, chỉ mong…"
+excerpt: "Từ lúc Triệu Tình Lam gặp thế tử Lan Thân vương phủ Sở Bác Niên trong lòng vẫn luôn cảm thấy có chút lo lắng bất an cho nên cũng không rảnh bận tâm chuyện khác, chỉ mong…"
 ---
 
-## Chương 41: Khánh quốc công phủ
+## Chương 41: Khánh Quốc công phủ
 
 *Editor: Búnn & tử đinh hương*
 
-Từ lúc Triệu Tình Lam gặp thế tử Lan thân vương phủ Sở Bác Niên trong lòng vẫn luôn cảm thấy có chút lo lắng bất an cho nên cũng không rảnh bận tâm chuyện khác, chỉ mong có thể nhanh nhanh đến Khánh quốc công phủ, đương nhiên không chú ý đến có người đi theo phía sau.
+Từ lúc Triệu Tình Lam gặp thế tử Lan Thân vương phủ Sở Bác Niên trong lòng vẫn luôn cảm thấy có chút lo lắng bất an cho nên cũng không rảnh bận tâm chuyện khác, chỉ mong có thể nhanh nhanh đến Khánh Quốc công phủ, đương nhiên không chú ý đến có người đi theo phía sau.
 
-Sở Bác Niên đi theo Triệu Tình Lam đến đại môn Khánh quốc công phủ, thấy cỗ kiệu đưa nàng đi qua cổng lớn, lòng thầm nghĩ: “Thì ra là tiểu thư Khánh quốc công phủ, thảo nào lại có tấm lòng rộng lớn, dịu dàng động lòng người như vậy. Khánh quốc công phủ quả nhiên là kinh thành đệ nhất thư hương thế gia, cho dù gần đây có chút chuyện ồn ào, nhưng hình như cũng không phải do người Khánh quốc công phủ gây chuyện.” Mãi cho đến khi đoàn người đều đã đi vào, lúc này Sở Bác Niên mới lưu luyến rời đi.
+Sở Bác Niên đi theo Triệu Tình Lam đến đại môn Khánh Quốc công phủ, thấy cỗ kiệu đưa nàng đi qua cổng lớn, lòng thầm nghĩ: “Thì ra là tiểu thư Khánh Quốc công phủ, thảo nào lại có tấm lòng rộng lớn, dịu dàng động lòng người như vậy. Khánh Quốc công phủ quả nhiên là kinh thành đệ nhất thư hương thế gia, cho dù gần đây có chút chuyện ồn ào, nhưng hình như cũng không phải do người Khánh Quốc công phủ gây chuyện.” Mãi cho đến khi đoàn người đều đã đi vào, lúc này Sở Bác Niên mới lưu luyến rời đi.
 
 Sở Bác Niên cảm thấy kỳ quái, nữ tử này hắn chỉ thấy thoáng qua, ngay cả dung mạo như thế nào cũng không biết, chỉ có thể đoán nàng tầm mười bốn mười lăm gì đó, nhưng không hiểu sao trong lòng hắn lại có chút cảm giác xao động.
 
-Đối với những chuyện xảy ra bên ngoài đại môn Triệu Tình Lam không hề hay biết, nàng chỉ vội vàng đi vào bên trong, đây không phải lần đầu nàng tới Khánh quốc công phủ nhưng lần này đi cảm giác không còn giống như trước, không biết là do tâm tính của nàng thay đổi hay là do nguyên nhân khác.
+Đối với những chuyện xảy ra bên ngoài đại môn Triệu Tình Lam không hề hay biết, nàng chỉ vội vàng đi vào bên trong, đây không phải lần đầu nàng tới Khánh Quốc công phủ nhưng lần này đi cảm giác không còn giống như trước, không biết là do tâm tính của nàng thay đổi hay là do nguyên nhân khác.
 
-Nếu như bắt buộc phải nói, thì có lẽ là bởi đã nhiều năm rồi nàng chưa đến đây, trong kiếp trước, kể từ lúc mẫu thân gặp chuyện không may, Khánh quốc công phủ và Vạn An hầu phủ lập tức cắt đứt quan hệ, ngay cả đứa cháu ngoại là nàng cũng không nhận, cho nên một lần nữa đặt chân đến nơi này, nàng không tránh khỏi có chút cảm giác lạ lẫm.
+Nếu như bắt buộc phải nói, thì có lẽ là bởi đã nhiều năm rồi nàng chưa đến đây, trong kiếp trước, kể từ lúc mẫu thân gặp chuyện không may, Khánh Quốc công phủ và Vạn An Hầu phủ lập tức cắt đứt quan hệ, ngay cả đứa cháu ngoại là nàng cũng không nhận, cho nên một lần nữa đặt chân đến nơi này, nàng không tránh khỏi có chút cảm giác lạ lẫm.
 
 Triệu Tình Lam trong lòng mang theo lo lắng tiến đến nội môn, nơi này sớm đã có tiểu nha đầu cùng với mấy gã sai vặt đứng chờ, đợi đến khi kiệu phu buông cỗ kiệu xuống, Hồng Linh và Thúy Vũ cũng đã chạy tới, thấy mấy nha đầu do Sầm mẫu phái đến vội vàng làm lễ ra mắt.
 
@@ -28,7 +28,7 @@ Triệu Tình Lam nghĩ đến đây đã là nội môn rồi, đang định xu
 
 Triệu Tình Lam cũng không miễn cưỡng, chỉ cười nói: “Đây là tâm ý của ngoại tổ mẫu, sao ta có thể từ chối.”
 
-Sau khi làm lễ ra mắt, mấy nha đầu do Sầm mẫu phái tới lập tức bảo mấy gã sai vặt tiến đến nâng cỗ kiệu của Triệu Tình Lam đi vào bên trong. Qua lớp rèm che, Triệu Tình Lam lờ mờ thấy được cảnh vật hai bên đường. Gặp lại những cảnh vật vừa quen thuộc vừa xa lạ này, Triệu Tình Lam bỗng cảm thấy trăm mối cảm xúc ngổn ngang, lần này đến Khánh quốc công phủ vô cùng quan trọng, nói không chừng sau này nàng còn phải dựa vào nơi đây mà sống.
+Sau khi làm lễ ra mắt, mấy nha đầu do Sầm mẫu phái tới lập tức bảo mấy gã sai vặt tiến đến nâng cỗ kiệu của Triệu Tình Lam đi vào bên trong. Qua lớp rèm che, Triệu Tình Lam lờ mờ thấy được cảnh vật hai bên đường. Gặp lại những cảnh vật vừa quen thuộc vừa xa lạ này, Triệu Tình Lam bỗng cảm thấy trăm mối cảm xúc ngổn ngang, lần này đến Khánh Quốc công phủ vô cùng quan trọng, nói không chừng sau này nàng còn phải dựa vào nơi đây mà sống.
 
 Mãi cho đến khi tới trước cửa thùy hoa cỗ kiệu mới từ từ hạ xuống, mấy gã sai vặt lập tức rút lui một cách có trật tự, Hồng Linh cũng vội vàng chạy đến, nâng màn kiệu lên, đỡ chủ tử nhà mình xuống kiệu.
 
@@ -44,7 +44,7 @@ Triệu Tình Lam vừa nghĩ vừa hành lễ với ngoại tổ mẫu và mẫ
 
 “Lam nhi, nghe nói con mới bị bệnh, hôm nay đã khỏi hẳn chưa?” Sầm mẫu cười cười kêu Triệu Tình Lam đến ngồi bên cạnh mình, sau đó hỏi.
 
-Việc Triệu Tình Lam giả bệnh ở Khánh quốc công phủ chỉ có mấy người biết, những người khác đều cho rằng nàng thực sự bệnh nặng.
+Việc Triệu Tình Lam giả bệnh ở Khánh Quốc công phủ chỉ có mấy người biết, những người khác đều cho rằng nàng thực sự bệnh nặng.
 
 “Cám ơn ngoại tổ mẫu thương nhớ, hiện giờ con tuy vẫn còn chút mệt nhưng nhìn chung không có gì đáng ngại.” Triệu Tình Lam cười đáp lời, nhìn ngoại tổ mẫu đối với nàng trước sau như một, những thấp thỏm trong lòng cuối cùng cũng buông xuống.
 
@@ -52,8 +52,8 @@ Việc Triệu Tình Lam giả bệnh ở Khánh quốc công phủ chỉ có m�
 
 Triệu Tình Lam biết, đại cữu mẫu của nàng tuy có chút hồ đồ nhưng lại là người cực tốt, cho nên cười nói: “Con cũng định tĩnh dưỡng mấy ngày, nhưng nghe nói gần đây ngoại tổ mẫu không được khỏe, nên mới vội vàng đến thăm người.”
 
-Triệu Tình Lam cũng không sơ ý, quan sát thấy trên mặt Sầm mẫu mặc dù có chút ưu sầu nhưng thân thể vẫn vô cùng tốt, nơi nào thấy biểu hiện bệnh đâu, việc Sầm mẫu bệnh lần này chỉ e là do Chi thị tự biên ra để nàng tới Khánh quốc công phủ, cho nên mới vin theo lời đại cữu mẫu nói chuyện này ra.
+Triệu Tình Lam cũng không sơ ý, quan sát thấy trên mặt Sầm mẫu mặc dù có chút ưu sầu nhưng thân thể vẫn vô cùng tốt, nơi nào thấy biểu hiện bệnh đâu, việc Sầm mẫu bệnh lần này chỉ e là do Chi thị tự biên ra để nàng tới Khánh Quốc công phủ, cho nên mới vin theo lời đại cữu mẫu nói chuyện này ra.
 
 Sầm mẫu dù sao cũng sống mấy chục năm trong cao môn đại hộ, có chuyện gì chưa từng thấy qua, nghe Triệu Tình Lam nói vậy trong lòng cũng hiểu được đại khái cho nên cười nói: “Không biết Lam nhi từ đâu nghe được tin tức này, rõ ràng là nói láo, ta đây trước giờ vẫn khỏe mạnh, nhưng dù sao con cũng đã tới, ở đâu tĩnh dưỡng cũng vậy thôi, ở bên này có khi còn tốt hơn so với bên đó. Con cứ ở lại Tây sương phòng chỗ ta.” Sau đó lại nói cới mấy người tức phụ: “Con bé còn đang bệnh, mọi chuyện đều không thể sơ suất.”
 
-Hiện nay Khánh quốc công phủ là Ngụy thị làm đương gia, nghe Sầm mẫu nói vậy vội vàng đứng dậy cười nói: “Dạ, nhi tức đã biết, chắc chắn sẽ an bài thật tốt cho chất nữ.”
+Hiện nay Khánh Quốc công phủ là Ngụy thị làm đương gia, nghe Sầm mẫu nói vậy vội vàng đứng dậy cười nói: “Dạ, nhi tức đã biết, chắc chắn sẽ an bài thật tốt cho chất nữ.”

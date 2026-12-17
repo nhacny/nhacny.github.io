@@ -16,7 +16,7 @@ Chu thị chỉ gật đầu một cái, nói tiếp: “Các ngươi hầu hạ
 
 Sau khi Chu thị răn đe một phen, dĩ nhiên mang theo người của mình trở về, Thúy Vũ nhìn Chu thị cũng chưa từng đến xem tiểu thư nhà mình một chút, rốt cuộc trong lòng có ý nghĩ bất bình, nhưng ngược lại cũng không thể nói cái gì, chỉ cung tiễn Chu thị đi ra ngoài.
 
-“Còn tưởng rằng là thật lòng thương yêu tiểu thư nhà ta, hôm nay xem ra cũng chỉ là giả, thấy tiểu thư không thể đến Khánh quốc công phủ nữa, nhìn cũng lười nhìn rồi.” Chờ Chu thị đi, lúc này Thúy Vũ mới tức giận bất bình nói.
+“Còn tưởng rằng là thật lòng thương yêu tiểu thư nhà ta, hôm nay xem ra cũng chỉ là giả, thấy tiểu thư không thể đến Khánh Quốc công phủ nữa, nhìn cũng lười nhìn rồi.” Chờ Chu thị đi, lúc này Thúy Vũ mới tức giận bất bình nói.
 
 “Thúy Vũ, các ngươi làm thế nào ở bên trong để Ninh thế tử không nhìn thấu vậy?” Hồng Linh đã sớm nghe nói y thuật của Ninh thế tử xuất thần nhập hóa, tuy nhiên nàng không ngờ sau khi Ninh thế tử đi ra ngoài cũng nói tiểu thư bệnh rất nghiêm trọng. Chẳng lẽ hiện tại năng lực giả vờ của tiểu thư mạnh như vậy?
 
@@ -44,7 +44,7 @@ Nhưng thế cũng tốt, ông ta càng tuyệt tình, nàng mới thật sự k
 
 Chỉ chờ dùng cơm trưa, kết quả Triệu Tình Lam hơi băn khoăn lo lắng, chỉ liên tục nhìn gương trong phòng, giống như nhìn xem bản thân có mặc thỏa đáng hay không, e sợ thất lễ ở trước mặt Ninh thế tử.
 
-Hai nha đầu Thúy Vũ và Hồng Linh nhìn dáng vẻ tiểu thư nhà mình như vậy, cũng phải bật cười, tâm tư tiểu cô nương của tiểu thư lộ rõ như vậy, nhưng chỉ sợ là cuối cùng ý định lần này của tiểu thư sẽ bị thất bại, tiểu thư cũng hiểu người là nàng dâu chưa qua cửa của Dục Thân Vương Phủ, trừ phi Dục Thân Vương Phủ tới từ hôn, nếu không cả đời của người coi như đã định.
+Hai nha đầu Thúy Vũ và Hồng Linh nhìn dáng vẻ tiểu thư nhà mình như vậy, cũng phải bật cười, tâm tư tiểu cô nương của tiểu thư lộ rõ như vậy, nhưng chỉ sợ là cuối cùng ý định lần này của tiểu thư sẽ bị thất bại, tiểu thư cũng hiểu người là nàng dâu chưa qua cửa của Dục Thân vương phủ, trừ phi Dục Thân vương phủ tới từ hôn, nếu không cả đời của người coi như đã định.
 
 “Các ngươi nhìn xem bộ dạng ta bây giờ có thể gặp người không?” Cuối cùng Triệu Tình Lam cũng vẫn phải hỏi hai nha đầu của mình.
 

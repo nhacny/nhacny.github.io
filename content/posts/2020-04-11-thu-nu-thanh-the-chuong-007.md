@@ -14,7 +14,7 @@ excerpt: "Editor: Búnn. Chu thị sống nhiều năm trong đại trạch như
 
 Editor: Búnn.
 
-Chu thị sống nhiều năm trong đại trạch như vậy, làm sao có thể không biết đấu tranh ở đây gay gắt như thế nào được, nếu không cũng đã sớm bị người khác hãm hại đến không biết có kết quả gì, làm sao còn có thể ngồi trên vị trí lão thái thái hầu phủ cao cao tại thượng được, cho nên vào thời điểm làm việc đương nhiên là sẽ thêm vài phần ổn thỏa hơn Triệu Tình Lam.
+Chu thị sống nhiều năm trong đại trạch như vậy, làm sao có thể không biết đấu tranh ở đây gay gắt như thế nào được, nếu không cũng đã sớm bị người khác hãm hại đến không biết có kết quả gì, làm sao còn có thể ngồi trên vị trí lão thái thái Hầu phủ cao cao tại thượng được, cho nên vào thời điểm làm việc đương nhiên là sẽ thêm vài phần ổn thỏa hơn Triệu Tình Lam.
 
 Dựa theo lời của Tử Nguyệt, bà đã sớm cho người đi thu thập chứng cứ, lúc này chứng cứ tới tay, muốn xử trí Lộ di nương như thế nào cũng không phải là việc khó.
 
@@ -24,7 +24,7 @@ Dựa theo lời của Tử Nguyệt, bà đã sớm cho người đi thu thập
 
 Mấy ma ma lại vội vàng đi ra ngoài chấp hành mệnh lệnh của Chu thị.
 
-Trong lòng Triệu Tình Lam không nhịn được bội phục, quả nhiên là gừng càng già càng cay, thủ đoạn của mình tất nhiên là không thể cùng đẳng cấp với thủ đoạn của lão thái thái hầu phủ được rồi. Nếu trước đây bản thân không để ý đến chuyện bên ngoài thì cảm thấy việc này cũng không phải là chuyện gì lớn, nhưng bây giờ nàng lại cảm thấy nhất định phải học hỏi nãi nãi nhiều, coi như là vì tương lai có thể sống thật tốt.
+Trong lòng Triệu Tình Lam không nhịn được bội phục, quả nhiên là gừng càng già càng cay, thủ đoạn của mình tất nhiên là không thể cùng đẳng cấp với thủ đoạn của lão thái thái Hầu phủ được rồi. Nếu trước đây bản thân không để ý đến chuyện bên ngoài thì cảm thấy việc này cũng không phải là chuyện gì lớn, nhưng bây giờ nàng lại cảm thấy nhất định phải học hỏi nãi nãi nhiều, coi như là vì tương lai có thể sống thật tốt.
 
 Sống qua ngày ở đại trạch, coi như bản tâm không tính kế người khác, thì cuối cùng cũng bị người khác tính kế, cái này gọi là không có tâm hại người, nhưng không thể không có tâm phòng bị người. Nhưng muốn đề phòng người khác mà không có chút thủ đoạn là không được.
 
@@ -32,7 +32,7 @@ Nếu bản thân mẫu thân có chút năng lực thì chẳng phải là đã
 
 “Lão thái thái, đại nha đầu Tinh Quang trong phòng phu nhân cầu kiến.” Nha đầu hầu hạ ngoài cửa tiến vào bẩm báo.
 
-“Nàng ta tới đây làm gì? Lúc này không ở trong phòng chăm sóc chủ tử cho tốt, mà còn chạy loạn, mấy năm nay Mộ Vân đối xử với hạ nhân tốt quá rồi.” Mọi phương diện Chu thị đều hài lòng với Mộ Vân, chỉ riêng điểm này là vô cùng không vừa ý, làm chủ mẫu, nhưng lại bỏ mặc người trong phủ làm xằng làm bậy, người làm chủ mẫu như vậy thật đúng là do trước kia bà nhìn lầm rồi. Làm sao bản thân có thể yên tâm giao hầu phủ vào trong tay một người yếu đuối như vậy được? Làm sao nàng có thể nhận được trọng trách nặng nề như vậy được?
+“Nàng ta tới đây làm gì? Lúc này không ở trong phòng chăm sóc chủ tử cho tốt, mà còn chạy loạn, mấy năm nay Mộ Vân đối xử với hạ nhân tốt quá rồi.” Mọi phương diện Chu thị đều hài lòng với Mộ Vân, chỉ riêng điểm này là vô cùng không vừa ý, làm chủ mẫu, nhưng lại bỏ mặc người trong phủ làm xằng làm bậy, người làm chủ mẫu như vậy thật đúng là do trước kia bà nhìn lầm rồi. Làm sao bản thân có thể yên tâm giao Hầu phủ vào trong tay một người yếu đuối như vậy được? Làm sao nàng có thể nhận được trọng trách nặng nề như vậy được?
 
 “Nãi nãi, Tinh Quang là người đắc lực nhất bên người mẫu thân con, lúc này không bảo vệ bên mẫu thân mà lại chạy đến đây cầu kiến nãi nãi, nhất định là có chuyện gì quan trọng rồi.” Trước khi Chu thị từ chối, Triệu Tình Lam vội vàng nói trước.
 
@@ -68,7 +68,7 @@ Chu thị biết, nếu nha đầu này đã dám nói như vậy, thì nhất �
 
 “Cái gì? Người ở sài phòng đâu?” Chu thị kinh hãi, tại sao người ở đây lại chạy rồi. Thoạt nhìn hiện tại trong phủ cần có người sắp xếp một chút, nếu không chuyện gì cũng có thể xảu ra, có điều chuyện này cũng không có lý giải, người tự nhiên là do Lộ thị thả chạy, hơn nữa nàng ta hẳn là không đơn giản chỉ là thả người, mà khả năng giết người diệt khẩu còn lớn hơn một chút.
 
-“Truyền lời của ta cho người canh cửa, ta lại muốn tra rõ một chút. Mặt khác, phái người đi mời Đại phu của Hồi Xuân đường đến đây, ta có chuyện.” Chu thị nổi giận, sợ là Lộ thị này muốn ở trong phủ một tay che trời, chẳng qua bây giờ vẫn chỉ là một tiện thiếp nho nhỏ mà đã như vậy, nếu lần này Lộ thị thật sự được làm phu nhân hầu phủ thì không biết tương lai sẽ phát sinh chuyện gì đâu.
+“Truyền lời của ta cho người canh cửa, ta lại muốn tra rõ một chút. Mặt khác, phái người đi mời Đại phu của Hồi Xuân đường đến đây, ta có chuyện.” Chu thị nổi giận, sợ là Lộ thị này muốn ở trong phủ một tay che trời, chẳng qua bây giờ vẫn chỉ là một tiện thiếp nho nhỏ mà đã như vậy, nếu lần này Lộ thị thật sự được làm phu nhân Hầu phủ thì không biết tương lai sẽ phát sinh chuyện gì đâu.
 
 Người trong viện Chu thị tất nhiên đã sớm biết, hôm nay làm lớn việc này lên, lão thái thái không tra ra kết quả thì sẽ không bỏ qua, bởi vậy một đám lĩnh mệnh xong liền vội vàng đi tới.
 

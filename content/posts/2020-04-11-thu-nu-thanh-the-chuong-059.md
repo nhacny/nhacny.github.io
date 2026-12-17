@@ -32,21 +32,21 @@ Nàng là muốn giả vờ ngây ngốc đấy, đừng tưởng nàng còn ít
 
 “Thì ra là vì chuyện này khiến cho tổ mẫu giận giữ như vậy, nhưng xin phụ thân và tổ mẫu bình tĩnh, nghe Lam nhi nói đã.” Triệu Tình Lam ra vẻ bừng tỉnh, vội vàng cười với Triệu Tĩnh Nguyên và Chu thị rồi nói.
 
-“Ngươi làm ra chuyện như vậy mà còn có thể cười được? Chẳng lẽ như vậy còn không phải là có lỗi với Triệu gia? Ngươi biết rõ hiện giờ Triệu gia chỉ còn có thể trông cậy vào Dục thân vương phủ vậy mà ngươi còn đắc tội bọn họ. Đó không phải là muốn Triệu gia chúng ta diệt vong sao?” Triệu Tĩnh Nguyên thấy bộ dạng này của Triệu Tình Lam lại càng cảm thấy tức giận, bực mình nói.
+“Ngươi làm ra chuyện như vậy mà còn có thể cười được? Chẳng lẽ như vậy còn không phải là có lỗi với Triệu gia? Ngươi biết rõ hiện giờ Triệu gia chỉ còn có thể trông cậy vào Dục Thân vương phủ vậy mà ngươi còn đắc tội bọn họ. Đó không phải là muốn Triệu gia chúng ta diệt vong sao?” Triệu Tĩnh Nguyên thấy bộ dạng này của Triệu Tình Lam lại càng cảm thấy tức giận, bực mình nói.
 
 “Phụ thân nói gì vậy, nữ nhi dù sao cũng là người Triệu gia, Triệu gia tốt thì nữ nhi cũng tốt, Triệu gia không còn nữ nhi còn có thể tồn tại sao? Đạo lý đơn giản như vậy, nữ nhi vẫn hiểu được, vậy nên cũng sẽ không làm chuyện gì gây ảnh hưởng đến Triệu gia.” Triệu Tình Lam không dám cười nữa, sợ hãi giải thích với phụ thân.
 
-“Nếu như không phải tại ngươi thì tại sao hôm nay Dục thân vương phủ lại phái người đến, giận giữ đùng đùng nói ngươi tự ý từ hôn với Dục thân vương phủ bọn họ, ngươi dám nói ngươi không làm sao?” Triệu Tĩnh Nguyên đương nhiên không tin Triệu Tình Lam, nếu nàng thực sự không làm thì sao lại có chuyện như vậy.
+“Nếu như không phải tại ngươi thì tại sao hôm nay Dục Thân vương phủ lại phái người đến, giận giữ đùng đùng nói ngươi tự ý từ hôn với Dục Thân vương phủ bọn họ, ngươi dám nói ngươi không làm sao?” Triệu Tĩnh Nguyên đương nhiên không tin Triệu Tình Lam, nếu nàng thực sự không làm thì sao lại có chuyện như vậy.
 
-“Phụ thân nghe bọn họ nói như vậy nên mới cảm thấy tức giận, theo Lam nhi đoán, có phải người bên Dục thân vương phủ đến cũng chỉ nói với ngài việc Lam nhi từ hôn mà không nói rõ nguyên nhân phải không?” Triệu Tình Lam cười yếu ớt nói.
+“Phụ thân nghe bọn họ nói như vậy nên mới cảm thấy tức giận, theo Lam nhi đoán, có phải người bên Dục Thân vương phủ đến cũng chỉ nói với ngài việc Lam nhi từ hôn mà không nói rõ nguyên nhân phải không?” Triệu Tình Lam cười yếu ớt nói.
 
 “Còn cần phải nói nguyên nhân? Một nữ hài tử như ngươi tự mình nói từ hôn đã chẳng phải là chuyện hay ho gì rồi.” Triệu Tĩnh Nguyên lười phải nghe Triệu Tình Lam giải thích cho nên chỉ lạnh giọng nói.
 
 “Sao Lam nhi lại không biết điều này cơ chứ, nhưng phụ thân, Lam nhi cũng thực không chịu được nên mới vậy, Lam nhi nghĩ nếu phụ thân biết được nguyên nhân cũng sẽ không trách tội Lam nhi. Lúc ấy Lam nhi bất đắc dĩ mới phải chọn việc từ hôn, nếu như còn có lựa chọn khác, sao Lam nhi còn phải làm như vậy?” Triệu Tình Lam ủy khuất nói.
 
-“Ngươi nói đi, ta xem ngươi nói được cái lý do gì.” Triệu Tĩnh Nguyên thấy Triệu Tình Lam dường như muốn khóc cảm thấy nàng không giống như đang giả bộ, hơn nữa hôm nay người bên Dục thân vương phủ cũng chỉ nói nữ nhi ông ở trước mặt bàn dân thiên hạ từ hôn với bọn họ mà không nói rõ nguyên nhân.
+“Ngươi nói đi, ta xem ngươi nói được cái lý do gì.” Triệu Tĩnh Nguyên thấy Triệu Tình Lam dường như muốn khóc cảm thấy nàng không giống như đang giả bộ, hơn nữa hôm nay người bên Dục Thân vương phủ cũng chỉ nói nữ nhi ông ở trước mặt bàn dân thiên hạ từ hôn với bọn họ mà không nói rõ nguyên nhân.
 
-“Phụ thân cho nữ nhi thưa. Hôm qua nữ nhi cùng mấy tỷ muội Sầm gia ra ngoài, trùng hợp gặp được mấy người Thế tử Dục thân vương phủ và Thế tử Ninh quốc công phủ. Bởi vì trước kia Ninh thế tử từng coi bệnh cho nữ nhi, cũng coi là quen biết nên mới tiến lên chào hỏi.” Triệu Tình Lam không định nói sai điều gì, nói sai cũng không đem lại cho nàng cái gì tốt, chỉ cần một số chỗ thay đổi cách nói một chút, đảm bảo Triệu Tĩnh Nguyên nghe xong tức chết là được.
+“Phụ thân cho nữ nhi thưa. Hôm qua nữ nhi cùng mấy tỷ muội Sầm gia ra ngoài, trùng hợp gặp được mấy người thế tử Dục Thân vương phủ và thế tử Ninh Quốc công phủ. Bởi vì trước kia Ninh thế tử từng coi bệnh cho nữ nhi, cũng coi là quen biết nên mới tiến lên chào hỏi.” Triệu Tình Lam không định nói sai điều gì, nói sai cũng không đem lại cho nàng cái gì tốt, chỉ cần một số chỗ thay đổi cách nói một chút, đảm bảo Triệu Tĩnh Nguyên nghe xong tức chết là được.
 
 Chu thị cũng định nghe xem Triệu Tình Lam định nói gì, mặc kệ thế nào, cứ nghe xong đã, ít nhất cũng phải biết được tại sao lại từ hôn. Về phần xử lý nàng, nếu cần thiết thì có thể tạm hoãn lại cũng được.
 

@@ -60,7 +60,7 @@ Nó cũng đã tính rồi, nói gì thì nói, hiện giờ trên đời này c
 
 “Thôi vậy, về sau ngươi theo ta đi, có điều, ta nói sao ngươi phải làm vậy, nếu như không nghe lời, vậy ngươi sớm tự lo đi.” Đương nhiên Ninh Mặc Hiên biết Triệu Tình Lam không thể thu nhận hài tử này, nhưng thấy ánh mắt mê người lúc này đang ra vẻ đáng thương cùng mong đợi nhìn mình, hắn chỉ có thể nói vậy.
 
-Hắn cũng hiểu được, nàng thương tiếc hài tử này, mà chính bản thân hắn cũng cảm thấy hài tử này đáng thương, thôi thì thu nhận nó, coi như là làm việc thiện vậy. Dù sao thì hắn cũng đường đường là Thế tử Ninh quốc công phủ, bên cạnh có một hai gã sai vặt cũng không phải chuyện lạ gì, sẽ không có người ý kiến này kia. Huống chi nếu như hài tử này có chút thiên phú mà nói thì một thân y thuật của hắn cũng coi như là có người kế thừa, bằng không chẳng phải là sẽ cô phụ tâm huyết cả đời của sư phụ và các vị tổ sư ư.
+Hắn cũng hiểu được, nàng thương tiếc hài tử này, mà chính bản thân hắn cũng cảm thấy hài tử này đáng thương, thôi thì thu nhận nó, coi như là làm việc thiện vậy. Dù sao thì hắn cũng đường đường là thế tử Ninh Quốc công phủ, bên cạnh có một hai gã sai vặt cũng không phải chuyện lạ gì, sẽ không có người ý kiến này kia. Huống chi nếu như hài tử này có chút thiên phú mà nói thì một thân y thuật của hắn cũng coi như là có người kế thừa, bằng không chẳng phải là sẽ cô phụ tâm huyết cả đời của sư phụ và các vị tổ sư ư.
 
 “Dạ, công tử, sau này Mạc Hàm xin đi theo ngài.” Mạc Hàm cũng là một hài tử cơ trí, vội vàng quỳ xuống nói: “Công tử, xin hãy nhận một lạy của Mạc Hàm.”
 
@@ -76,7 +76,7 @@ Ninh Mặc Hiên còn không kịp ngăn cản, Mạc Hàm đã dập đầu th�
 
 —-
 
-Bệnh dịch ở huyện Sơn Nam cuối cùng cũng được giải quyết, thân là Huyện thái gia, lúc này Triệu Tĩnh Nguyên cũng an tâm hơn nhiều, có thể thở phào nhẹ nhõm. Trận tai họa này cuối cùng cũng có thể đè xuống, không nói những thứ khác, lần này có chết bao nhiêu người cũng là do thiên tai, không liên quan gì đến hắn, dù hoàng thượng muốn trách phạt có lẽ cũng không thể quá nặng được, mà điều quan trọng nhất là, nếu chẳng may hắn bị lây bệnh, vậy chẳng phải mạng này sẽ để lại ở cái huyện thành nho nhỏ này sao?
+Bệnh dịch ở huyện Sơn Nam cuối cùng cũng được giải quyết, thân là Huyện thái gia, lúc này Triệu Tĩnh Nguyên cũng an tâm hơn nhiều, có thể thở phào nhẹ nhõm. Trận tai họa này cuối cùng cũng có thể đè xuống, không nói những thứ khác, lần này có chết bao nhiêu người cũng là do thiên tai, không liên quan gì đến hắn, dù Hoàng thượng muốn trách phạt có lẽ cũng không thể quá nặng được, mà điều quan trọng nhất là, nếu chẳng may hắn bị lây bệnh, vậy chẳng phải mạng này sẽ để lại ở cái huyện thành nho nhỏ này sao?
 
 Nhưng dù hắn không lây, nhưng trong nhà lại có hai người lây bệnh, Triệu Tình Lam bên kia thì không nói, đến giờ cũng không có nghe có tin xấu gì truyền đến, hiển nhiên là tốt rồi, chỉ đáng tiếc Xảo Nguyên lại không được may mắn như vậy, đã thế còn một xác hai mạng, giờ nghĩ tới Triệu Tĩnh Nguyên lại cảm thấy có chút đáng tiếc. Đã vậy chuyện này lại còn do Vân Tụ gây ra, hiện giờ mẫu thân chỉ hận không thể ăn tươi nuốt sống nàng ta, nếu không phải do nàng ta đang mang thai nên hắn mới giữ lại được, nếu không mẫu thân đã sớm cho người loạn côn đánh chết rồi. Một lúc tổn thất đến hai người mỹ thiếp, thật đáng tiếc mà.
 
@@ -88,7 +88,7 @@ Nhưng dù hắn không lây, nhưng trong nhà lại có hai người lây bệ
 
 “Theo ý nhi tử, vẫn để qua hai ngày nữa đi, mặc dù nói hiện giờ bên ngoài bệnh dịch đã được khống chế, nhưng vẫn có người nhiễm, huống chi Lam nhi ở bên ngoài còn có Ninh thế tử chăm sóc, nếu không làm sao có thể sống đến giờ.” Triệu Tĩnh Nguyên thấy mẫu thân nói vậy, vội cười với bà rồi nói.
 
-Lúc này đầu óc Triệu Tĩnh Nguyên lại vô cùng sáng suốt, Ninh Mặc Hiên đối tốt với Triệu Tình Lam như vậy, chỉ sợ là không chỉ vì quan hệ với Khánh quốc công phủ, có lẽ trong thời gian chữa bệnh trước đó không biết chừng đã nảy sinh tình cảm. Hắn để cho hai người bọn họ ở bên ngoài chung đụng một thời gian, có lẽ sẽ có lợi cho bản thân, dù với địa vị bây giờ của hắn, Triệu Tình Lam không thể trở thành Thế tử phi Ninh quốc công phủ, nhưng làm thiếp thì hẳn là có thể, không làm được thê thì làm thiếp cũng được. Vậy nên hắn việc gì phải gọi nàng về sớm, lãng phí khoảng thời gian này.
+Lúc này đầu óc Triệu Tĩnh Nguyên lại vô cùng sáng suốt, Ninh Mặc Hiên đối tốt với Triệu Tình Lam như vậy, chỉ sợ là không chỉ vì quan hệ với Khánh Quốc công phủ, có lẽ trong thời gian chữa bệnh trước đó không biết chừng đã nảy sinh tình cảm. Hắn để cho hai người bọn họ ở bên ngoài chung đụng một thời gian, có lẽ sẽ có lợi cho bản thân, dù với địa vị bây giờ của hắn, Triệu Tình Lam không thể trở thành thế tử phi Ninh Quốc công phủ, nhưng làm thiếp thì hẳn là có thể, không làm được thê thì làm thiếp cũng được. Vậy nên hắn việc gì phải gọi nàng về sớm, lãng phí khoảng thời gian này.
 
 “Ngươi nói vậy cũng không sai, nhưng người ngoài nhìn vào không khỏi sẽ nói chúng ta quá mức tuyệt tình.” Lúc này tâm tình của Chu thị cũng đã bình tĩnh lại, bắt đầu nghĩ đến đánh giá của người ngoài.
 

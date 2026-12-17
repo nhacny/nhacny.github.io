@@ -14,7 +14,7 @@ excerpt: "Editor: Búnn. Chu thị liếc mắt nhìn nha đầu sau lưng khóc
 
 Editor: Búnn.
 
-Chu thị liếc mắt nhìn nha đầu sau lưng khóc thở không ra hơi một cái, ngược lại cảm thấy cũng không thể trách nàng, dù sao một khi cửa viện mình đã khóa rồi, thì trên căn bản là trong phủ này không có ai dám tới gõ cửa, có điều bây giờ Lam Nhi đối với hầu phủ này mà nói là người vô cùng quan trọng, cũng không thể có sơ suất.
+Chu thị liếc mắt nhìn nha đầu sau lưng khóc thở không ra hơi một cái, ngược lại cảm thấy cũng không thể trách nàng, dù sao một khi cửa viện mình đã khóa rồi, thì trên căn bản là trong phủ này không có ai dám tới gõ cửa, có điều bây giờ Lam Nhi đối với Hầu phủ này mà nói là người vô cùng quan trọng, cũng không thể có sơ suất.
 
 “Yên Nhi bái kiến tổ mẫu!” Chu thị mới ra khỏi viện của mình, liền lấy hai tỷ muội Triệu Tình Yên và Triệu Tình Nhiên mang theo nha đầu đứng ở cửa, nhìn dáng vẻ là muốn vào, lại đúng lúc gặp Chu thị.
 
@@ -28,7 +28,7 @@ Có điều, tự nhiên Triệu Tình Yên sẽ không để lộ suy nghĩ c�
 
 Tự nhiên Triệu Tình Yên cũng không có dị nghị gì, mặc dù ngày thường tỷ muội hai người không thấy bao nhiêu hòa thuận, nhưng đối mặt với vấn đề của Triệu Tình Lam, tỷ muội hai người này lại hợp tác hơn bao giờ hết, các nàng xoay người đi về phía viện của Lộ di nương.
 
-Lại nói đến Thúy Vũ mới Chu thị, dọc con đường không nói gì. Rất nhanh đã đến Dao Quang thủy tạ. Dao Quang thủy tạ này nằm sát vào một hồ nước, từ xa ẩn vào màu núi, là nơi xinh đẹp nhất hầu phủ. Những năm này, đám người Triệu Tình Yên nhìn nơi này của Triệu Tình Lam với bao nhiêu hâm mộ, trông mà thèm, giống như là hận không thể mang mình vào đây. Có điều thèm thế nào thì thèm, sắp xếp theo địa vị, dù trong lòng các nàng muốn thế nào thì cũng chỉ suy nghĩ một chút mà thôi.
+Lại nói đến Thúy Vũ mới Chu thị, dọc con đường không nói gì. Rất nhanh đã đến Dao Quang thủy tạ. Dao Quang thủy tạ này nằm sát vào một hồ nước, từ xa ẩn vào màu núi, là nơi xinh đẹp nhất Hầu phủ. Những năm này, đám người Triệu Tình Yên nhìn nơi này của Triệu Tình Lam với bao nhiêu hâm mộ, trông mà thèm, giống như là hận không thể mang mình vào đây. Có điều thèm thế nào thì thèm, sắp xếp theo địa vị, dù trong lòng các nàng muốn thế nào thì cũng chỉ suy nghĩ một chút mà thôi.
 
 “Lão thái thái đến xem tiểu thư.” Vòng qua cửa tròn, qua cổng bảy vòm, trước mắt chính là phòng của Triệu Tình Lam, lúc chờ nhóm người Chu thị đi tới dưới tàng cây hoa lê, Thúy Vũ vội vàng vào trong gọi.
 
@@ -52,7 +52,7 @@ Lan ma ma phải vội vàng đi tìm người sắp xếp, tất nhiên Chu th�
 
 “Lão thái thái, tiểu thư nói sau này ngài ấy sẽ không giống như trước kia, đơn giản thì đừng đi quấy rầy người khác, hơn nữa tiểu thư còn nói, lão gia không thích phu nhân, cũng không thích ngài ấy, cho nên muốn nhóm nô tỳ cố gắng đừng đi tìm lão gia, cho nên mới biến thành dáng vẻ này, nếu như phu nhân còn trong phủ, thì nào đến nỗi như thế này.” Nhìn Chu thị thật lòng khổ sở, Hồng Linh nghẹn ngào nói,
 
-“Đứa nhỏ này, nhạy cảm như vậy. Sau này ta quyết không để nàng chịu uất ức, truyền lời xuống, sau này ăn, mặc, ở, đi lại của nhị tiểu thư, toàn bộ đãi ngộ vẫn như trước kia.” Chu thị nói.
+“Đứa nhỏ này, nhạy cảm như vậy. Sau này ta quyết không để nàng chịu uất ức, truyền lời xuống, sau này ăn, mặc, ở, đi lại của Nhị tiểu thư, toàn bộ đãi ngộ vẫn như trước kia.” Chu thị nói.
 
 Triệu Tình Lam nằm trên giường, nghe những lời vừa rồi của Chu thị gần như bật cười, lúc này, nhưng thứ như ăn, mặc, ở, đi lại có thể quyết định địa vị của một người sao? Mình từ con vợ cả biến thành thứ xuất đã là sự thật, nếu không, mình và đám tỷ muội kia cũng không khác nhau, tương lai, phụ thân cưới phu nhân mới, sinh hài tử, mình hoàn toàn không còn đáng giá một đồng. Cần gì phải ở chỗ này nói những lời giả mù sa mưa.
 
@@ -64,13 +64,13 @@ Có điều Triệu Tình Lam cũng không quên, bây giờ đang giả bệnh,
 
 Bọn nha đầu cũng hạ rèm ở giường Triệu Tình Lam xuống, sau đó đắp lên cánh tay của Triệu Tình Lam một chiếc khăn lụa, liên tục xác định không lộ ra chút da thịt nào mới mời đại phu vào.
 
-Vị đại phu Hồi xuân đường này là vị tới hôm qua, không ngờ sáng sớm một nay, cửa dược đường còn chưa mở người của Vạn An hầu phủ lại tới. Nghe nói trong phủ xảy ra chuyện lớn, nhưng mình chỉ là đại phu, suy cho cùng hỏi thăm cũng không tốt, có điều coi như không đoán được nhiều cũng đoán được ít, chuyện có thể phát sinh trong đại trạch cũng chỉ là chút chuyện bẩn thỉu gì đó thôi. Cho nên lão đại phu quen việc đời cũng không nói gì thêm, chỉ là yên tâm chuẩn mạch.
+Vị đại phu Hồi xuân đường này là vị tới hôm qua, không ngờ sáng sớm một nay, cửa dược đường còn chưa mở người của Vạn An Hầu phủ lại tới. Nghe nói trong phủ xảy ra chuyện lớn, nhưng mình chỉ là đại phu, suy cho cùng hỏi thăm cũng không tốt, có điều coi như không đoán được nhiều cũng đoán được ít, chuyện có thể phát sinh trong đại trạch cũng chỉ là chút chuyện bẩn thỉu gì đó thôi. Cho nên lão đại phu quen việc đời cũng không nói gì thêm, chỉ là yên tâm chuẩn mạch.
 
 Nhưng coi là hành y mấy chục năm, thấy không ít chứng bệnh khó khăn, nhưng chứng bệnh này thật sự là chưa từng thấy, vị tiểu thư Triệu gia này giống như là không có bệnh, nhưng lại giống như là bị bệnh vào thời kỳ chót, chẳng lẽ y thuật của mình có vấn đề? Lại có thể không chuẩn chính xác được? Hay là bản thân vị tiểu thư này mắc phải bệnh kỳ lạ? Lão đại phu lâm vào suy nghĩ.
 
 “Phu nhân, nhị lão gia tới, lúc này đang ở Xuân Huy đường đợi lão thái thái, nói là có chuyện quan trọng muốn bẩm báo.” Không đợi lão đại phu chẩn mạch xong, ở cửa có gã sai vặt bẩm báo.
 
-Nhị lão gia Vạn An hầu phủ không phải là con trai của Chu thị, chỉ là con của thiếp thất, năm xưa cũng đi học vào làm quan, là người thông minh, hôm nay cũng được coi là quan triều đình, có điều từ lúc lão hầu gia đi, những năm nay cũng không thân cận với hầu phủ, tại sao lúc này cũng lại tới đây? Chẳng lẽ nghe được biến động gì cho nên tới Hầu phủ xem trò cười? Vừa nghĩ tới mặt Chu thị đã sầm xuống.
+Nhị lão gia Vạn An Hầu phủ không phải là con trai của Chu thị, chỉ là con của thiếp thất, năm xưa cũng đi học vào làm quan, là người thông minh, hôm nay cũng được coi là quan triều đình, có điều từ lúc lão hầu gia đi, những năm nay cũng không thân cận với Hầu phủ, tại sao lúc này cũng lại tới đây? Chẳng lẽ nghe được biến động gì cho nên tới Hầu phủ xem trò cười? Vừa nghĩ tới mặt Chu thị đã sầm xuống.
 
 “Đi trước báo cho Nhị lão gia, để hắn đợi một chút, ta ở bên này chờ Lam nha đầu tốt lên sẽ qua đó.” Chu thị cau mày, cũng không nói gì thêm, chỉ là để người ta đi trước đáp lời.
 

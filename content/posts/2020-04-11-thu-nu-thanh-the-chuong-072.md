@@ -44,13 +44,13 @@ Triệu Tình Lam thấy Nguyệt Hoa và Nguyệt Minh không có ý kiến gì
 
 “Hừ!” Bởi vì có những lời trước đó của Triệu Tình Yên mà lúc này trong lòng Chu thị cực kỳ khó chịu, đã vậy lại còn thấy Triệu Tình Lam mang theo ba nha đầu tới, trong lòng càng bực mình, cho nên chỉ lạnh lùng hừ một tiếng tỏ vẻ đã biết.
 
-“Nhị tỷ phô trương thật lớn nha, chẳng lẽ Nhị tỷ vẫn còn tưởng mình là thiên kim tiểu thư Vạn An hầu phủ. Hơn nữa giờ này mà Nhị tỷ mới tới thỉnh an, có vẻ hơi muộn đó, tỷ cũng không để ý bây giờ là mấy giờ rồi.” Triệu Tình Yên đắc ý nhìn Triệu Tình Lam, theo quy củ, thời gian thỉnh an là trước khi dùng điểm tâm, nhưng Triệu Tình Lam lúc này mới đến, lại thêm những lời nàng vừa mới nói với tổ mẫu, hôm nay Triệu Tình Lam chắc chắn không có gì hay ho. Nàng chờ xem chuyện cười của nàng ta mới được.
+“Nhị tỷ phô trương thật lớn nha, chẳng lẽ Nhị tỷ vẫn còn tưởng mình là thiên kim tiểu thư Vạn An Hầu phủ. Hơn nữa giờ này mà Nhị tỷ mới tới thỉnh an, có vẻ hơi muộn đó, tỷ cũng không để ý bây giờ là mấy giờ rồi.” Triệu Tình Yên đắc ý nhìn Triệu Tình Lam, theo quy củ, thời gian thỉnh an là trước khi dùng điểm tâm, nhưng Triệu Tình Lam lúc này mới đến, lại thêm những lời nàng vừa mới nói với tổ mẫu, hôm nay Triệu Tình Lam chắc chắn không có gì hay ho. Nàng chờ xem chuyện cười của nàng ta mới được.
 
 Nghe Triệu Tình Yên nói vậy, sắc mặt Chu thị càng trở nên khó coi, thậm chí có chút xanh mét, trước kia khi còn ở Kinh thành, mọi người đều sống an nhàn sung sướng, mấy người trong nhà có phô trương chút bà cũng không để ý, còn cảm thấy tôn nữ ra ngoài phô trương là có thể diện, nhà mình cũng theo đó mà nâng cao thể diện.
 
 Nhưng hiện tại lại khác, cảm giác một tiểu nha đầu còn phô trương hơn mình là một điều không dễ chịu chút nào. Mà quan trọng nhất là, cả một đại gia đình chen chúc ở đây, cả ngày ầm ỹ, phiền lòng vô cùng, khiến cho Nguyên nhi của bà không muốn trở lại, cứ tiếp tục như vậy sao có thể xử lý tốt chính vụ, nếu cứ vậy mãi thì đến bao giờ mới có thể trở lại Kinh thành?
 
-Chu thị thầm nghĩ, nhìn về phía Triệu Tình Yên, trong lòng có chút khinh thường. Triệu Tình Yên cũng chẳng phải thứ gì tốt, chẳng qua hiện giờ nó có thể bám vào Vương phủ cho nên mới coi trọng nó một chút. Nhưng so với Triệu Tình Yên, Triệu Tình Lam càng quá phận, nó nghĩ mình là ai, có còn coi bà là tổ mẫu nữa hay không?
+Chu thị thầm nghĩ, nhìn về phía Triệu Tình Yên, trong lòng có chút khinh thường. Triệu Tình Yên cũng chẳng phải thứ gì tốt, chẳng qua hiện giờ nó có thể bám vào vương phủ cho nên mới coi trọng nó một chút. Nhưng so với Triệu Tình Yên, Triệu Tình Lam càng quá phận, nó nghĩ mình là ai, có còn coi bà là tổ mẫu nữa hay không?
 
 Triệu Tình Lam nghe Triệu Tình Yên nói vậy cũng không tức giận, chỉ cười nói: “Con quả thực không hiếu thuận với tổ mẫu bằng Tam muội, tới có chút muộn, nhưng con cũng không cố ý, hy vọng tổ mẫu tha lỗi.” Nàng tự nhiên mà trang nhã hành lễ, khiến cho người khác có thể nhìn ra được đây quả thực là một hài tử được giáo dưỡng tốt.
 

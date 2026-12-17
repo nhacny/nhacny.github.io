@@ -5,14 +5,14 @@ date: 2020-04-11
 category: Truyện edit
 section: truyen-edit
 featured: false
-excerpt: "Ninh Mặc Hiên nghe vậy cảm thấy yên tâm, hiện giờ Sầm di đã tới, nếu phía phụ thân có thể cùng liên thủ với Khánh quốc công phủ, thì việc đưa Lam nhi đi sẽ dễ dàng hơn…"
+excerpt: "Ninh Mặc Hiên nghe vậy cảm thấy yên tâm, hiện giờ Sầm di đã tới, nếu phía phụ thân có thể cùng liên thủ với Khánh Quốc công phủ, thì việc đưa Lam nhi đi sẽ dễ dàng hơn…"
 ---
 
 ## Chương 102: Mẫu nữ dạ đàm
 
 *Editor: Búnn & tử đinh hương*
 
-Ninh Mặc Hiên nghe vậy cảm thấy yên tâm, hiện giờ Sầm di đã tới, nếu phía phụ thân có thể cùng liên thủ với Khánh quốc công phủ, thì việc đưa Lam nhi đi sẽ dễ dàng hơn nhiều. Triệu Tĩnh Nguyên dù không cam lòng hay vì ngại thể diện mà không muốn để cho Lam nhi đi thì hắn vẫn có cách để đưa nàng đi.
+Ninh Mặc Hiên nghe vậy cảm thấy yên tâm, hiện giờ Sầm di đã tới, nếu phía phụ thân có thể cùng liên thủ với Khánh Quốc công phủ, thì việc đưa Lam nhi đi sẽ dễ dàng hơn nhiều. Triệu Tĩnh Nguyên dù không cam lòng hay vì ngại thể diện mà không muốn để cho Lam nhi đi thì hắn vẫn có cách để đưa nàng đi.
 
 “Như vậy rất tốt.” Ninh Mặc Hiên gật đầu, nói.
 

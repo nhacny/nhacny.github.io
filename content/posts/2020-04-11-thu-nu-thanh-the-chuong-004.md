@@ -44,7 +44,7 @@ Nhưng giờ này ngày này Triệu Tình Lam không còn là Triệu Tình Lam
 
 “Cháu đến làm cái gì? Không phải nói cháu rơi hồ, không nghỉ ngơi trong viện của mình, sao lại chạy đến nơi này của ta rồi hả?” Đối với Triệu Tình Lam, Chu thị không thể nói rõ là thích hay không thích.
 
-Cháu gái này của bà rất ưu tú, cầm kỳ thư họa không gì không biết, dù ở trong quý tộc cũng hết sức nổi danh tài nữ, rất nhiều vương phi phu nhân cũng xem trọng cháu gái này của bà. Cũng bởi vì nàng cái gì cũng tốt, cho nên mới bị Dục Thân Vương Phủ quyết định từ sớm, thế nhưng đứa bé cũng không thân cận với bà, mặc dù bà là lão thái quân của Hầu phủ, nhưng cũng là tổ mẫu bình thường, luôn hi vọng cháu gái có thể chăm sóc ở dưới đầu gối mình mới phải.
+Cháu gái này của bà rất ưu tú, cầm kỳ thư họa không gì không biết, dù ở trong quý tộc cũng hết sức nổi danh tài nữ, rất nhiều Vương phi phu nhân cũng xem trọng cháu gái này của bà. Cũng bởi vì nàng cái gì cũng tốt, cho nên mới bị Dục Thân vương phủ quyết định từ sớm, thế nhưng đứa bé cũng không thân cận với bà, mặc dù bà là lão thái quân của Hầu phủ, nhưng cũng là tổ mẫu bình thường, luôn hi vọng cháu gái có thể chăm sóc ở dưới đầu gối mình mới phải.
 
 “Tạ ơn nãi nãi quan tâm, Tình Lam không sao, lúc này đều tốt.” Triệu Tình Lam rất cung kính nói, nhưng trong lời nói lại đổi hai chữ tổ mẫu thành nãi nãi.
 

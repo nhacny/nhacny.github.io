@@ -8,7 +8,7 @@ featured: false
 excerpt: "Hồng Linh tuy tính tình xuề xòa, nhưng nghe vậy, khuôn mặt xinh xắn cũng đỏ bừng, chỉ nói: “Tiểu thư đừng trêu nô tỳ nữa, nô tỳ là nha đầu của tiểu thư, đương nhiên phải…"
 ---
 
-## Chương 159: Lại về Vương phủ
+## Chương 159: Lại về vương phủ
 
 *Editor: Nhạc Ny*
 

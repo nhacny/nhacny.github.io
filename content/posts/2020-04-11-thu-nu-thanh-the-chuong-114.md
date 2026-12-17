@@ -14,7 +14,7 @@ excerpt: "Từ những lời này của ngoại tổ mẫu, xem ra những suy �
 
 Từ những lời này của ngoại tổ mẫu, xem ra những suy đoán của nàng không sai, vì Quận vương này đến chắc chắn có liên quan đến mẫu thân, chỉ là không biết, rốt cuộc mẫu thân có ý gì. Dường như mẫu thân có ý trốn tránh Quận vương, có điều nếu quả thật mẫu thân không có chút ý tứ gì với Quận vương thì cũng đã không trốn tránh như vậy mà nói thẳng rồi.
 
-Thật ra theo ý nàng, nếu mẫu thân có thể tìm một vị phu quân khác thì thật đúng là không tệ, có điều với tính tình của mẫu thân chỉ e là chuyện này sẽ rất khó khăn. Hơn nữa điều quan trọng nhất là mẫu thân đã bị phụ thân làm tổn thương đến thấu tâm can, chỉ sợ trong một khoảng thời gian ngắn khó mà có thể tiếp nhận một sự khởi đầu mới. Chẳng qua nếu vị Dịch quận vương này thực sự có thể để cho mẫu thân phó thác cả đời, vậy nàng sẽ khuyên nhủ mẫu thân chút, mẫu thân cứ tránh né như vậy cũng không phải là cách hay.
+Thật ra theo ý nàng, nếu mẫu thân có thể tìm một vị phu quân khác thì thật đúng là không tệ, có điều với tính tình của mẫu thân chỉ e là chuyện này sẽ rất khó khăn. Hơn nữa điều quan trọng nhất là mẫu thân đã bị phụ thân làm tổn thương đến thấu tâm can, chỉ sợ trong một khoảng thời gian ngắn khó mà có thể tiếp nhận một sự khởi đầu mới. Chẳng qua nếu vị Dịch Quận vương này thực sự có thể để cho mẫu thân phó thác cả đời, vậy nàng sẽ khuyên nhủ mẫu thân chút, mẫu thân cứ tránh né như vậy cũng không phải là cách hay.
 
 “Ta nghe ý con có vẻ không phản đối mẫu thân tái giá?” Sầm mẫu có chút kinh ngạc hỏi.
 
@@ -28,27 +28,27 @@ Thật ra theo ý nàng, nếu mẫu thân có thể tìm một vị phu quân k
 
 “Ngoại tổ mẫu, nhân phẩm vị Quận vương này thế nào?” Triệu Tình Lam châm chước nửa ngày, cuối cùng vẫn hỏi.
 
-“Vị Dịch quận vương này năm xưa tang thê, bên cạnh không có hài tử, những năm gần đây cũng chưa từng nghĩ đến chuyện thú thê. Đoạn thời gian trước hẳn là vô tình gặp được mẫu thân con, sau đó thường xuyên đến nhà chúng ta bái phỏng, mỗi lần tới dù không gặp được mẫu thân con hắn cũng không nổi giận, chỉ cùng ta nói một chút rồi rời đi. Nếu nói nhân phẩm, ngoại trừ việc không được đi học thì cũng không có tật xấu gì. Là một người xuất thân võ tướng, không được học hành cũng là bình thường, có điều hắn không giống với những võ tướng bình thường hay lỗ mãng, mà vô cùng hiểu được lễ số giữa người với người. Hơn nữa, quan trọng nhất là, mặc dù hắn lập được chiến công hiển hách nhưng lại không tham luyến quyền lực, chỉ cầu được yên bình, nên cuối cùng mới có thể được như vậy.” Đối với người như Dịch quận vương, Sầm mẫu không có gì không hài lòng, theo lý mà nói thì địa vị cùng với nhân phẩm Dịch quận vương như vậy, dù có muốn tìm một danh môn khuê tú cũng là chuyện dễ dàng, giờ lại muốn tìm Mộ Vân của bà, nghĩ đến có lẽ cũng là thật tình, có điều xem chừng Mộ Vân lại khá thờ ơ, không biết có phải là do tổn thương trước đó còn chưa có khỏi hẳn hay không nữa.
+“Vị Dịch Quận vương này năm xưa tang thê, bên cạnh không có hài tử, những năm gần đây cũng chưa từng nghĩ đến chuyện thú thê. Đoạn thời gian trước hẳn là vô tình gặp được mẫu thân con, sau đó thường xuyên đến nhà chúng ta bái phỏng, mỗi lần tới dù không gặp được mẫu thân con hắn cũng không nổi giận, chỉ cùng ta nói một chút rồi rời đi. Nếu nói nhân phẩm, ngoại trừ việc không được đi học thì cũng không có tật xấu gì. Là một người xuất thân võ tướng, không được học hành cũng là bình thường, có điều hắn không giống với những võ tướng bình thường hay lỗ mãng, mà vô cùng hiểu được lễ số giữa người với người. Hơn nữa, quan trọng nhất là, mặc dù hắn lập được chiến công hiển hách nhưng lại không tham luyến quyền lực, chỉ cầu được yên bình, nên cuối cùng mới có thể được như vậy.” Đối với người như Dịch Quận vương, Sầm mẫu không có gì không hài lòng, theo lý mà nói thì địa vị cùng với nhân phẩm Dịch Quận vương như vậy, dù có muốn tìm một danh môn khuê tú cũng là chuyện dễ dàng, giờ lại muốn tìm Mộ Vân của bà, nghĩ đến có lẽ cũng là thật tình, có điều xem chừng Mộ Vân lại khá thờ ơ, không biết có phải là do tổn thương trước đó còn chưa có khỏi hẳn hay không nữa.
 
 “Nói như vậy vị Quận vương này có thể xứng với mẫu thân con rồi.” Triệu Tình Lam rúc vào bên người Sầm mẫu, nói: “Đã như vậy, người cần phải khuyên nhủ mẫu thân con rồi, giống như ngoại tổ mẫu nói đó, tuổi mẫu thân còn trẻ, không thể cứ một mình cô đơn cả đời được. Giờ con còn có thể ở cùng mẫu thân, nhưng cuối cùng cũng sẽ có một ngày con cũng phải rời đi, không thể bên mẫu thân mãi được.”
 
-Dịch quận vương có thể từ bỏ sự nghiệp khi đang ở trên đỉnh vinh quang là điều nhiều người khó làm được, những người nắm trong tay quyền cao chức trọng luôn không khỏi muốn được nhiều hơn thế, cuối cùng là công cao chấn chủ, khiến người khác nghi kỵ, không được chết tử tế. Dịch quận vương có thể lui mình đúng lúc, ngược lại chính là tự tạo cho mình một đời vinh hoa phú quý. Chỉ bằng điều này thôi cũng là khó có được rồi.
+Dịch Quận vương có thể từ bỏ sự nghiệp khi đang ở trên đỉnh vinh quang là điều nhiều người khó làm được, những người nắm trong tay quyền cao chức trọng luôn không khỏi muốn được nhiều hơn thế, cuối cùng là công cao chấn chủ, khiến người khác nghi kỵ, không được chết tử tế. Dịch Quận vương có thể lui mình đúng lúc, ngược lại chính là tự tạo cho mình một đời vinh hoa phú quý. Chỉ bằng điều này thôi cũng là khó có được rồi.
 
 “Hài từ này, con suy tính thật chu toàn. Ta sẽ để cho cữu mẫu con qua khuyên nhủ, chuyện này người làm nữ nhi như con khó mà nói được, vậy con cứ làm bộ như không biết đi. Có điều vẫn nên ngoài sáng trong tối để mẫu thân con biết được con rất tán thành nó tái hôn, ta nghĩ mẫu thân con cố kỵ nhiều như vậy, có lẽ là vì lo lắng cho con.” Sầm mẫu hài lòng cười, nói.
 
-Biết được suy nghĩ của ngoại tổ mẫu, Triệu Tình Lam lập tức cảm thấy an tâm, trở về thấy mẫu thân cũng không nói gì, vẫn giống như trước, ngay cả một chữ cũng không nhắc đến Dịch quận vương.
+Biết được suy nghĩ của ngoại tổ mẫu, Triệu Tình Lam lập tức cảm thấy an tâm, trở về thấy mẫu thân cũng không nói gì, vẫn giống như trước, ngay cả một chữ cũng không nhắc đến Dịch Quận vương.
 
-Bên phía Dịch quận vương cũng không ngại người khác không để ý, mỗi ngày đều đến, dù không gặp được Sầm Mộ Vân thì cũng nói chuyện cùng Sầm mẫu. Sầm Mộ Vân cảm thấy ngày nào cũng không gặp thật không tiện, vì vậy có gặp qua một lần.
+Bên phía Dịch Quận vương cũng không ngại người khác không để ý, mỗi ngày đều đến, dù không gặp được Sầm Mộ Vân thì cũng nói chuyện cùng Sầm mẫu. Sầm Mộ Vân cảm thấy ngày nào cũng không gặp thật không tiện, vì vậy có gặp qua một lần.
 
 Triệu Tình Lam thấy dáng vẻ này của mẫu thân cũng cảm thất sốt ruột, nhưng nàng cũng biết dục tốc bất đạt, dù nàng có muốn thế nào, cũng không thể giúp mẫu thân được, không bằng để mẫu thân từ từ suy nghĩ thông suốt. Huống chi còn có ngoại tổ mẫu cùng với mấy vị cữu mẫu khuyên bảo mẫu thân.
 
-Bởi vì chuyện của Sầm Mộ Vân, Sầm mẫu và mấy vị phu nhân đều khuyên mẫu nữ Triệu Tình Lam ở lại phủ Khánh quốc công, không về tiểu viện bên ngoài của Sầm Mộ Vân vội. Dù sao nếu Sầm Mộ Vân ở một mình mà Dịch quận vương cứ lui tới như vậy cũng không hay, không bằng ở nơi này, người khác có thấy cũng không thể nói gì.
+Bởi vì chuyện của Sầm Mộ Vân, Sầm mẫu và mấy vị phu nhân đều khuyên mẫu nữ Triệu Tình Lam ở lại phủ Khánh Quốc công, không về tiểu viện bên ngoài của Sầm Mộ Vân vội. Dù sao nếu Sầm Mộ Vân ở một mình mà Dịch Quận vương cứ lui tới như vậy cũng không hay, không bằng ở nơi này, người khác có thấy cũng không thể nói gì.
 
-“Lão thái thái, phủ Ninh quốc công có người đến.” Ngày hôm đó, Sầm mẫu đang cùng mấy tôn nữ nói chuyện, ngoài cửa có nha đầu đi vào bẩm báo.
+“Lão thái thái, phủ Ninh Quốc công có người đến.” Ngày hôm đó, Sầm mẫu đang cùng mấy tôn nữ nói chuyện, ngoài cửa có nha đầu đi vào bẩm báo.
 
-“Cho vào đi.” Phủ Ninh quốc công và Khánh quốc công vốn là có lui tới, bình thường cũng là mấy chuyện linh tinh, vì vậy Sầm mẫu cũng không bất ngờ.
+“Cho vào đi.” Phủ Ninh Quốc công và Khánh Quốc công vốn là có lui tới, bình thường cũng là mấy chuyện linh tinh, vì vậy Sầm mẫu cũng không bất ngờ.
 
-Không bao lâu sau có hai bà tử tiến vào, Sầm mẫu nhớ đây chính là hai ma ma bên cạnh Ninh quốc công phu nhân, vì vậy có chút kỳ quái, sao hôm nay lại … như vậy.
+Không bao lâu sau có hai bà tử tiến vào, Sầm mẫu nhớ đây chính là hai ma ma bên cạnh Ninh Quốc công phu nhân, vì vậy có chút kỳ quái, sao hôm nay lại … như vậy.
 
 “Nô tỳ thỉnh an lão thái quân, thỉnh an các vị tiểu thư.” Hai ma ma này cũng là người hiểu rõ lễ nghĩa, thấy Sầm mẫu cười vội vàng tiến lên hành đại lễ.
 
@@ -72,13 +72,13 @@ Mấy ngày trước vốn là định đưa Tô Diễm Hồng trở về, nhưn
 
 “Cả hai vị biểu tiểu thư cùng đến đi ạ, phu nhân nhà nô tỳ cũng không có nói rõ, chắc là chỉ muốn thêm người cho thêm náo nhiệt thôi ạ.” Ma ma này nói xong lập tức đứng dậy cáo từ.
 
-Sầm mẫu ra hiệu cho người bên cạnh cho tiền thưởng, đây chính là người quan trọng bên cạnh Ninh quốc công phu nhân, thưởng ít e là thất lễ. Nha đầu bên người Sầm mẫu cũng là người từng trải việc đời, vội vàng cầm lấy hai thỏi bạc đưa tới cho hai vị ma ma.
+Sầm mẫu ra hiệu cho người bên cạnh cho tiền thưởng, đây chính là người quan trọng bên cạnh Ninh Quốc công phu nhân, thưởng ít e là thất lễ. Nha đầu bên người Sầm mẫu cũng là người từng trải việc đời, vội vàng cầm lấy hai thỏi bạc đưa tới cho hai vị ma ma.
 
 “Đa tạ lão thái quân ban thưởng, nô tỳ xin phép trở về phục mệnh. Ngày mai xin đợi lão thái quân và các vị tiểu thư ghé chơi.”
 
-“Hoa mai ở Ninh quốc công phủ rất quý, năm kia con có đi coi một lần, quả thật vô cùng đẹp.” Vũ Dung cười, nói.
+“Hoa mai ở Ninh Quốc công phủ rất quý, năm kia con có đi coi một lần, quả thật vô cùng đẹp.” Vũ Dung cười, nói.
 
-“Những nơi trong Kinh thành có hoa mai đẹp không ít, nhưng có thể so được với phủ Ninh quốc công, trừ những gốc trong Hoàng cung ra thì cũng không có nhiều, vậy mai chúng ta cùng đi coi thôi.” Sầm mẫu cười, gật đầu nói.
+“Những nơi trong Kinh thành có hoa mai đẹp không ít, nhưng có thể so được với phủ Ninh Quốc công, trừ những gốc trong hoàng cung ra thì cũng không có nhiều, vậy mai chúng ta cùng đi coi thôi.” Sầm mẫu cười, gật đầu nói.
 
 “Lam nhi và Diễm Hồng còn chưa có qua đó đâu nhỉ, mai ngược lại có thể ngắm một chút, như vậy thật tốt.” Vũ Dung lại nói tiếp.
 

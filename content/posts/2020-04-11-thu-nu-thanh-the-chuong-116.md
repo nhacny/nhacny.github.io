@@ -42,7 +42,7 @@ Triệu Tình Lam và Sầm mẫu đều hiểu, thì ra hôm nay là vì hôn s
 
 Ninh lão phu nhân nói vậy khiếm tâm Triệu Tình Lam cũng lộp bộp rơi xuống, cái này e rằng mới đúng là trọng điểm của ngày hôm nay đi, Ninh đại ca thích nàng, điểm này nàng đã sớm biết, nhưng dù vậy người trong phủ cũng chưa chắc đã thích, giờ ý tứ của Ninh lão phu nhân cũng đã rõ ràng, nếu có kết thân thì cũng là cùng với hai vị tiểu thư con chính thê này, dù có thế nào cũng không đến lượt nàng.
 
-“Một thời gian trước cũng là có người đến hỏi, gia thế nhân phẩm đều rất tốt, cho nên cũng đã định ra rồi, của Dung nhi là trưởng tử Văn gia ở Hàn lâm viện, còn của Bình nhi là nhị công tử nhà Ngự sử Giám sát viện.” Sầm mẫu cũng đoán trước, Ninh lão phu nhân hỏi vậy không phải là không có nguyên nhân, đúng ra lúc này Thế tử phủ Ninh quốc công cũng đã đến tuổi thành thân rồi, chắc là Ninh lão phu nhân muốn chọn một hài tử trong đám hậu bối nhà bà.
+“Một thời gian trước cũng là có người đến hỏi, gia thế nhân phẩm đều rất tốt, cho nên cũng đã định ra rồi, của Dung nhi là trưởng tử Văn gia ở Hàn lâm viện, còn của Bình nhi là nhị công tử nhà Ngự sử Giám sát viện.” Sầm mẫu cũng đoán trước, Ninh lão phu nhân hỏi vậy không phải là không có nguyên nhân, đúng ra lúc này thế tử phủ Ninh Quốc công cũng đã đến tuổi thành thân rồi, chắc là Ninh lão phu nhân muốn chọn một hài tử trong đám hậu bối nhà bà.
 
 Có điều Dung nhi, Bình nhi đều đã có người, bốn đứa còn lại thì quá nhỏ, chỉ có Triệu Tình Lam và Tô Diễm Hồng là tuổi tác vừa hợp, tiếc là Ninh gia chưa chắc đã để ý. Ziendan Nếu là trước kia thì Lam nhi còn có thể xứng với Ninh gia, nhưng giờ không so được với trước. Về phần Diễm Hồng, chỉ e Ninh ra còn không thèm để vào mắt, mặc dù xuất thân cũng tính là được, nhưng so với Ninh gia thì vẫn là có chút thấp kém, huống chi bản thân Diễm Hồng cũng không tốt lắm.
 
@@ -68,19 +68,19 @@ Tình Lam cũng thông minh, thấy Ninh phu nhân noí vậy, trong lòng cũng
 
 “Thục Nghi quá khen rồi, có điều hài tử Lam nhi này quả thực không tệ, nói một câu bất kính, nhiều lúc ta còn cảm thấy Lam nhi có mấy phần giống với Tĩnh phi nương nương trong cung.” Sầm mẫu biết người bên ngoài e là không thể nào thích Lam nhi, có điều nếu hôm nay đã tới thì không thể không công mà đến được, vẫn nên để cho người khác thay đổi một chút ấn tượng với Lam nhi. Hài tử này cũng sắp mười sáu rồi, cũng đến tuổi nói chuyện thành thân, có điều cục diện hiện giờ khó mà tìm được người tốt.
 
-“Nhắc đến Tĩnh phi nương nương, ta cũng đã được gặp qua, quả là dung nhan thanh lệ đức hạnh vô song, nếu không sao có thể nhận được ân sủng suốt từ khi vào cung đến giờ. Nghe nói hiện giờ Tĩnh phi nương nương đang mang thai, nếu có được hoàng tử thì việc thành Quý phi cũng không phải là không thể.” Nhắc đến nương nương trong cung, Ninh lão phu nhân cũng chỉ cười cười, nói: “Nói ra thì vị Triệu tiểu thư này quả thật có chút bóng dáng Tĩnh phi nương nương, chỉ là…. thôi, chung quy thì hài tử này cũng không có gì là không tốt, ai thú được nàng cũng là may mắn của họ.” (Đoạn này không hiểu lắm nên mình chém vậy)
+“Nhắc đến Tĩnh phi nương nương, ta cũng đã được gặp qua, quả là dung nhan thanh lệ đức hạnh vô song, nếu không sao có thể nhận được ân sủng suốt từ khi vào cung đến giờ. Nghe nói hiện giờ Tĩnh phi nương nương đang mang thai, nếu có được hoàng tử thì việc thành quý phi cũng không phải là không thể.” Nhắc đến nương nương trong cung, Ninh lão phu nhân cũng chỉ cười cười, nói: “Nói ra thì vị Triệu tiểu thư này quả thật có chút bóng dáng Tĩnh phi nương nương, chỉ là…. thôi, chung quy thì hài tử này cũng không có gì là không tốt, ai thú được nàng cũng là may mắn của họ.” (Đoạn này không hiểu lắm nên mình chém vậy)
 
 Mặc dù nói vậy, nhưng Ninh lão phu nhân cũng không thích mấy nữ nhi còn lại của Sầm gia, dù sao cũng là tôn tức phụ của bà cho nên xuất thân rất quan trọng, theo bà nhớ thì mấy người này đều là thứ xuất, nếu nói chuyện thì còn được, nhưng thú vào cửa lại khác, không chừng còn bị người ta cười cho.
 
 Cũng không biết tôn tử của bà coi trọng Triệu Tình Lam này ở điểm nào nữa, mặc dù dung mạo tốt thật đấy, nhưng lại xuất thân từ một gia đình như vậy, nếu so sánh với Tĩnh phi nương nương thì làm sao mà sánh được. Một nữ tử như vậy nếu làm thiếp thì còn được.
 
-“Thấy Triệu tiểu thư ta chợt nhớ ra, nghe nói mấy ngày trước phủ Dục thân vương có nạp một phòng thiếp thất, là muội muội khác mẫu của Triệu tiểu thư.” Ninh lão phu nhân chợt nói.
+“Thấy Triệu tiểu thư ta chợt nhớ ra, nghe nói mấy ngày trước phủ Dục Thân vương có nạp một phòng thiếp thất, là muội muội khác mẫu của Triệu tiểu thư.” Ninh lão phu nhân chợt nói.
 
-Triệu Tình Lam không biết chuyện này, nàng vốn nghĩ hiện giờ Triệu gia xuống dốc, e là phủ Dục thân vương sẽ không chấp nhân chuyện này, nhưng xem ra bọn họ vẫn là rất coi trọng Triệu Tình Yên, có điều không biết tình cảnh hiện giờ của Triệu Tình Yên có giống với những gì nàng đã trải qua trong kiếp trước không, nếu quả là như vậy thì thật đúng là sống không bằng chết. Khi đó nàng hận chết Lộ thị và Triệu Tình Yên cho nên mới nghĩ ra chủ ý này, nhưng hiện giờ nàng cũng có chút hối hận. Dù sao đời này mọi chuyện đều đã thay đổi, Triệu Tình Yên có muốn cũng không gây ra được uy hiếp gì đến nàng.
+Triệu Tình Lam không biết chuyện này, nàng vốn nghĩ hiện giờ Triệu gia xuống dốc, e là phủ Dục Thân vương sẽ không chấp nhân chuyện này, nhưng xem ra bọn họ vẫn là rất coi trọng Triệu Tình Yên, có điều không biết tình cảnh hiện giờ của Triệu Tình Yên có giống với những gì nàng đã trải qua trong kiếp trước không, nếu quả là như vậy thì thật đúng là sống không bằng chết. Khi đó nàng hận chết Lộ thị và Triệu Tình Yên cho nên mới nghĩ ra chủ ý này, nhưng hiện giờ nàng cũng có chút hối hận. Dù sao đời này mọi chuyện đều đã thay đổi, Triệu Tình Yên có muốn cũng không gây ra được uy hiếp gì đến nàng.
 
 Có điều sao Ninh lão phu nhân lại nhắc đến chuyện Triệu Tình Yên làm thiếp, không lẽ bà ấy muốn để nàng làm thiếp của Ninh Mặc Hiên? Không, dù thế nào nàng cũng sẽ không làm thiếp.
 
-“Giờ chuyện giữa Triệu gia và phủ Dục thân vương đã không còn liên quan gì đến chúng ta rồi nên cũng không muốn nhắc tới, đỡ khiến cho mình phải bực mình.” Sầm mẫu cười, nói.
+“Giờ chuyện giữa Triệu gia và phủ Dục Thân vương đã không còn liên quan gì đến chúng ta rồi nên cũng không muốn nhắc tới, đỡ khiến cho mình phải bực mình.” Sầm mẫu cười, nói.
 
 “Phu nhân, bên ngoài tuyết lại bắt đầu rơi, có lẽ còn lớn hơn tối qua.” Một nha đầu nói, xem ra đây cũng là nha đầu có chút thể diện, có lẽ là đại nha hoàn trong phủ.
 

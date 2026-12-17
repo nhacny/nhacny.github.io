@@ -1,5 +1,5 @@
 ---
-title: "[Thứ nữ thành thê] Chương 115: Phủ Ninh quốc công 1"
+title: "[Thứ nữ thành thê] Chương 115: Phủ Ninh Quốc công 1"
 slug: thu-nu-thanh-the-chuong-115
 date: 2020-04-11
 category: Truyện edit
@@ -8,7 +8,7 @@ featured: false
 excerpt: "“Thì ra tấm áo này quý như vậy, lần này Diễm Hồng tỷ tỷ bị thiệt rồi.” Vũ Như cười nói, trong lời nói lại có chút ý khiêu khích. Tô Diễm Hồng nghe xong trong lòng cũng…"
 ---
 
-## Chương 115: Phủ Ninh quốc công 1
+## Chương 115: Phủ Ninh Quốc công 1
 
 *Editor: Búnn & tử đinh hương*
 
@@ -36,11 +36,11 @@ Mấy tỷ muội cười hành lễ rồi lui xuống, về phòng mình chuẩ
 
 Quả nhiên đến tối tuyết bắt đầu rơi không ngừng. Đến sáng ngày hôm sau, bão tuyết tạm ngừng, nơi nơi đều phủ lên sắc trắng. Sầm mẫu cũng chuẩn bị mang theo mấy nữ hài tử trong nhà ra cửa. Ba huynh đệ Sầm gia vốn có sáu nữ nhi, giờ lại thêm Triệu Tình Lam và Tô Diễm Hồng nên thành tám người. Mỗi người đều khoác lên mình áo lông, bên cạnh lại có nha đầu hầu hạ, cả nửa sân đều là nữ hài tử.
 
-Sầm mẫu cười, nói với mấy vị phu nhân: “Khó trách phủ Ninh quốc công không muốn mời người khác đến, chắc nghĩ trong nhà chúng ta nhiều nữ hài tử, các ngươi nhìn đi, cả nửa sân đều là nữ hài tử, chỉ cần chúng ta qua đó thì làm gì còn chỗ cho những người khác nữa.”
+Sầm mẫu cười, nói với mấy vị phu nhân: “Khó trách phủ Ninh Quốc công không muốn mời người khác đến, chắc nghĩ trong nhà chúng ta nhiều nữ hài tử, các ngươi nhìn đi, cả nửa sân đều là nữ hài tử, chỉ cần chúng ta qua đó thì làm gì còn chỗ cho những người khác nữa.”
 
-“Mấy đứa nhỏ nhà chúng ta mỗi đứa đều như những mầm non xanh tươi, có lẽ Ninh quốc công phu nhân nhìn thấy cũng sẽ thích.” Đại phu nhân nhìn mấy nữ hài tử ăn mặc khéo léo phía trước nói.
+“Mấy đứa nhỏ nhà chúng ta mỗi đứa đều như những mầm non xanh tươi, có lẽ Ninh Quốc công phu nhân nhìn thấy cũng sẽ thích.” Đại phu nhân nhìn mấy nữ hài tử ăn mặc khéo léo phía trước nói.
 
-Nữ hài tử nhà mình dù không phải đứa nào cũng có thể so được với nương nương trong cung, nhưng nhìn chung cũng không kém, bọn chúng như vậy dù là đến đâu cũng sẽ không bị người khác chê cười, nếu nói có thể khiến người khác lo lắng thì cũng chỉ có Tô Diễm Hồng, nha đầu này đã không hiểu thi từ thì thôi, đã vậy lại còn bị chiều hư, thường tự cho mình là đúng, nếu như đi phủ Ninh quốc công nói sai cái gì không chừng sẽ thành trò cười trong giới.
+Nữ hài tử nhà mình dù không phải đứa nào cũng có thể so được với nương nương trong cung, nhưng nhìn chung cũng không kém, bọn chúng như vậy dù là đến đâu cũng sẽ không bị người khác chê cười, nếu nói có thể khiến người khác lo lắng thì cũng chỉ có Tô Diễm Hồng, nha đầu này đã không hiểu thi từ thì thôi, đã vậy lại còn bị chiều hư, thường tự cho mình là đúng, nếu như đi phủ Ninh Quốc công nói sai cái gì không chừng sẽ thành trò cười trong giới.
 
 “Đúng thật là độ tuổi tươi đẹp nhất, ta nhìn mấy đứa nó lại nhớ lại cuốc sống trước kia.” Sầm mẫu cười nói: “Thôi, không làm chậm trễ nữa, trời tuyết như thế này không dễ đi, còn không khởi hành thì sẽ trễ mất.”
 
@@ -48,7 +48,7 @@ Nữ hài tử nhà mình dù không phải đứa nào cũng có thể so đư�
 
 Tô Diễm Hồng và Triệu Tình Lam, Sầm mẫu ngồi cùng một chiếc xe ngựa xanh có rèm che bằng châu anh bát bảo. Vũ Dung, Vũ Như, Vũ Bình ngồi cùng một xe, còn Vũ Lạc, Vũ Vi, Vũ Liên ngồi cùng một xe, hai chiếc xe này đều có mái đỏ thẫm. Phía sau là hai chiếc xe ngựa dành cho mấy nha đầu Thái Diên, Thái Bình của Sầm mẫu, nha đầu Mai Hương của Tô Diễm Hồng, nha đầu Hồng Linh của Triệu Tình Lam, cùng với mấy nha đầu Tư Cầm, Tư Kỳ, Tư Thư, Tư Họa, Vịnh Thư, Vịnh Kỳ của mấy tỷ muội Sầm gia. Đoàn người như vậy trông có vẻ thật hoành tráng.
 
-Khoảng cách giữa phủ Ninh quốc công và phủ Khánh quốc công vốn không xa cho nên không bao lâu đã đến nơi, gã sai vặt ngoài cửa vừa trông thấy người Sầm gia đến đã vội vàng tiến lên chào hỏi: “Buổi sáng phu nhân nhà tiểu nhân đã sớm an bài, nói là nếu lão phu nhân phủ Khánh quốc công và chư vị tiểu thư đến thì không cần thông báo, hôm nay tuyết lớn, mời các vị vào luôn thôi.” Vừa nói gã sai vặt vừa lanh lẹ tiến đến trước mấy cỗ xe ngựa, giúp đưa xe vào trong.
+Khoảng cách giữa phủ Ninh Quốc công và phủ Khánh Quốc công vốn không xa cho nên không bao lâu đã đến nơi, gã sai vặt ngoài cửa vừa trông thấy người Sầm gia đến đã vội vàng tiến lên chào hỏi: “Buổi sáng phu nhân nhà tiểu nhân đã sớm an bài, nói là nếu lão phu nhân phủ Khánh Quốc công và chư vị tiểu thư đến thì không cần thông báo, hôm nay tuyết lớn, mời các vị vào luôn thôi.” Vừa nói gã sai vặt vừa lanh lẹ tiến đến trước mấy cỗ xe ngựa, giúp đưa xe vào trong.
 
 Đến hậu viện, Sầm mẫu mang theo mọi người cùng xuống xe, lúc này đã sớm có người của phủ Ninh Quốc công ở đây, mấy nha đầu ma ma kia thấy vậy vội vàng tiến lên bái kiếm đám người Sầm mẫu.
 
@@ -74,7 +74,7 @@ Có điều Tô Diễm Hồng vẫn biết, dù có không thích nhưng cũng k
 
 “Muội thích tuyết rơi không phải chỉ để ngắm mai, mà bởi chơi rất vui, muội có thể cùng Vịnh Từ, Hoa Xuyến, Lưu Vân cùng chơi ném tuyết, rồi lại làm người tuyết nữa.” Vũ Như tuyệt không che dấu bản tính ham chơi của mình, có điều tính tình nàng như vậy ngược lại lại khiến nhiều người yêu thích, vì vậy mấy nha đầu ma ma bên cạnh nghe xong đều hé miệng cười.
 
-“Tính tình Như tiểu thư thật hay, thật khiến người khác vui vẻ, lão thái thái nhà lão nô chắc chắn sẽ thích.” Ma ma ở bên cạnh hầu hạ thấy hài tử vui vẻ như vậy cũng cảm thấy thú vị, mấy vị tiểu thư phủ Ninh quốc công đều đã xuất giá rồi, giờ trong phủ chỉ có một vị biểu tiểu thư nhưng tính tình lại không tốt chút nào, suốt ngày tỏ vẻ cao cao tại thượng, chưa từng thấy cười vui vẻ như vậy bao giờ, vì vậy trong phủ cũng có chút tịch mịch.
+“Tính tình Như tiểu thư thật hay, thật khiến người khác vui vẻ, lão thái thái nhà lão nô chắc chắn sẽ thích.” Ma ma ở bên cạnh hầu hạ thấy hài tử vui vẻ như vậy cũng cảm thấy thú vị, mấy vị tiểu thư phủ Ninh Quốc công đều đã xuất giá rồi, giờ trong phủ chỉ có một vị biểu tiểu thư nhưng tính tình lại không tốt chút nào, suốt ngày tỏ vẻ cao cao tại thượng, chưa từng thấy cười vui vẻ như vậy bao giờ, vì vậy trong phủ cũng có chút tịch mịch.
 
 “Ở nhà chúng ta, ta cũng là người khiến người khác vui vẻ nhất, tổ mẫu và các tỷ tỷ cũng đều yêu thích ta.” Một tiểu cô nương được gia đình sủng ái, một chút cũng không thấy mình giống nữ nhi thứ xuất mà giống như đích nữ vậy, trong suy nghĩ của nàng hai dạng này cũng không có gì khác nhau cả.
 
@@ -102,13 +102,13 @@ Nói chuyện một lát đã đến nơi, bởi vì đoàn người đông, ng�
 
 “Thục Nghi không cần khách khí, hôm qua tôn nữ của ta còn nói ngắm mai trong ngày tuyết mới là tốt nhất, may mắn hôm nay đã có tuyết rồi.” Sầm mẫu cười, chỉ vào Vũ Dung, nói.
 
-Thì ra nữ nhân này chính là phu nhân Ninh quốc công, đối với người này Triệu Tình Lam cũng không biết nhiều, trước kia khi còn ở Triệu gia, Triệu gia và Ninh gia không lui tới thường xuyên, chỉ từng gặp trong một lần hội tụ, có điều cũng là vội vàng lướt qua, không nói được mấy câu. Nhưng Sầm gia và Ninh gia lại thường xuyên lui tới vì vậy Ninh phu nhân đều biết đến mấy tỷ muội Sầm gia.
+Thì ra nữ nhân này chính là phu nhân Ninh Quốc công, đối với người này Triệu Tình Lam cũng không biết nhiều, trước kia khi còn ở Triệu gia, Triệu gia và Ninh gia không lui tới thường xuyên, chỉ từng gặp trong một lần hội tụ, có điều cũng là vội vàng lướt qua, không nói được mấy câu. Nhưng Sầm gia và Ninh gia lại thường xuyên lui tới vì vậy Ninh phu nhân đều biết đến mấy tỷ muội Sầm gia.
 
 “Đứa nhỏ Vũ Dung này trước giờ vẫn là người phong nhã, cũng chỉ có nàng mới thích ngày tuyết như thế này. Những người khác còn không phải ghét tuyết khiến họ lạnh run sao.” Ninh phu nhân vừa cười vừa dẫn Sầm mẫu vào phòng có lò sưởi phía trong.
 
 Bởi vì trong phòng có lò sưởi nên khá ấm, mọi người đều cởi xuống áo choàng đưa cho nha đầu bên cạnh, sau đó lần lượt tiến lên thỉnh an Ninh phu nhân.
 
-“Thôi, đều là người một nhà, đâu nhiều quy củ vậy. Ta cũng đã mấy ngày không gặp tỷ muội các con, vậy mà đứa nào đứa nấy đều trổ mã xinh đẹp hơn rồi, cũng không biết nước phủ Khánh quốc công như thế nào nữa, dưỡng được mấy đứa như các con, chỉ e khắp Kinh thành cũng không tìm ra nhà nào có nữ nhi hơn các con đâu.” Ninh phu nhân cười, nói.
+“Thôi, đều là người một nhà, đâu nhiều quy củ vậy. Ta cũng đã mấy ngày không gặp tỷ muội các con, vậy mà đứa nào đứa nấy đều trổ mã xinh đẹp hơn rồi, cũng không biết nước phủ Khánh Quốc công như thế nào nữa, dưỡng được mấy đứa như các con, chỉ e khắp Kinh thành cũng không tìm ra nhà nào có nữ nhi hơn các con đâu.” Ninh phu nhân cười, nói.
 
 “Ngươi còn khen các nàng, mấy đứa nó làm gì được như ngươi nói. Mà phòng sưởi này của ngươi thật ấm, ở bên ngoài lạnh vậy, vừa vào đây đã thấy có chút mồ hôi rồi.” Sầm mẫu để cho Thái Diên giúp cởi áo choàng, đồng thời nói với Ninh phu nhân.
 

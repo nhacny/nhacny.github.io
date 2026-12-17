@@ -24,13 +24,13 @@ Làm sao Sầm mẫu không hiểu nhi tử đây là đang lấy cớ, vậy n�
 
 Nhìn bóng lưng trưởng tử vội vã rời đi, Sầm mẫu không khỏi thở dài, nhưng cuối cùng vẫn không nói gì.
 
-“Mẫu thân, hôm nay nhi tử gặp Dục thân vương ở trong triều, hắn nói với nhi tử chuyện này, nhưng mà nhi tử không biết có nên nói ra hay không.”
+“Mẫu thân, hôm nay nhi tử gặp Dục Thân vương ở trong triều, hắn nói với nhi tử chuyện này, nhưng mà nhi tử không biết có nên nói ra hay không.”
 
-Từ lúc vào cửa Sầm Mộ Nam đã mang bộ dạng lo lắng trùng trùng, Sầm mẫu không thể không phát hiện, nhưng vì chuyện của trưởng tử, nếu nó không nói bà sẽ không hỏi, giờ nó đã nhắc đến, bà nghe một chút cũng không sao. Hơn nữa chuyện của Dục thân vương phủ, e là có liên quan đến Tình Lam, nếu lại xảy ra chuyện gì nữa, chỉ e là hậu họa vô cùng.
+Từ lúc vào cửa Sầm Mộ Nam đã mang bộ dạng lo lắng trùng trùng, Sầm mẫu không thể không phát hiện, nhưng vì chuyện của trưởng tử, nếu nó không nói bà sẽ không hỏi, giờ nó đã nhắc đến, bà nghe một chút cũng không sao. Hơn nữa chuyện của Dục Thân vương phủ, e là có liên quan đến Tình Lam, nếu lại xảy ra chuyện gì nữa, chỉ e là hậu họa vô cùng.
 
-Sầm Mộ Vân nghe vậy cũng lập tức khẩn trương, chuyện Dục thân vương phủ nói chắc chắn có liên quan đến Lam nhi, hiện tại con bé đã đủ khổ, nếu hôn sự lại xảy ra vấn đề, con bé làm sao mà sống nổi.
+Sầm Mộ Vân nghe vậy cũng lập tức khẩn trương, chuyện Dục Thân vương phủ nói chắc chắn có liên quan đến Lam nhi, hiện tại con bé đã đủ khổ, nếu hôn sự lại xảy ra vấn đề, con bé làm sao mà sống nổi.
 
-Ngược lại, Triệu Tình Lam lại cảm thấy mừng thầm. Điều khiến nhị cữu cữu khó mở miệng có lẽ chính là Dục thân vương phủ định từ hôn, nếu như vậy thì nàng có thể an tâm rồi. Nhưng chỉ lo nhị cữu cữu không đồng ý. Dù sao Dục thân vương chấp nhận hạ thấp thân phận nói chuyện với nhị cữu cữu, muốn ông biết trước việc này là bởi họ coi trọng thân phận hiện giờ của nhị cữu cữu, nếu nhị cữu cữu muốn phản đối, bên họ cũng không dễ làm.
+Ngược lại, Triệu Tình Lam lại cảm thấy mừng thầm. Điều khiến nhị cữu cữu khó mở miệng có lẽ chính là Dục Thân vương phủ định từ hôn, nếu như vậy thì nàng có thể an tâm rồi. Nhưng chỉ lo nhị cữu cữu không đồng ý. Dù sao Dục Thân vương chấp nhận hạ thấp thân phận nói chuyện với nhị cữu cữu, muốn ông biết trước việc này là bởi họ coi trọng thân phận hiện giờ của nhị cữu cữu, nếu nhị cữu cữu muốn phản đối, bên họ cũng không dễ làm.
 
 “Ngươi nói đi, đều là người nhà mình cả, không cần cố kỵ.” Sầm mẫu thấy bộ dạng nhi tử muốn nói lại thôi liền nói.
 
@@ -38,11 +38,11 @@ Phải biết đã xảy ra chuyện gì thì mới dễ đưa ra biện pháp �
 
 “Dạ, mẫu thân.” Sầm Mộ Nam cẩn thận quan sát Triệu Tình Lam, làm sao đứa nhỏ này lại gặp nhiều xui xẻo như vậy, còn nhỏ đã gặp phải nhiều chuyện, không phải ai cũng có thể chịu đựng. Nhưng mọi sự đã rồi, cũng không có cách nào tránh được.
 
-“Sau buổi thiết triều hôm nay, Dục thân vương gọi ta lại, nói là có chuyện cần bàn. Lam nhi, chuyện này có quan hệ tới con, năm xưa cha mẹ con và Dục thân vương phủ có ước định hôn sự cho con, nhưng bây giờ người Dục thân vương phủ lại nói bên ngoài có quá nhiều lời đồn đại không hay về con, họ tuy không so được với những Vương phủ đang được coi trọng khác, nhưng cũng là võng thế thân vương, không thể tiếp nhận một nàng dâu có tỳ vết.” Sầm Mộ Nam nói những lời này cũng cảm thấy không đành lòng, nhưng chuyện đã vậy, không nói thì biết làm sao?
+“Sau buổi thiết triều hôm nay, Dục Thân vương gọi ta lại, nói là có chuyện cần bàn. Lam nhi, chuyện này có quan hệ tới con, năm xưa cha mẹ con và Dục Thân vương phủ có ước định hôn sự cho con, nhưng bây giờ người Dục Thân vương phủ lại nói bên ngoài có quá nhiều lời đồn đại không hay về con, họ tuy không so được với những vương phủ đang được coi trọng khác, nhưng cũng là võng thế thân vương, không thể tiếp nhận một nàng dâu có tỳ vết.” Sầm Mộ Nam nói những lời này cũng cảm thấy không đành lòng, nhưng chuyện đã vậy, không nói thì biết làm sao?
 
 “Lời đồn đại vớ vẩn gì? Sao ta không nghe thấy?” Sầm mẫu hỏi. Bên ngoài có lời đồn gì bà cũng đã nghĩ đến, nhưng có thì cũng phải hướng về phía Mộ Vân, sao lại liên quan đến Tình Lam? Đang yên đang lành liên lụy đến con bé làm gì?
 
-“Mẫu thân, nhi tử và tam đệ đã cho người tìm hiểm, đều là mấy lời đồn nhảm về danh tiết của con bé, nhưng nhi tử không ngờ Dục thân vương phủ lại tin tưởng những lời đồn đại này mà muốn từ hôn. Họ còn nói vì Lam nhi là ngoại sinh nữ của Khánh quốc công phủ chúng ta nên mới báo trước một tiếng, xem thử ý tứ của chúng ta.” Mặc dù Dục thân vương phủ là Vương phủ, Khánh quốc công phủ chỉ là quốc công phủ, nhưng hiện tại Khánh quốc công phủ đang được Hoàng thượng coi trọng, dù là Dục thân vương phủ cũng không thể tùy tiện đắc tội, bằng không việc với Triệu gia sao lại nói trước với Sầm gia bọn họ.
+“Mẫu thân, nhi tử và tam đệ đã cho người tìm hiểm, đều là mấy lời đồn nhảm về danh tiết của con bé, nhưng nhi tử không ngờ Dục Thân vương phủ lại tin tưởng những lời đồn đại này mà muốn từ hôn. Họ còn nói vì Lam nhi là ngoại sinh nữ của Khánh Quốc công phủ chúng ta nên mới báo trước một tiếng, xem thử ý tứ của chúng ta.” Mặc dù Dục Thân vương phủ là vương phủ, Khánh Quốc công phủ chỉ là quốc công phủ, nhưng hiện tại Khánh Quốc công phủ đang được Hoàng thượng coi trọng, dù là Dục Thân vương phủ cũng không thể tùy tiện đắc tội, bằng không việc với Triệu gia sao lại nói trước với Sầm gia bọn họ.
 
 Mặc dù đã nghĩ đến, nhưng khi chính tai nghe thấy lại là chuyện khác, Sầm Mộ Vân suýt chút nữa đứng không yên, nhất thời ngồi bệt trên tháp, sắc mặt tái nhợt.
 
@@ -50,7 +50,7 @@ Triệu Tình Lam vội vàng tiến đến đỡ mẫu thân nói: “Mẫu th�
 
 Thấy nữ nhi trấn an mình, Sầm Mộ Vân rất cảm động, đứa nhỏ này, bản thân gặp phải chuyện như vậy còn có thể bình tĩnh nói chuyện với nàng. Trong lòng con bé chắc rất khổ sở, nhưng lại vì nàng mà không nói ra. Nàng vậy mà không bằng nữ nhi, cái tính này quả nhiên là không tốt.
 
-“Ta nghĩ Dục thân vương phủ nếu đã cố kỵ thế lực Sầm gia chúng ta thì cứ trực tiếp cự tuyệt thôi. Nhưng không ngờ Thế tử Ninh quốc công phủ bỗng nhiên xuất hiện, nói ta không thể từ chối đề nghị của Dục thân vương, nếu Dục thân vương kiên quyết thì nhất định phải lui hôn sự này. Ta nghe xong mà buồn bực, trước kia đứa nhỏ Ninh Mặc Hiên và chúng ta không phải rất tốt sao? Đối với Lam nhi cũng vô cùng chăm sóc, tại sao hôm nay thái độ lại khác thường?” Sầm Mộ Nam cảm thấy rất là nghi hoặc, chuyện này cuối cùng là sao. Chẳng lẽ phía sau còn có âm mưu gì đó?
+“Ta nghĩ Dục Thân vương phủ nếu đã cố kỵ thế lực Sầm gia chúng ta thì cứ trực tiếp cự tuyệt thôi. Nhưng không ngờ thế tử Ninh Quốc công phủ bỗng nhiên xuất hiện, nói ta không thể từ chối đề nghị của Dục Thân vương, nếu Dục Thân vương kiên quyết thì nhất định phải lui hôn sự này. Ta nghe xong mà buồn bực, trước kia đứa nhỏ Ninh Mặc Hiên và chúng ta không phải rất tốt sao? Đối với Lam nhi cũng vô cùng chăm sóc, tại sao hôm nay thái độ lại khác thường?” Sầm Mộ Nam cảm thấy rất là nghi hoặc, chuyện này cuối cùng là sao. Chẳng lẽ phía sau còn có âm mưu gì đó?
 
 Triệu Tình Lam nghe Sầm Mộ Nam nói vậy cảm thấy an tâm hơn nhiều, xem ra những lời đồn đại này không hẳn xuất phát từ Triệu gia hay Lộ thị mà Ninh Mặc Hiên cũng có công lao trong đó. Như vậy, nàng tuy bị tổn hại chút danh dự, nhưng so với mất mạng thì tốt hơn nhiều. Được sống lại một lần nữa, nàng không muốn dẫm lên vết xe đổ ở đời trước.
 

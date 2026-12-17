@@ -1,5 +1,5 @@
 ---
-title: "[Thứ nữ thành thê] Chương 113: Dịch quận vương"
+title: "[Thứ nữ thành thê] Chương 113: Dịch Quận vương"
 slug: thu-nu-thanh-the-chuong-113
 date: 2020-04-11
 category: Truyện edit
@@ -8,7 +8,7 @@ featured: false
 excerpt: "Tô Diễm Hồng không nói, Sầm Mộ Vân lại cười, nói: “Mẫu thân cũng không cần tức giận, cũng chỉ là tiểu hài tử trong nhà, cần gì để bụng.” Sầm Mộ Vân nghe những lời này,…"
 ---
 
-## Chương 113: Dịch quận vương
+## Chương 113: Dịch Quận vương
 
 *Editor: Búnn & tử đinh hương*
 
@@ -48,17 +48,17 @@ Lúc này trong lòng Nhị phu nhân thầm thấy may mắn, cũng may Ngọc 
 
 Nói xong Sầm Mộ Vân chào mọi người rồi cùng Triệu Tình Lam ra ngoài.
 
-Ngày thứ hai Sầm phủ có khách tới cửa, là Dịch quận vương.
+Ngày thứ hai Sầm phủ có khách tới cửa, là Dịch Quận vương.
 
-Vị Dịch quận vương này hơn bốn mươi tuổi, vốn không phải hoàng thân, nhưng mấy năm trước bởi vì có công bình định, Hoàng thượng muốn ban thưởng, nhưng hắn lại quen đây đó khắp nơi, không muốn ở trong triều làm quan, cho nên được Hoàng thượng ban cho tước vị Quận vương.
+Vị Dịch Quận vương này hơn bốn mươi tuổi, vốn không phải hoàng thân, nhưng mấy năm trước bởi vì có công bình định, Hoàng thượng muốn ban thưởng, nhưng hắn lại quen đây đó khắp nơi, không muốn ở trong triều làm quan, cho nên được Hoàng thượng ban cho tước vị Quận vương.
 
 Bởi vì bình thường dù tình huống trong triều thế nào, Hoàng thượng vẫn luôn rất coi trọng vị Quận vương này, nên dù chỉ là một nhàn vương, nhưng những người trong triều lại không dám có nửa phần khinh mạn hắn. Có điều giờ vị nhàn vương này lại tự nhiên chạy tới Sầm gia, thật khiến người khác khó đoán.
 
-“Cái gì” ngươi nói Dịch quận vương tới?” Nhận được tin tức, Sầm Mộ Vân vô cùng khiếp sợ, đúng lúc lại đang ở trước mặt Triệu Tình Lam, vậy nên có chút không được tự nhiên.
+“Cái gì” ngươi nói Dịch Quận vương tới?” Nhận được tin tức, Sầm Mộ Vân vô cùng khiếp sợ, đúng lúc lại đang ở trước mặt Triệu Tình Lam, vậy nên có chút không được tự nhiên.
 
-“Mẫu thân, vị Dịch quận vương này là ai vậy? Trước kia Lam nhi không nghe nói có giao tình gì với nhà chúng ta, sao lại tự nhiên đến bái phỏng vậy?”
+“Mẫu thân, vị Dịch Quận vương này là ai vậy? Trước kia Lam nhi không nghe nói có giao tình gì với nhà chúng ta, sao lại tự nhiên đến bái phỏng vậy?”
 
-Sầm Mộ Vân nghe vậy chỉ đành nói lại cho Triệu Tình Lam thân thế của Dịch quận vương, nhưng lại không nói tại sao Dịch quận vương đến đây.
+Sầm Mộ Vân nghe vậy chỉ đành nói lại cho Triệu Tình Lam thân thế của Dịch Quận vương, nhưng lại không nói tại sao Dịch Quận vương đến đây.
 
 Triệu Tình Lam cảm thấy có chút kỳ lạ, bình thường có người tới làm gì có chuyện báo cho mẫu thân nàng, nay lại có người tới báo, thật là kỳ quái. Chẳng lẽ người này có liên quan gì với mẫu thân sao?
 
@@ -80,13 +80,13 @@ Mặc dù Triệu Tình Lam còn ít tuổi, nhưng không có nghĩa là không
 
 “Tiểu thư cũng đừng suy nghĩ nhiều nữa, chuyện rồi sẽ qua thôi, có điều sao lúc này tiểu thư lại muốn qua chỗ tiểu thư Vũ Dung vậy?” Hồng Linh thông minh đổi chủ đề.
 
-“Chúng ta không tới chỗ biểu tỷ Vũ Dung, chúng ta qua chỗ ngoại tổ mẫu nhìn vị Dịch quận vương kia, ta vẫn luôn cảm thấy sự xuất hiện của vị Dịch quận vương này có liên quan đến mẫu thân.” Triệu Tình Lam cười, nói.
+“Chúng ta không tới chỗ biểu tỷ Vũ Dung, chúng ta qua chỗ ngoại tổ mẫu nhìn vị Dịch Quận vương kia, ta vẫn luôn cảm thấy sự xuất hiện của vị Dịch Quận vương này có liên quan đến mẫu thân.” Triệu Tình Lam cười, nói.
 
 Mặc dù Hồng Linh không hiểu tại sao tự nhiên tiểu thư lại cảm thấy hứng thú với người này, nhưng nếu tiểu thư muốn đi coi thì nàng cũng không cần nhiều chuyện.
 
 Triệu Tình Lam đến cổng viện của Sầm mẫu, không tiếp tục đi vào mà chỉ đứng ở bên ngoài, núp sau một cái cây lớn nhìn vào.
 
-“Tiểu thư, người đang làm gì vậy? Không phải muốn vào coi vị Dịch quận vương này sao? Sao đến nơi rồi lại không vào?” Hồng Linh tò mò, hỏi.
+“Tiểu thư, người đang làm gì vậy? Không phải muốn vào coi vị Dịch Quận vương này sao? Sao đến nơi rồi lại không vào?” Hồng Linh tò mò, hỏi.
 
 “Ta là nữ nhi chưa xuất giá, lý nào lại chạy đi coi một ngoại nam nhân, ta đoán vị Quận vương này sẽ không ở lâu, ngồi một lát rồi sẽ rời đi thôi, cho nên đứng đây đợi một lát là được rồi.” Triệu Tình Lam vừa nói chuyện vừa để ý động tĩnh bên trong.
 
@@ -128,11 +128,11 @@ Muốn biết vị Quận vương này đến có liên quan gì đến mẫu th
 
 “Ngoại tổ mẫu, con vừa nhớ ra, lúc con tới, từ xa có thấy một người đi từ chỗ người ra, đó là ai vậy ạ?” Triệu Tình Lam làm như vô tình hỏi.
 
-“Người con thấy có lẽ là Dịch quận vương, chẳng qua là hôm nay hắn đến đây bái phỏng chút mà thôi. Trước kia vị Quận vương này cũng không có gì liên quan đến nhà chúng ta, nên chưa từng tới, con không biết cũng là bình thường.” Sầm mẫu không nghi ngờ gì, chỉ cười rồi nói.
+“Người con thấy có lẽ là Dịch Quận vương, chẳng qua là hôm nay hắn đến đây bái phỏng chút mà thôi. Trước kia vị Quận vương này cũng không có gì liên quan đến nhà chúng ta, nên chưa từng tới, con không biết cũng là bình thường.” Sầm mẫu không nghi ngờ gì, chỉ cười rồi nói.
 
 “Thì ra là thế, nói như vậy, mới rồi mẫu thân nói mệt, người không muốn gặp chính là vị Quận vương này sao?” Triệu Tình Lam thuận miệng nói.
 
-“Chính là người này, Dịch quận vương nghe tin mẫu thân con mới từ huyện Sơn Nam về nên đến, ai ngờ mẫu thân con lại trốn không gặp.” Sầm mẫu thở dài, nói.
+“Chính là người này, Dịch Quận vương nghe tin mẫu thân con mới từ huyện Sơn Nam về nên đến, ai ngờ mẫu thân con lại trốn không gặp.” Sầm mẫu thở dài, nói.
 
 “Mẫu thân xuất thân đại gia, vốn để ý cấp bậc lễ nghĩa, nói sao thì Quận vương cũng là ngoại nam nhân, mẫu thân không gặp ngài ấy cũng là bình thường.” Triệu Tình Lam vừa đấm chân cho Sầm mẫu vừa nói.
 

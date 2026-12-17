@@ -132,7 +132,7 @@ Bản thân Triệu Tình Lam cũng không có ý định nhìn tiếp cho nên 
 
 Chỉ thấy ở phía đối diện cách nàng không xa có một người đang đứng, trong một đám lưu dân mặc y phục cũ nát, người này trông thật bất đồng, giống như màu đen giữa nền tuyết trắng vậy.
 
-Đây chẳng phải là Thế tử Ninh quốc công phủ Ninh Mặc Hiên sao? Triệu Tình Lam kinh ngạc, tại sao người này lại xuất hiện ở đây cơ chứ? Lúc này huyện Sơn Nam người khác tránh còn không được, hắn là Thế tử Quốc công phủ, không an ổn ở Kinh thành thì thôi, còn chạy đến đây làm gì?
+Đây chẳng phải là thế tử Ninh Quốc công phủ Ninh Mặc Hiên sao? Triệu Tình Lam kinh ngạc, tại sao người này lại xuất hiện ở đây cơ chứ? Lúc này huyện Sơn Nam người khác tránh còn không được, hắn là thế tử Quốc công phủ, không an ổn ở Kinh thành thì thôi, còn chạy đến đây làm gì?
 
 “Quả nhiên là nàng…. nàng mặc nam trang như vậy, ta có chút không nhận ra.” Ninh Mặc Hiên cười cười tiến về phía nàng nói: “Không nghĩ đến sau khi từ biệt chúng ta lại có thể gặp nhau ở nơi như thế này.”
 
@@ -146,7 +146,7 @@ Triệu Tình Lam cũng không biết, bắt đầu từ lúc nào, bóng dáng 
 
 Ninh Mặc Hiên không nghĩ tới, mới ngày thứ hai đến huyện Sơn Nam này đã gặp được Triệu Tình Lam, vốn vẫn nghĩ muốn gặp nàng cũng cần phải mấy ngày nữa, xem ra hắn và Triệu Tình Lam quả là có duyên phận, cũng không biết duyên phận này sâu đậm đến đâu.
 
-Triệu Tình Lam vẫn luôn cảm thấy ánh mắt Ninh Mặc Hiên nhìn nàng có chút không giống, hình như bên trong đó cũng có chút tình cảm, mà cũng có thể là do nàng quá nhớ nhung hắn nên mới cảm thấy ánh mắt hắn nhìn nàng khác biệt? Triệu Tình Lam không dám khẳng định liệu nàng có nhìn nhầm hay không. Nhưng mặc kệ có nhìn nhầm hay không, nàng vẫn biết, tình cảm này của nàng chỉ có thể để ở trong lòng, dù sao nàng cũng là một nữ tử bị từ hôn, hơn nữa phụ thân chỉ là một quan viên Lục phẩm, về sau có lẽ sẽ ngày càng kém, thậm chí là bị bãi chức, nàng không xứng với Ninh Mặc Hiên, cho dù hắn có tình cảm với nàng nhưng người Ninh quốc công phủ cũng sẽ không để cho nàng vào cửa.
+Triệu Tình Lam vẫn luôn cảm thấy ánh mắt Ninh Mặc Hiên nhìn nàng có chút không giống, hình như bên trong đó cũng có chút tình cảm, mà cũng có thể là do nàng quá nhớ nhung hắn nên mới cảm thấy ánh mắt hắn nhìn nàng khác biệt? Triệu Tình Lam không dám khẳng định liệu nàng có nhìn nhầm hay không. Nhưng mặc kệ có nhìn nhầm hay không, nàng vẫn biết, tình cảm này của nàng chỉ có thể để ở trong lòng, dù sao nàng cũng là một nữ tử bị từ hôn, hơn nữa phụ thân chỉ là một quan viên Lục phẩm, về sau có lẽ sẽ ngày càng kém, thậm chí là bị bãi chức, nàng không xứng với Ninh Mặc Hiên, cho dù hắn có tình cảm với nàng nhưng người Ninh Quốc công phủ cũng sẽ không để cho nàng vào cửa.
 
 Lúc này, trong đầu Triệu Tình Lam diễn ra ngàn vạn suy nghĩ, sau đó bỗng giật mình, nàng suy nghĩ quá nhiều rồi, đây đâu phải mà những điều mà một tiểu nữ tử nên nghĩ, quả nhiên sau khi trùng sinh nàng càng ngày càng không biết xấu hổ rồi. Vì vậy vội vàng lắc lắc đầu, nói: “Ninh công tử đã đến huyện Sơn Nam này, vậy để Tình Lam tận tình tiếp đón mới phải. ”
 

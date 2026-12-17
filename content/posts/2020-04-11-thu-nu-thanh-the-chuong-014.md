@@ -22,7 +22,7 @@ Hôm nay Lộ Thị cực kỳ phách lối, nếu không cho bà ta thấy mộ
 
 “Nhị tiểu thư!” Lộ di nương cố ý đè thấp giọng nói, ý đồ nhắc nhở Triệu Tình Lam, hôm nay nàng chỉ là tiểu thư thứ xuất, giống hai nữ nhi của bà ta.
 
-“Ta biết rõ hôm nay ta không phải đại tiểu thư, nhưng Lộ di nương, bà đừng quên, cho dù ta chỉ là tiểu thư thứ xuất, ta cũng luôn là tiểu thư, luôn là chủ tử, so với di nương, nhưng địa vị cao hơn nhiều.” Triệu Tình Lam giận quá hóa cười, hóa ra đây cũng không có gì lớn, thứ xuất thì thế nào? Còn không phải cuộc sống vẫn như vậy? Chẳng lẽ nàng thành thứ xuất sẽ bị Lộ di nương ức hiếp sao?
+“Ta biết rõ hôm nay ta không phải Đại tiểu thư, nhưng Lộ di nương, bà đừng quên, cho dù ta chỉ là tiểu thư thứ xuất, ta cũng luôn là tiểu thư, luôn là chủ tử, so với di nương, nhưng địa vị cao hơn nhiều.” Triệu Tình Lam giận quá hóa cười, hóa ra đây cũng không có gì lớn, thứ xuất thì thế nào? Còn không phải cuộc sống vẫn như vậy? Chẳng lẽ nàng thành thứ xuất sẽ bị Lộ di nương ức hiếp sao?
 
 “Ngươi ——” Lộ di nương tức giận mặt đỏ rần, bà ta thật sự không nghĩ tới, vào lúc này Triệu Tình Lam lại có thể khí định thần nhàn nói ra những lời này, không phải bình thường nha đầu này rất yếu đuối sao? Lúc này trải qua biến cố như vậy, tại sao nàng ta không tìm cái chết, ngược lại làm hư chuyện tốt của bà ta nhiều lần? Đây là Triệu Tình Lam trước đó sao?
 
@@ -30,11 +30,11 @@ Hôm nay Lộ Thị cực kỳ phách lối, nếu không cho bà ta thấy mộ
 
 Triệu Tình Lam còn tưởng rằng mình cao cao tại thượng sao? Còn tưởng rằng mẫu thân ruột của nàng ta là đương gia của Hầu phủ này sao? Chẳng lẽ nàng ta vẫn còn ôm ảo tưởng sống qua ngày? Nàng ta không biết hiện tại mẫu tử các nàng gặp phải tình huống gì sao? Chẳng lẽ nàng ta cho là cho dù mẫu thân của nàng ta là Quý Thiếp thì có thể cao quý hơn mẫu thân nàng ta (TTY) rồi hả? Triệu Tình Lam thật là ngu, cũng không ngẫm lại giữa một quý thiếp phải thanh đăng cổ phật và một tiện thiếp sống sờ sờ, bất kỳ một người bình thường nào cũng sẽ chọn ai?
 
-Không có chủ nhân trong nhà này che chở, cuộc sống sau này của mẫu tử các nàng thật khó có thể tưởng tượng. Triệu Tình Yên tưởng tượng đến lúc thân phận của nàng ta và Triệu Tình Lam đổi chỗ, đã nhiều năm như vậy, rốt cuộc nàng ta có thể hãnh diện, nếu như di nương nàng ta còn có thể khiến phụ thân giúp phù chính, cuộc sống của nàng ta lại thật sự không có gì tiếc nuối. A, không, nàng ta còn phải gả cho Thế tử Dục Thân Vương Phủ, nếu không vẫn có một chút xíu tiếc nuối.
+Không có chủ nhân trong nhà này che chở, cuộc sống sau này của mẫu tử các nàng thật khó có thể tưởng tượng. Triệu Tình Yên tưởng tượng đến lúc thân phận của nàng ta và Triệu Tình Lam đổi chỗ, đã nhiều năm như vậy, rốt cuộc nàng ta có thể hãnh diện, nếu như di nương nàng ta còn có thể khiến phụ thân giúp phù chính, cuộc sống của nàng ta lại thật sự không có gì tiếc nuối. A, không, nàng ta còn phải gả cho thế tử Dục Thân vương phủ, nếu không vẫn có một chút xíu tiếc nuối.
 
 Đối với suy nghĩ của Triệu Tình Yên, dĩ nhiên lúc này Triệu Tình Lam có thể hiểu rõ, cho nên khóe miệng chỉ kéo lên một nụ cười lạnh lùng, dĩ nhiên nàng muốn thành toàn cho suy nghĩ của nàng ta, nhưng thành toàn không bao gồm những thứ đồ cưới của mẫu thân mà họ muốn cướp đoạt bên trong đó.
 
-“Bảo vệ những thứ này thật tốt cho ta, đây cũng không phải là đồ của Hầu phủ, mà là mẫu thân ta mang từ Khánh quốc công phủ tới, ai cũng không có quyền chiếm đoạt.” Triệu Tình Lam nói với bọn hạ nhân sau lưng nàng.
+“Bảo vệ những thứ này thật tốt cho ta, đây cũng không phải là đồ của Hầu phủ, mà là mẫu thân ta mang từ Khánh Quốc công phủ tới, ai cũng không có quyền chiếm đoạt.” Triệu Tình Lam nói với bọn hạ nhân sau lưng nàng.
 
 Nhưng lúc này bọn hạ nhân cũng hơi chần chờ, dù sao vì một phu nhân đã thất thế mà đắc tội Lộ di nương trên đầu quả tim lão gia thì thật sự không lý trí, vì vậy những người này cũng đang suy nghĩ, bằng không trực tiếp mặc cho Lộ di nương lấy đi những thứ đồ này thôi.
 
@@ -56,7 +56,7 @@ Lộ di nương không ngờ lúc này Sầm Mộ Vân còn dám cãi lại bà 
 
 Mọi người thấy Triệu Tình Lam gần như đều sợ ngây người, thật sự không ngờ đến, tiểu thư luôn luôn nhu nhược lại có thể biết động thủ đánh người, hơn nữa còn đánh người trong lòng lão gia để ý nhất, thậm chí trong lòng vài người bắt đầu âm thầm lo lắng, lần này sợ là tiểu thư sẽ chọc giận lão gia. Dù lão thái thái thích nàng nhưng chỉ sợ cũng không tiện nói thêm cái gì.
 
-“Triệu Tình Lam, ngươi lại dám đánh ta?” Lộ di nương cũng không ngờ Triệu Tình Lam sẽ đột nhiên ra tay, cho dù trước kia khi nàng ta là đại tiểu thư cao cao tại thượng cũng chưa từng động thủ đánh bà ta, ngược lại hôm nay lá gan dài ra rồi hả? Chẳng lẽ là bình nứt không sợ bể sao? Nếu như vậy sẽ để cho nàng ta biết, không thể đắc tội với bà.
+“Triệu Tình Lam, ngươi lại dám đánh ta?” Lộ di nương cũng không ngờ Triệu Tình Lam sẽ đột nhiên ra tay, cho dù trước kia khi nàng ta là Đại tiểu thư cao cao tại thượng cũng chưa từng động thủ đánh bà ta, ngược lại hôm nay lá gan dài ra rồi hả? Chẳng lẽ là bình nứt không sợ bể sao? Nếu như vậy sẽ để cho nàng ta biết, không thể đắc tội với bà.
 
 “Bốp!” Không ngờ đáp lễ Lộ di nương lại là một cái tát: “Bây giờ Hầu phủ càng ngày càng không có quy củ rồi, bắt đầu từ lúc nào, di nương có thể gọi thẳng tên của tiểu thư? Tương lai ngay cả nha đầu gã sai vặt cũng có học theo gọi thẳng tên tuổi của chủ tử hay sao? Nếu chuyện hôm nay bà không có quy củ, bị người khác phát hiện, chẳng phải Hầu phủ ta bị cười nhạo rồi hả?”
 
@@ -72,7 +72,7 @@ Nói xong, Triệu Tình Yên vọt tới bên người Sầm Mộ Vân, giơ ta
 
 “Ngươi còn hỏi ta? Ta có lý do gì mà phải trả lời ngươi… chính ngươi cũng nhìn không ra được rốt cuộc di nương của ngươi đã làm sai điều gì sao? Còn cần ta dạy cho ngươi?” Sao Triệu Tình Lam có thể có giọng điệu tốt đối với Triệu Tình Yên đây?
 
-“Ngươi được đấy nhị tiểu thư, hôm nay vẫn điêu ngoa tùy hứng không nói đạo lý như vậy, mặc kệ nói thế nào, ta cũng là người trong phòng của lão gia, sao ngươi có thể nói đánh thì đánh? Hơn nữa, ta chỉ là một di nương, ngươi đánh cũng đánh rồi, nhưng ngươi không thể ngay cả muội muội của ngươi cũng đánh, mặc kệ nói thế nào, tam tiểu thư và ngươi đều cùng một phụ thân sinh ra, ngươi hận ta thì cũng thôi đi, không cần liên lụy tới Tam tiểu thư.” Đột nhiên Lộ thị nói như thế.
+“Ngươi được đấy Nhị tiểu thư, hôm nay vẫn điêu ngoa tùy hứng không nói đạo lý như vậy, mặc kệ nói thế nào, ta cũng là người trong phòng của lão gia, sao ngươi có thể nói đánh thì đánh? Hơn nữa, ta chỉ là một di nương, ngươi đánh cũng đánh rồi, nhưng ngươi không thể ngay cả muội muội của ngươi cũng đánh, mặc kệ nói thế nào, Tam tiểu thư và ngươi đều cùng một phụ thân sinh ra, ngươi hận ta thì cũng thôi đi, không cần liên lụy tới Tam tiểu thư.” Đột nhiên Lộ thị nói như thế.
 
 “Nghịch nữ lớn mật, ngươi lại còn dám làm xằng làm bậy như vậy!” Ngay sau đó cũng chỉ là tiếng quát to của Triệu Tĩnh Nguyên.
 

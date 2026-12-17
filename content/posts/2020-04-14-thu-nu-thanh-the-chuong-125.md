@@ -17,13 +17,13 @@ Editor: Nhạc Ny
 
 “Nhanh như vậy đã tới rồi?” Triệu Tình Lam cảm thấy có chút bàng hoàng, mặc dù nói Dịch Quận vương phủ đã là nhà của mẫu thân nàng, nhưng chung quy cũng không phải nhà nàng. Nghĩ đến việc sắp phải đi đến một nơi hoàn toàn xa lạ, Triệu Tình Lam có chút không được tự nhiên. Nhưng dù nói thế nào, hành động lần này của Dịch Quận vương là suy nghĩ cho nàng và mẫu thân, nàng cũng không thể không biết điều.
 
-“Tiểu thư, còn mấy ngày nữa chính là ngày đại hôn cúa tiểu thư rồi, có lẽ Vương Gia cũng muốn Vương Phi được an tâm đi.” Hồng Linh vừa giúp đỡ Tình Lam phủ thêm áo khoát vừa nói.
+“Tiểu thư, còn mấy ngày nữa chính là ngày đại hôn cúa tiểu thư rồi, có lẽ Vương gia cũng muốn Vương phi được an tâm đi.” Hồng Linh vừa giúp đỡ Tình Lam phủ thêm áo khoát vừa nói.
 
 “Cũng không biết là người nào đến”
 
 “Ngược lại không thấy nhắc đến, chỉ nói là mời tiểu thư đến phòng lão thái quân.” Thúy Vũ cũng không biết, hai ngày nay bận rộn sự tình của tiểu thư, đối với chuyện bên ngoài cũng không để ý đến.
 
-“Tiểu thư đến gặp chẳng phải sẽ biết rồi sao. Dù sao nếu Vương Gia đau lòng tiểu thư, người Vương Phủ cũng không thể coi thường tiểu thư đi.” Hồng Linh biết trong lòng tiểu thư nhà mình có chút không dễ chịu, vì vậy nhẹ nhàng khuyên nhủ.
+“Tiểu thư đến gặp chẳng phải sẽ biết rồi sao. Dù sao nếu Vương gia đau lòng tiểu thư, người Vương phủ cũng không thể coi thường tiểu thư đi.” Hồng Linh biết trong lòng tiểu thư nhà mình có chút không dễ chịu, vì vậy nhẹ nhàng khuyên nhủ.
 
 Triệu Tình Lam nghe xong cũng gật đầu. Tốt xấu gì nàng vì mẫu thân mới đồng ý xuất giá từ Vương phủ, nếu không nàng tình nguyện xuất giá từ khuê phòng trước kia của mẫu thân. Thế nhưng ngoại tổ mẫu nói không sai, dù sao xuất giá từ tiểu viện kia của Khánh Quốc công phủ cũng không thể nào có thể diện bằng xuất giá từ Vương phủ. Cái này vừa là thể diện của nàng, vừa là thể diện của mẫu thân. Nếu việc này đối với tất cả mọi người đều là việc tốt, cớ sao nàng lại không làm?
 

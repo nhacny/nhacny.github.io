@@ -26,13 +26,13 @@ Không nói đến, lúc phu nhân còn ở Triệu gia đối xử với bà v�
 
 “Được rồi, ngươi đứng lên đi.” Sầm mẫu thấy lão ma ma này là người biết lễ tiết, trong lòng cũng cảm thấy tốt hơn, vì thế giọng nói cũng trở nên hòa hoãn.
 
-Lưu ma ma thấy Sầm mẫu nói chuyện khách khí như vậy, cảm thấy so với lão thái quân nhà bà tốt hơn nhiều lắm, khó trách tính tình của phu nhân và tam tiểu thư lại tốt đến vậy, rất có gia giáo, chỉ tiếc Triệu gia vô phúc, không giữ được phu nhân mới để mọi chuyện xảy ra đến nước này. Bằng không Triệu gia vẫn sẽ phong quang như trước, đâu đến nỗi giống hiện giờ.
+Lưu ma ma thấy Sầm mẫu nói chuyện khách khí như vậy, cảm thấy so với lão thái quân nhà bà tốt hơn nhiều lắm, khó trách tính tình của phu nhân và Tam tiểu thư lại tốt đến vậy, rất có gia giáo, chỉ tiếc Triệu gia vô phúc, không giữ được phu nhân mới để mọi chuyện xảy ra đến nước này. Bằng không Triệu gia vẫn sẽ phong quang như trước, đâu đến nỗi giống hiện giờ.
 
 “Tại ơn lão thái quân! Hôm nay nô tỳ tới là theo lời lão thái quân nhà nô tỳ mời Lam tiểu thư về phủ. Lão thái quân nhà nô tỳ có nói, sáng sớm mai sẽ cho người đến đón Lam tiểu thư trở về, phiền tiểu thư chuẩn bị một chút, kẻo lỡ thời gian.” Lưu ma ma vừa cười vừa nói hết những lời cần truyền đạt, còn những lời khác của lão thái quân nhà bà thì không cần vội, mà cũng chẳng cần phải nói nữa, khỏi phải làm phu nhân thêm bận lòng.
 
 “Được rồi, ngươi trở về nói với lão thái quân nhà ngươi, hiện Lam nhi ở nhà chúng ta, cũng không nên làm phiền các ngươi cho người đến đón, việc này cũng không phức tạp gì, ta sẽ cho người chuẩn bị xe, sáng mai đưa con bé qua đó, lão thái quân nhà ngươi chỉ cần ở nhà đợi là được.” Sầm mẫu cười nói với Lưu ma ma.
 
-Hiện giờ Chu thị còn khách khí với Tình Lam đoán chừng là do chuyện ở Hương Tất cư còn chưa truyền đến tai người Triệu gia, Triệu gia vẫn cho rằng Tình Lam là Thế tử phi tương lai của Dục thân vương phủ nên mới khách khí, như vậy bà muốn đưa người qua hẳn họ sẽ không từ chối.
+Hiện giờ Chu thị còn khách khí với Tình Lam đoán chừng là do chuyện ở Hương Tất cư còn chưa truyền đến tai người Triệu gia, Triệu gia vẫn cho rằng Tình Lam là thế tử phi tương lai của Dục Thân vương phủ nên mới khách khí, như vậy bà muốn đưa người qua hẳn họ sẽ không từ chối.
 
 “Dạ, nô tỳ đã biết!” Lưu ma ma cười nói: “Đã như vậy, nô tỳ xin trở về phục mệnh.”
 
@@ -52,6 +52,6 @@ Triệu Tình Lam đến quỳ bên cạnh Sầm mẫu, nói: “Ngoại tổ m�
 
 “Lam nhi nói phải, giờ con đã không phải là một hài tử, tất nhiên có thể tự chăm sóc tốt cho bản thân mình. Huống chi chỉ cần là còn sống là còn có thể gặp lại. Đại tức phụ, ngươi sai người chuẩn bị một bàn tiệc, tối nay toàn gia chúng ta cùng ăn một bữa.” Sầm mẫu gượng cười nói.
 
-Nhưng trong lòng Sầm mẫu sao lại không hiểu? Cái khiến Triệu gia cố kỵ không phải ở việc Lam nhi là cốt nhục nhà họ mà là bởi Lam nhi là Thế tử phi tương lai của Dục thân vương phủ, là điểm tựa cuối cùng của Triệu gia bọn họ, đến khi bọn họ biết Lam nhi đã từ hôn với Sở Ly U, cục diện chắc chắn sẽ thay đổi.
+Nhưng trong lòng Sầm mẫu sao lại không hiểu? Cái khiến Triệu gia cố kỵ không phải ở việc Lam nhi là cốt nhục nhà họ mà là bởi Lam nhi là thế tử phi tương lai của Dục Thân vương phủ, là điểm tựa cuối cùng của Triệu gia bọn họ, đến khi bọn họ biết Lam nhi đã từ hôn với Sở Ly U, cục diện chắc chắn sẽ thay đổi.
 
 Sáng sớm ngày hôm sau, Sầm mẫu sai người chuẩn bị xe ngựa đưa Triệu Tình Lam và mấy nha hoàn trở về. Ngay khi nàng vừa vào cửa, bên phía Chu thị đã có người báo tin: “Lão thái thái, Lam tiểu thư đã trở về.”

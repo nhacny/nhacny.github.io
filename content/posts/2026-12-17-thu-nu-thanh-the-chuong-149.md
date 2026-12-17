@@ -20,7 +20,7 @@ Sầm Mộ Vân hôm nay sở dĩ nhận lời mời đến, một là để th�
 
 Thục Nghi sao lại không hiểu tâm tư người làm mẹ của Sầm Mộ Vân. Vốn bà cũng muốn để hai mẹ con nói thêm vài câu, nào ngờ bận rộn mãi đến tận lúc này, chẳng có lúc nào rảnh, bởi vậy chỉ đành giữ Sầm Mộ Vân ở lại dùng bữa tối.
 
-Sầm Mộ Vân sao chịu nhận lời, chỉ một mực từ chối, nhất quyết phải đi. Thục Nghi cố giữ không được, đành tiễn nàng ra ngoài. Triệu Tình Lam bao lâu nay mới khó khăn gặp được mẫu thân, vậy mà đến hai câu tâm sự cũng chưa nói được, mẫu thân đã phải đi rồi, tự nhiên trong lòng không nỡ. Nhưng nàng cũng biết, hôm nay dù thế nào nàng cũng không thể nói chuyện riêng với mẫu thân được, chỉ có thể đợi hôm nào rảnh rỗi đến Vương phủ thăm mẫu thân mới có cơ hội, bởi vậy đành tiễn mẫu thân đi.
+Sầm Mộ Vân sao chịu nhận lời, chỉ một mực từ chối, nhất quyết phải đi. Thục Nghi cố giữ không được, đành tiễn nàng ra ngoài. Triệu Tình Lam bao lâu nay mới khó khăn gặp được mẫu thân, vậy mà đến hai câu tâm sự cũng chưa nói được, mẫu thân đã phải đi rồi, tự nhiên trong lòng không nỡ. Nhưng nàng cũng biết, hôm nay dù thế nào nàng cũng không thể nói chuyện riêng với mẫu thân được, chỉ có thể đợi hôm nào rảnh rỗi đến vương phủ thăm mẫu thân mới có cơ hội, bởi vậy đành tiễn mẫu thân đi.
 
 Bên này Sầm Mộ Vân vừa lên xe ngựa, đã thấy Tam cô thái thái dẫn hai nữ nhi muốn ra về.
 

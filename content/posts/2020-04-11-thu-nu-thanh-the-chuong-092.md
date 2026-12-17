@@ -62,7 +62,7 @@ Lần này thì Xảo Nguyên có thể chắc chắn, Nhị tiểu thư đang g
 
 Xảo Nguyên có một khả năng, đó là trí nhớ vô cùng tốt, chỉ cần thấy qua là có thể hồi tưởng lại. Chốc lát sau đã nghĩ ra, người không có ở đây chỉ có một người, đó chính là nha đầu Nguyệt Minh. Mặc dù nha đầu đó đi theo lão thái quân nhưng ai cũng biết đó là nha đầu nương nương trong cung thưởng cho Triệu Tình Lam, có thể thấy được, hôm nay chính là nha đầu này thay Triệu Tình Lam giúp nàng.
 
-Mặc dù hiện tại Nhị tiểu thư không còn là nữ nhi của chính thê, nhưng trong số các nữ nhi Triệu gia, nàng vẫn là người có thân phận cao quý nhất, dù sao địa vị của mẫu thân cũng quyết định thân phận của hài tử, nói gì thì nói, Nhị tiểu thư vẫn là ngoại tôn nữ của Khánh quốc công phủ, là biểu muội của đương kim Tĩnh vương phi.
+Mặc dù hiện tại Nhị tiểu thư không còn là nữ nhi của chính thê, nhưng trong số các nữ nhi Triệu gia, nàng vẫn là người có thân phận cao quý nhất, dù sao địa vị của mẫu thân cũng quyết định thân phận của hài tử, nói gì thì nói, Nhị tiểu thư vẫn là ngoại tôn nữ của Khánh Quốc công phủ, là biểu muội của đương kim Tĩnh Vương phi.
 
 “Lão thái quân, ngài phải làm chủ cho thiếp thân, thiếp thân không thể cứ để cho người khác vu oan như vậy, ngay cả nha đầu bên người cũng thiếu chút nữa vị người ta mơ mơ hồ hồ vu oan.” Bởi vì sau lưng có người ủng hộ cho nên lúc này dũng khí của Xảo Nguyên tăng lên không ít, lập tức quỳ xuống cầu xin Chu thị.
 

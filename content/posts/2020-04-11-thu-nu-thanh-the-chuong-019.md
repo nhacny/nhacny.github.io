@@ -22,11 +22,11 @@ Triệu Tình Lam cảm thấy có lẽ Chu thị có ba phần đau lòng với
 
 “Đứa nhỏ này, sao nãi nãi không ở đây một lát lại xảy ra nhiều chuyện như vậy? Mẫu thân phải đi, mà con cũng không nói vài câu khuyên nhủ.” Chu thị kéo tay Triệu Tình Lam cười nói, nhưng nụ cười này thật sự miễn cưỡng.
 
-Chu thị sống hơn nửa đời người, tự nhiên đã gặp không ít chuyện, nhất là chuyện trong đại trạch càng thuộc trong lòng bàn tay. Bây giờ nhà mình gặp chuyện không hay, Khánh Quốc công phủ đã ra mặt can thiệp, bản thân bà ta phải che chở cháu gái thật tốt, nếu không lúc này chỉ sợ hầu phủ sẽ có tai họa ngập đầu.
+Chu thị sống hơn nửa đời người, tự nhiên đã gặp không ít chuyện, nhất là chuyện trong đại trạch càng thuộc trong lòng bàn tay. Bây giờ nhà mình gặp chuyện không hay, Khánh Quốc công phủ đã ra mặt can thiệp, bản thân bà ta phải che chở cháu gái thật tốt, nếu không lúc này chỉ sợ Hầu phủ sẽ có tai họa ngập đầu.
 
-Thì ra, trước đó Chu thị đã sớm nghe được bên cạnh có chuyện, nhưng nghĩ tới mặt mũi của nhi tử nên không tiện qua, sau lại nghe nói Sầm Mộ Nam xông vào trong phủ, cũng không quan tâm nhiều. Mãi cho đến khi nghe Triệu Tĩnh Lam nghe nói nam nhân bị phái đi tìm ở cửa đông được Nhị lão gia khánh quốc công phủ cứu đi, mới vội vội vàng vàng chạy tới.
+Thì ra, trước đó Chu thị đã sớm nghe được bên cạnh có chuyện, nhưng nghĩ tới mặt mũi của nhi tử nên không tiện qua, sau lại nghe nói Sầm Mộ Nam xông vào trong phủ, cũng không quan tâm nhiều. Mãi cho đến khi nghe Triệu Tĩnh Lam nghe nói nam nhân bị phái đi tìm ở cửa đông được Nhị lão gia Khánh Quốc công phủ cứu đi, mới vội vội vàng vàng chạy tới.
 
-Lúc Sầm Mộ Nam sắp đi có nói một câu gì? Nói là tự nhiên sẽ có người đến xử lý chuyện hầu phủ, thì có thể thấy được hắn biết được tin tức gì đó, kể từ đó, Triệu Tình Lam trở thành hi vọng cuối cùng cứu hầu phủ, chỉ ngóng trông Sầm gia sẽ nhớ tới huynh muội Triệu Tình Lam và Triệu Thanh Phong mà thủ hạ lưu tình với Triệu gia. Đây là do con trai không tốt của bà ta, mê luyến nữ nhân tới nông nổi kia mới có thể có tai họa như vậy.
+Lúc Sầm Mộ Nam sắp đi có nói một câu gì? Nói là tự nhiên sẽ có người đến xử lý chuyện Hầu phủ, thì có thể thấy được hắn biết được tin tức gì đó, kể từ đó, Triệu Tình Lam trở thành hi vọng cuối cùng cứu Hầu phủ, chỉ ngóng trông Sầm gia sẽ nhớ tới huynh muội Triệu Tình Lam và Triệu Thanh Phong mà thủ hạ lưu tình với Triệu gia. Đây là do con trai không tốt của bà ta, mê luyến nữ nhân tới nông nổi kia mới có thể có tai họa như vậy.
 
 “Nãi nãi, chuyện này người không nên hỏi Lam Nhi, người muốn hỏi thì nên hỏi phụ thân thôi.” Triệu Tình Lam đoán, Chu thị vội vàng chạy tới đây, tự nhiên là đã biết chuyện gì, nếu không thì sau chuyện như vậy mà còn có sắc mặt tốt với mình, cộng thêm vừa rồi nghe thấy câu nói không cần thiết của mẫu thân mà vẫn không nói gì, ngay cả một câu trách cứ cũng không có.
 

@@ -5,14 +5,14 @@ date: 2020-04-11
 category: Truyện edit
 section: truyen-edit
 featured: false
-excerpt: "Sáng sớm hôm sau, Lâm Miện còn không chờ ăn điểm tâm, từ sớm đã mang theo thư của Ninh Mặc Hiên lên đường, hắn vốn tưởng thư này gửi tới Ninh quốc công phủ, nhưng không…"
+excerpt: "Sáng sớm hôm sau, Lâm Miện còn không chờ ăn điểm tâm, từ sớm đã mang theo thư của Ninh Mặc Hiên lên đường, hắn vốn tưởng thư này gửi tới Ninh Quốc công phủ, nhưng không…"
 ---
 
 ## Chương 97: Bệnh tình chậm lại
 
 *Editor: Búnn & tử đinh hương*
 
-Sáng sớm hôm sau, Lâm Miện còn không chờ ăn điểm tâm, từ sớm đã mang theo thư của Ninh Mặc Hiên lên đường, hắn vốn tưởng thư này gửi tới Ninh quốc công phủ, nhưng không ngờ lại là một địa chỉ xa lạ, có điều thế tử làm gì hẳn đều có lý do cả nên hắn cũng không thắc mắc.
+Sáng sớm hôm sau, Lâm Miện còn không chờ ăn điểm tâm, từ sớm đã mang theo thư của Ninh Mặc Hiên lên đường, hắn vốn tưởng thư này gửi tới Ninh Quốc công phủ, nhưng không ngờ lại là một địa chỉ xa lạ, có điều thế tử làm gì hẳn đều có lý do cả nên hắn cũng không thắc mắc.
 
 “Hiện giờ bên ngoài giá đồ thật đắt, nếu cứ tiếp tục như vậy thật không biết sẽ có bao nhiêu người không có cái để ăn đây.” Nguyệt Minh đang quét sân thì thấy Thúy Vũ cầm giỏ đi tới, trề môi nói. Trong giỏ dù có chút đồ ăn, nhưng cũng không tính là nhiều, coi nhu là tạm đủ cho mấy người bọn họ.
 
@@ -172,9 +172,9 @@ Lúc này mấy nha đầu lại vào trong phòng.
 
 “Lam nhi, giờ muội cũng đã thấy rồi đó, lúc chúng ta rời đi ta đã để cho mấy nha đầu này mang đi hết những thứ cần mang. Ý của ta là đợi đến khi muội khá hơn, dịch bệnh ở đây cũng đã được khống chế, ta sẽ mang theo muội về Kinh thành, không ở lại cái địa phương này nữa.” Ninh Mặc Hiên nói ra ý tưởng trong lòng.
 
-“Ý này của Ninh thế tử thật hay, chúng nô tỳ cũng đã sớm không muốn chờ nữa, về Kinh thành hay Khánh quốc công phủ tìm cô nãi nãi đều được cả.” Nguyệt Hoa gật đầu tỏ ý tán thành.
+“Ý này của Ninh thế tử thật hay, chúng nô tỳ cũng đã sớm không muốn chờ nữa, về Kinh thành hay Khánh Quốc công phủ tìm cô nãi nãi đều được cả.” Nguyệt Hoa gật đầu tỏ ý tán thành.
 
-Nếu tiểu thư ở Khánh quốc công phủ thì đâu đến nỗi phải chịu nhiều ủy khuất như vậy, nếu cô nãi nãi biết thì sẽ đau lòng thành cái dạng gì đây.
+Nếu tiểu thư ở Khánh Quốc công phủ thì đâu đến nỗi phải chịu nhiều ủy khuất như vậy, nếu cô nãi nãi biết thì sẽ đau lòng thành cái dạng gì đây.
 
 “Điều này không được, chuyện khác thì thôi đi, nhưng nếu muội đi theo đại ca, chỉ e Triệu gia khó mà chịu để yên, không biết chừng còn đâm đơn kiện, nói huynh bắt cóc ta rồi bỏ trốn.” Triệu Tình Lam kéo khóe miệng, cười lạnh nói.
 
@@ -182,8 +182,8 @@ Thúy Vũ thấy Triệu Tình Lam nói vậy, cười nói: “Sẽ không đ�
 
 “Ta nghĩ phụ thân muội nhiều nhất cũng chỉ dám nói lần này muội nhiễm bệnh dịch không cứu chữa được, sau đó chôn đại một cái quan tài, coi như nữ nhi là muội đã chết ở cái huyện Sơn Nam này thôi. Nói gì thì nói, hắn cũng không thể khiến muội phải sống trong tiếng xấu cả đời được.” Ninh Mặc Hiên nghĩ tới hậu quả nghiêm trọng nhất, nhưng cũng chỉ đến mức như vậy mà thôi. Danh dự của một nữ hài tử vô cùng quan trọng, Triệu gia sẽ không thể thực sự không quan tâm được.
 
-Triệu Tình Lam cười nói: “Thời gian dài như vậy, muội cũng coi như là hiểu được phụ thân, mặc dù nói muội bỏ trốn khiến cho hắn mất mặt, nhưng nếu điều đó có thể khiến cho muội không thoải mái, có thể khiến cho mẫu thân bị thương tổn thì hắn sẽ không ngại ngần mà vui vẻ làm tiếp. Huống hồ vấn đề thể diện của muội đối với hắn mà nói quả thực không đáng một đồng, tương lai muội sống như thế nào hoàn toàn không liên quan gì đến họ. Hơn nữa chuyện này còn có thể liên lụy đến Ninh quốc công phủ, nói không chừng đến lúc đó Ninh quốc công phủ vì đè xuống chuyện này mà phải nhận lời giúp hắn một chút, để hắn trở lại Kinh thành. Bỏ qua một chút thể diện để thu lại lợi ích như vậy, sao hắn lại không làm chứ?”
+Triệu Tình Lam cười nói: “Thời gian dài như vậy, muội cũng coi như là hiểu được phụ thân, mặc dù nói muội bỏ trốn khiến cho hắn mất mặt, nhưng nếu điều đó có thể khiến cho muội không thoải mái, có thể khiến cho mẫu thân bị thương tổn thì hắn sẽ không ngại ngần mà vui vẻ làm tiếp. Huống hồ vấn đề thể diện của muội đối với hắn mà nói quả thực không đáng một đồng, tương lai muội sống như thế nào hoàn toàn không liên quan gì đến họ. Hơn nữa chuyện này còn có thể liên lụy đến Ninh Quốc công phủ, nói không chừng đến lúc đó Ninh Quốc công phủ vì đè xuống chuyện này mà phải nhận lời giúp hắn một chút, để hắn trở lại Kinh thành. Bỏ qua một chút thể diện để thu lại lợi ích như vậy, sao hắn lại không làm chứ?”
 
-Ninh Mặc Hiên nghĩ một chút, xem ra hắn suy nghĩ quá đơn giản rồi, nói không chừng Triệu Tĩnh Nguyên sẽ dùng chuyện này tới uy hiếp cha, uy hiếp Khánh quốc công phủ, bắt bọn họ giúp hắn phục hồi nguyên chức. Ngay cả sống chết của nữ nhi hắn còn không quan tâm, thì làm sao còn để ý danh dự của nàng chứ? Xem ra muốn tính toán tốt hơn, vẫn phải đợi thêm mấy ngày, xem Kinh thành truyền đến tin tức gì đã.
+Ninh Mặc Hiên nghĩ một chút, xem ra hắn suy nghĩ quá đơn giản rồi, nói không chừng Triệu Tĩnh Nguyên sẽ dùng chuyện này tới uy hiếp cha, uy hiếp Khánh Quốc công phủ, bắt bọn họ giúp hắn phục hồi nguyên chức. Ngay cả sống chết của nữ nhi hắn còn không quan tâm, thì làm sao còn để ý danh dự của nàng chứ? Xem ra muốn tính toán tốt hơn, vẫn phải đợi thêm mấy ngày, xem Kinh thành truyền đến tin tức gì đã.
 
 Hết chương 97!

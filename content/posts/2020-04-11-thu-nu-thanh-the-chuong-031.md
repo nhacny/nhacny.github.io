@@ -18,13 +18,13 @@ Quả nhiên tiểu thư Triệu gia không giống những nhà khác, khó tr�
 
 Thúy Vũ nhanh tay lẹ mắt vội vàng tiến lên rót cho Ninh Mặc Hiên một ly trà, Ninh Mặc Hiên cũng không khách khí, bưng ly trà cẩn thận thưởng thức: “Đây là vân vụ Hoàng Sơn, bản thế tử cũng rất thích.”
 
-“Khó được Thế tử thích, âu cũng là phúc khí của trà này.” Triệu Tình Lam cười cười nói.
+“Khó được thế tử thích, âu cũng là phúc khí của trà này.” Triệu Tình Lam cười cười nói.
 
-Nhưng dưới con mắt bình thản khó có thể che giấu được kinh ngạc đối với Ninh Thế tử, mặc dù đã sống qua một đời, cũng nghe không ít những lời đồn đãi liên quan đến Ninh Mặc Hiên, nhưng dù sao cũng chưa từng nhìn thấy tận mắt, lúc này mới coi như là lần đầu tiên.
+Nhưng dưới con mắt bình thản khó có thể che giấu được kinh ngạc đối với Ninh thế tử, mặc dù đã sống qua một đời, cũng nghe không ít những lời đồn đãi liên quan đến Ninh Mặc Hiên, nhưng dù sao cũng chưa từng nhìn thấy tận mắt, lúc này mới coi như là lần đầu tiên.
 
 Trong lòng Triệu Tình Lam cũng tán thưởng Ninh thế tử rất nhiều, nam tử ôn nhuận như ngọc như vậy, thần thái tuyệt luân như vậy, quả nhiên còn nhiều hơn lời đồn đãi mấy phần. Chẳng qua là không biết cuối cùng tiểu thư nhà nào có phúc khí có thể làm bạn cả đời với một nam tử như vậy. Chắc hẳn hắn không phải là ngoại người bạc tình, cho nên phu quân trong mộng sẽ không cô phụ thê tử của mình mới phải.
 
-Suy nghĩ những điều này, Triệu Tình Lam lại nghĩ tới thời điểm mình ở Dục thân vương phủ trong quá khứ, bây giờ nhớ tới điểm này vẫn khiến nàng khiếp sợ như cũ, nhưng trên mặt cũng không nhiều thêm chút hoảng sợ cùng sợ hãi nào. Không, cả đời này mình cũng không thể giẫm lên vết xe đổ, cho nên mình phải mau nghĩ biện pháp tránh khỏi số mạng này mới đúng.
+Suy nghĩ những điều này, Triệu Tình Lam lại nghĩ tới thời điểm mình ở Dục Thân vương phủ trong quá khứ, bây giờ nhớ tới điểm này vẫn khiến nàng khiếp sợ như cũ, nhưng trên mặt cũng không nhiều thêm chút hoảng sợ cùng sợ hãi nào. Không, cả đời này mình cũng không thể giẫm lên vết xe đổ, cho nên mình phải mau nghĩ biện pháp tránh khỏi số mạng này mới đúng.
 
 Mặc dù Ninh Mặc Hiên đang thưởng thức trà, nhưng khóe mắt vẫn không nhịn được liếc về phía Triệu Tình Lam, nhìn sắc mặt tiểu cô nương trước mặt chợt biến chuyển, cũng không biết rốt cuộc nàng đang nghĩ tới điều gì, mà tại sao lại có cảm giác đau thương và sợ hãi như vậy? Chẳng lẽ tiểu cô nương này đã trải qua chuyện gì mà mình chưa nghe nói sao?
 
@@ -44,7 +44,7 @@ Triệu Tình Lam chỉ cười rồi nói biện pháp của mình cho Ninh M�
 
 “Quả nhiên là thần kỳ, thì ra chỉ dùng đồ đơn giản như vậy mà có thể lừa tới lừa lui như vậy. Nay bản thế tử cũng coi như là có thêm kiến thức.”
 
-“Chỉ là chút tài mọn thôi, không đáng để nhắc tới, nếu không làm sao lại không lừa gạt được Thế tử.”
+“Chỉ là chút tài mọn thôi, không đáng để nhắc tới, nếu không làm sao lại không lừa gạt được thế tử.”
 
 “Thôi, trà của nàng bản thế tử cũng uống rồi, người, bản thế tử cũng gặp rồi, lúc này nên đi thôi, nếu đi trễ, sợ người khác sẽ nói xấu tiểu thư. Về phần bài thuốc của tiểu thư, bản thế tử tất nhiên sẽ dụng tâm, tiểu thư chỉ quan tâm chuyện uống thuốc là được, không sao, không nên lãg phí.” Ninh thế tử cười đi về phía cửa.
 

@@ -52,6 +52,6 @@ Nghe lời của tổ mẫu, lúc này Triệu Tình Lam mới nghĩ đến, sau
 
 “Dạ, nãi nãi, Tình Lam biết, về sau Tình Lam cũng sẽ chú ý mỗi tiếng nói cử động của mình, không cho người ta lên án.” Vừa nói chuyện, Tình Lam chỉ rơi xuống vài giọt hạt châu vàng, Chu thị vội ôm Triệu Tình Lam vào lòng.
 
-“Đứa bé, nãi nãi biết con uất ức, nhưng con hãy yên tâm đi, mặc kệ nói thế nào, nãi nãi cũng ở đây, tuyệt đối không thể để cho con chịu uất ức, mặc kệ là ai quản gia, con cũng sẽ không thiếu một chút so với trước kia. Ăn mặc dùng, nữ nhi của Lộ thị tuyệt đối cũng không thể so sánh được, bao gồm đồ cưới trong tương lai, nãi nãi cũng sẽ chuẩn bị tốt cho con.” Nói đến chuyện này, hai bà cháu đồng thời nghĩ tới chuyện Dục Thân Vương Phủ có thể từ hôn hay không?
+“Đứa bé, nãi nãi biết con uất ức, nhưng con hãy yên tâm đi, mặc kệ nói thế nào, nãi nãi cũng ở đây, tuyệt đối không thể để cho con chịu uất ức, mặc kệ là ai quản gia, con cũng sẽ không thiếu một chút so với trước kia. Ăn mặc dùng, nữ nhi của Lộ thị tuyệt đối cũng không thể so sánh được, bao gồm đồ cưới trong tương lai, nãi nãi cũng sẽ chuẩn bị tốt cho con.” Nói đến chuyện này, hai bà cháu đồng thời nghĩ tới chuyện Dục Thân vương phủ có thể từ hôn hay không?
 
-Chỉ là suy nghĩ của hai người cũng hoàn toàn khác biệt, Chu thị e sợ sau chuyện này, Dục Thân Vương Phủ tới từ hôn, dù sao thứ nữ thật sự không có tư cách gả vào vương phủ làm chính thê. Mà hiện tại Triệu Tình Lam chỉ sợ, người của Dục Thân Vương Phủ không đến từ hôn.
+Chỉ là suy nghĩ của hai người cũng hoàn toàn khác biệt, Chu thị e sợ sau chuyện này, Dục Thân vương phủ tới từ hôn, dù sao thứ nữ thật sự không có tư cách gả vào vương phủ làm chính thê. Mà hiện tại Triệu Tình Lam chỉ sợ, người của Dục Thân vương phủ không đến từ hôn.
