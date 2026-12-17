@@ -35,7 +35,7 @@
   --bg: #ecdfc2;
   --slip: #f4ead4;
   --ink: #3a2c1c;
-  --muted: #75624a;
+  --muted: #6b5942;
   --faint: #a38f70;
   --rule: #cfbc96;
   --accent: #9a2f22;
@@ -175,7 +175,7 @@ main {
 }
 
 .ext {
-  color: var(--faint);
+  color: var(--muted);
   font-size: 0.8em;
 }
 
@@ -551,19 +551,16 @@ main {
 }
 
 .subhead {
-  font-size: 0.85rem;
-  font-weight: 500;
-  color: var(--muted);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ink);
   margin: 2.25rem 0 0.75rem;
 }
 
 .aside-label {
   display: block;
-  font-size: 0.78rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.92rem;
+  font-weight: 600;
   color: var(--accent);
   margin-bottom: 0.35rem;
 }
@@ -1005,19 +1002,6 @@ figcaption {
   max-width: 36rem;
 }
 
-.hero-kicker {
-  margin: 0 0 1rem;
-  font-size: 0.85rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--accent);
-}
-
-.hero-kicker span {
-  color: var(--faint);
-  margin: 0 0.3rem;
-}
-
 .intro {
   font-size: 1.5rem;
   line-height: 1.55;
@@ -1415,7 +1399,7 @@ figcaption {
 
 .rail-nav .c {
   font-size: 0.82rem;
-  color: var(--faint);
+  color: var(--muted);
 }
 
 .rail-nav a:hover,
@@ -1457,7 +1441,7 @@ figcaption {
 }
 
 .field::placeholder {
-  color: var(--faint);
+  color: var(--muted);
 }
 
 .volume {
@@ -1499,7 +1483,7 @@ figcaption {
 .toc .n {
   flex: none;
   width: 1.8rem;
-  color: var(--faint);
+  color: var(--muted);
   font-size: 0.85rem;
   font-variant-numeric: tabular-nums;
 }
@@ -1666,7 +1650,7 @@ figcaption {
 .margin-hint {
   margin-top: 0.4rem !important;
   font-size: 0.8rem;
-  color: var(--faint);
+  color: var(--muted);
 }
 
 .margin-toc {

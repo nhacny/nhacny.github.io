@@ -300,7 +300,6 @@
         <section class="wrap hero">
           <div class="title-slip" lang="zh" aria-hidden="true">樂尼書房</div>
           <div class="hero-text">
-            <p class="hero-kicker">Sử Thanh <span>·</span> Truyện edit <span>·</span> Đồng nhân HP</p>
             <p class="intro">${esc(DATA.site.tagline)}</p>
             <p class="frontis-sign">— ${esc(DATA.site.author.caption)}</p>
             <div class="btn-row">
