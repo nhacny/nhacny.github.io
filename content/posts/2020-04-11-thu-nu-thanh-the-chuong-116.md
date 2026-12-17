@@ -1,5 +1,5 @@
 ---
-title: "[Thứ nữ thành thê] Chương 116: Ninh Quốc Công phủ 2"
+title: "[Thứ nữ thành thê] Chương 116: Ninh Quốc công phủ 2"
 slug: thu-nu-thanh-the-chuong-116
 date: 2020-04-11
 category: Truyện edit
@@ -8,7 +8,7 @@ featured: false
 excerpt: "Mọi người ngồi vào chỗ của mình, mấy nha đầu cũng theo thế dọn điểm tâm, trái cây lên, còn chuẩn bị rượu ấm, một bàn được trình bày vô cùng tinh tế. “Một đường tới đây…"
 ---
 
-## Chương 116: Ninh Quốc Công phủ 2
+## Chương 116: Ninh Quốc công phủ 2
 
 *Editor: Búnn & tử đinh hương*
 

@@ -5,7 +5,7 @@ date: 2020-04-14
 category: Truyện edit
 section: truyen-edit
 featured: false
-excerpt: "Chương 125: Mười dặm hồng trang Editor: Nhạc Ny “Tiểu thư, người Dịch Quận Vương phủ phái đến đón tiểu thư đã đến rồi.” Thúy Vũ vừa vào phòng vừa nói. “Nhanh như vậy đã…"
+excerpt: "Chương 125: Mười dặm hồng trang Editor: Nhạc Ny “Tiểu thư, người Dịch Quận vương phủ phái đến đón tiểu thư đã đến rồi.” Thúy Vũ vừa vào phòng vừa nói. “Nhanh như vậy đã…"
 sourceUrl: https://nhacny.wordpress.com/2020/04/14/thu-nu-thanh-the-chuong-125/
 ---
 
@@ -13,9 +13,9 @@ Chương 125: Mười dặm hồng trang
 
 Editor: Nhạc Ny
 
-“Tiểu thư, người Dịch Quận Vương phủ phái đến đón tiểu thư đã đến rồi.” Thúy Vũ vừa vào phòng vừa nói.
+“Tiểu thư, người Dịch Quận vương phủ phái đến đón tiểu thư đã đến rồi.” Thúy Vũ vừa vào phòng vừa nói.
 
-“Nhanh như vậy đã tới rồi?” Triệu Tình Lam cảm thấy có chút bàng hoàng, mặc dù nói Dịch Quận Vương phủ đã là nhà của mẫu thân nàng, nhưng chung quy cũng không phải nhà nàng. Nghĩ đến việc sắp phải đi đến một nơi hoàn toàn xa lạ, Triệu Tình Lam có chút không được tự nhiên. Nhưng dù nói thế nào, hành động lần này của Dịch Quận Vương là suy nghĩ cho nàng và mẫu thân, nàng cũng không thể không biết điều.
+“Nhanh như vậy đã tới rồi?” Triệu Tình Lam cảm thấy có chút bàng hoàng, mặc dù nói Dịch Quận vương phủ đã là nhà của mẫu thân nàng, nhưng chung quy cũng không phải nhà nàng. Nghĩ đến việc sắp phải đi đến một nơi hoàn toàn xa lạ, Triệu Tình Lam có chút không được tự nhiên. Nhưng dù nói thế nào, hành động lần này của Dịch Quận vương là suy nghĩ cho nàng và mẫu thân, nàng cũng không thể không biết điều.
 
 “Tiểu thư, còn mấy ngày nữa chính là ngày đại hôn cúa tiểu thư rồi, có lẽ Vương Gia cũng muốn Vương Phi được an tâm đi.” Hồng Linh vừa giúp đỡ Tình Lam phủ thêm áo khoát vừa nói.
 
@@ -25,13 +25,13 @@ Editor: Nhạc Ny
 
 “Tiểu thư đến gặp chẳng phải sẽ biết rồi sao. Dù sao nếu Vương Gia đau lòng tiểu thư, người Vương Phủ cũng không thể coi thường tiểu thư đi.” Hồng Linh biết trong lòng tiểu thư nhà mình có chút không dễ chịu, vì vậy nhẹ nhàng khuyên nhủ.
 
-Triệu Tình Lam nghe xong cũng gật đầu. Tốt xấu gì nàng vì mẫu thân mới đồng ý xuất giá từ Vương phủ, nếu không nàng tình nguyện xuất giá từ khuê phòng trước kia của mẫu thân. Thế nhưng ngoại tổ mẫu nói không sai, dù sao xuất giá từ tiểu viện kia của Khánh Quốc Công phủ cũng không thể nào có thể diện bằng xuất giá từ Vương phủ. Cái này vừa là thể diện của nàng, vừa là thể diện của mẫu thân. Nếu việc này đối với tất cả mọi người đều là việc tốt, cớ sao nàng lại không làm?
+Triệu Tình Lam nghe xong cũng gật đầu. Tốt xấu gì nàng vì mẫu thân mới đồng ý xuất giá từ Vương phủ, nếu không nàng tình nguyện xuất giá từ khuê phòng trước kia của mẫu thân. Thế nhưng ngoại tổ mẫu nói không sai, dù sao xuất giá từ tiểu viện kia của Khánh Quốc công phủ cũng không thể nào có thể diện bằng xuất giá từ Vương phủ. Cái này vừa là thể diện của nàng, vừa là thể diện của mẫu thân. Nếu việc này đối với tất cả mọi người đều là việc tốt, cớ sao nàng lại không làm?
 
 Triệu Tình Lam vừa suy nghĩ vừa bước ra khỏi phòng. Vì nơi Triệu Tình Lam ở là tiểu viện trong viện của Sầm mẫu, chỉ cần đi qua một đoạn hành lang gấp khúc thì đã đến.
 
 “Tiểu thư đến rồi, mau vào thôi, lão thái quân mọi người đều đang ở bên trong chờ tiểu thư đấy” Sớm có nha đầu chạy ra đon đả đón Triệu Tình Lam.
 
-Triệu Tình Lam yếu ớt gật đầu, có thể để cho ngoại tổ mẫu nàng đích thân tiếp đón, chỉ sợ không phải là người bình thường đâu. Cũng không biết là Dịch Quận Vương phủ đến tột cùng phái người nào đến đón nàng. Trong lòng Triệu Tình Lam có chút bất an.
+Triệu Tình Lam yếu ớt gật đầu, có thể để cho ngoại tổ mẫu nàng đích thân tiếp đón, chỉ sợ không phải là người bình thường đâu. Cũng không biết là Dịch Quận vương phủ đến tột cùng phái người nào đến đón nàng. Trong lòng Triệu Tình Lam có chút bất an.
 
 “Lam nhi đến rồi à”. Triệu Tình Lam vừa vào trong nhà đã nghe được một âm thanh yêu thương hết sức quen thuộc.
 
@@ -39,7 +39,7 @@ Triệu Tình Lam yếu ớt gật đầu, có thể để cho ngoại tổ mẫ
 
 “Lam nhi, con trước bái kiến Vương gia rồi hẳn hàn huyên cùng mẫu thân.” Triệu TÌnh Lam còn chưa kịp cùng mẫu thân nói thêm đã nghe âm thanh Sầm mẫu vang lên.
 
-Triệu Tình Lam vội vàng nhìn sang, quả nhiên thấy được Dịch Quận Vương đoan đoan chính chính ngồi bên cạnh ngoại tổ mẫu nàng. Tuy rằng nàng rất hiếm khi gặp Dịch Quận Vương, nhưng đối với người trở thành trượng phu của mẫu thân, nàng tất nhiên là khắc sâu ký ức. Thế nhưng tại sao Vương gia cũng đến đây?
+Triệu Tình Lam vội vàng nhìn sang, quả nhiên thấy được Dịch Quận vương đoan đoan chính chính ngồi bên cạnh ngoại tổ mẫu nàng. Tuy rằng nàng rất hiếm khi gặp Dịch Quận vương, nhưng đối với người trở thành trượng phu của mẫu thân, nàng tất nhiên là khắc sâu ký ức. Thế nhưng tại sao Vương gia cũng đến đây?
 
 “Tình Lam ra mắt Vương gia” Triệu Tình Lam cân nhắc một lúc rồi mới lên tiếng
 
@@ -49,7 +49,7 @@ Triệu Tình Lam vội vàng nhìn sang, quả nhiên thấy được Dịch Qu
 
 “Ta nghĩ về sau con cũng đừng gọi ta là Vương gia, nếu ta đã là trượng phu của mẹ con, tất nhiên cũng là trưởng bối của con. Nhưng ta biết khiến con gọi ta là phụ thân cũng không thích hợp. Như vậy vậy đi, nếu con nguyện ý liền gọi ta một tiếng nghĩa phụ được không? Ta liền xem con như nghĩa nữ của ta.” Đây là Vương gia nghĩ nửa ngày mới ra được biện pháp tốt.
 
-“Triệu Tình Lam hiển nhiên không ngờ được vị Dịch Quận Vương này có thể nói ra những lời như vậy. Có được một nam nhân cẩn thận tỉ mỉ như vậy, mẫu thân quả nhiên có phúc khí. Ông ấy có thể vì mẫu thân mà suy nghĩ chu đáo như vậy, quả nhiên là tình cảm sâu vô cùng.
+“Triệu Tình Lam hiển nhiên không ngờ được vị Dịch Quận vương này có thể nói ra những lời như vậy. Có được một nam nhân cẩn thận tỉ mỉ như vậy, mẫu thân quả nhiên có phúc khí. Ông ấy có thể vì mẫu thân mà suy nghĩ chu đáo như vậy, quả nhiên là tình cảm sâu vô cùng.
 
 “Vâng, nghĩa phụ” Không chần chừ, Triệu Tình Lam liền vui vẻ gọi người.
 
@@ -67,11 +67,11 @@ Thấy Vương gia như thế, Sầm mẫu cũng không còn lo lắng nữa. Nh
 
 Triệu Tình Lam nhìn mẫu thân bao nhiêu năm, chưa bao giờ biết được nguyên lai mẫu thân cũng có thể nở nụ cười xuất phát từ tâm can như vậy. Nàng chân tâm thật ý vui vẻ cho mẫu thân, vì vậy liền cười nhẹ nhàng cảm tạ Vương gia cùng Sầm Mộ Vân.
 
-Sầm Mộ Vân cùng Dịch Quận Vương lại phụng bồi Sầm mẫu nói chuyện một hồi lâu, mãi đến ngọ thiện mới mang Triệu Tình Lam về nhà.
+Sầm Mộ Vân cùng Dịch Quận vương lại phụng bồi Sầm mẫu nói chuyện một hồi lâu, mãi đến ngọ thiện mới mang Triệu Tình Lam về nhà.
 
 Tuy rằng đây là lần đầu tiên Triệu Tình Lam đến đây, thế những hết thảy bố trí đều xuất từ tay Sầm Mộ Vân, làm nàng cảm thấy rất thư thái và ấm áp. Vì vậy rất nhanh nàng đã thích ứng với sinh hoạt trong Vương phủ.
 
-Bởi vì lúc trước Dịch Quận Vương đã thông báo với mọi người trong phủ, nên trong Vương phủ không có ai dám không tôn trọng Triệu Tình Lam, từng người từng người đều chiếu cố Tình Lam hết sức chu đóa.
+Bởi vì lúc trước Dịch Quận vương đã thông báo với mọi người trong phủ, nên trong Vương phủ không có ai dám không tôn trọng Triệu Tình Lam, từng người từng người đều chiếu cố Tình Lam hết sức chu đóa.
 
 Triệu Tình Lam đến Vương phủ, đảo mắt đã qua mười ngày. Hôm nay chính là ngày nàng xuất giá. Trời vừa sáng, Sầm Mộ Vân đã đến phòng Triệu Tình Lam, tự mình giúp Triệu Tình Lam chuẩn bị trang điểm.
 
@@ -87,7 +87,7 @@ Triệu Tình Lam đến Vương phủ, đảo mắt đã qua mười ngày. Hô
 
 “Mẫu thân nói với nữ nhi hay nữ nhi nói với mẫu thân cũng đều như nhau. Trong lòng mẫu thân hy vọng nữ nhi qua ngày tốt, tất nhiên trong lòng nữ nhi càng hy vọng mẫu thân sống tốt hơn. Hôm nay thấy Vương gia đối xử với mẫu thân nư vậy, Lam nhi cũng có thể yên tâm rồi. Lam nhi cũng thỉnh mẫu thân yên tâm, Lam nhi ở phu gia sẽ cố gắng làm hết phận sự, hiếu thuận trưởng bối, tôn trọng phu quân, quan trọng nhất là, Lam nhi sẽ hảo hảo cũng Ninh đại ca tương thân tương ái qua ngày. Mẫu thân không cần lo lắng cho Lam nhi”. Triệu Tình Lam vừa ôm mẫu thân vừa trịnh trọng nói.
 
-“Nữ nhi của ta quả nhiên trưởng thành. Con có thể nói được những lời này, người lam mẫu thân như ta cũng an lòng. Chỉ là mẫu thân biết rõ, dù Vương gia lo lắng cho con như vậy, nhưng người Ninh Quốc Công phủ bên kia cũng vì con là người Triệu gia mà có chút khinh thường con. Bởi vậy, Vương gia nói ít nhất không thể để cho người ta xem thường con, đã chuẩn bị cho con đồ cưới rất phong phú. Cộng thêm mẫu thân chuẩn bị cho con, ngoại tổ mẫu con cũng đưa đến một phần. Ngược lại để Ninh Quốc Công phủ thấy được, không phải Triệu gia sụp đổ thì một phần đồ cưới con cũng không có.”
+“Nữ nhi của ta quả nhiên trưởng thành. Con có thể nói được những lời này, người lam mẫu thân như ta cũng an lòng. Chỉ là mẫu thân biết rõ, dù Vương gia lo lắng cho con như vậy, nhưng người Ninh Quốc công phủ bên kia cũng vì con là người Triệu gia mà có chút khinh thường con. Bởi vậy, Vương gia nói ít nhất không thể để cho người ta xem thường con, đã chuẩn bị cho con đồ cưới rất phong phú. Cộng thêm mẫu thân chuẩn bị cho con, ngoại tổ mẫu con cũng đưa đến một phần. Ngược lại để Ninh Quốc công phủ thấy được, không phải Triệu gia sụp đổ thì một phần đồ cưới con cũng không có.”
 
 “Mẫu thân, Lam nhi nghĩ coi như con không mang theo một đồng gả đi, Ninh đại ca chắc chắn cũng không để tâm.”
 

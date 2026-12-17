@@ -39,7 +39,7 @@ Mà thoi, hôm nay là ngày đại hỉ của các ngươi, Trẫm sẽ không 
 
 “Cũng không kì quái, Dịch Quận vương vốn là công thần, nay lại cưới thân cô cô của Tĩnh phi, Hoàng Thượng sao có thể không coi trọng vài phần.”
 
-“Lại nói vị tân Vương phi này, vốn là Phu nhân của Vạn An hầu phủ Triệu Tĩnh Nguyên, ai ngờ Triệu Tĩnh Nguyên vì một thiếp thất, cư nhiên lại động tâm tư hại người, ngược lại hôm nay lại thành toàn nàng trở thành Dịch Quận Vương phi. Xét nhân phẩm tài mạo, Dịch Quận vương không biết tốt hơn bao nhiêu lần Triệu Tĩnh Nguyên.”
+“Lại nói vị tân Vương phi này, vốn là Phu nhân của Vạn An hầu phủ Triệu Tĩnh Nguyên, ai ngờ Triệu Tĩnh Nguyên vì một thiếp thất, cư nhiên lại động tâm tư hại người, ngược lại hôm nay lại thành toàn nàng trở thành Dịch Quận vương phi. Xét nhân phẩm tài mạo, Dịch Quận vương không biết tốt hơn bao nhiêu lần Triệu Tĩnh Nguyên.”
 
 “Triệu Tĩnh Nguyên cũng là một thứ hồ đồ, nữ nhân mà thôi, coi như là yêu thích, cũng không đến mức vì một cái thiếp thất mà muốn ép chết phát thê của chứ. Vô tình vô nghĩa không nói, huống chi phát thê này cũng không phải nữ nhi nhà bình thường, gả cho hắn cũng không vì vinh hoa phú quý hay thứ gì.”
 
@@ -63,9 +63,9 @@ Chu thị nghe nhi tử nói vậy, lửa giận trong lòng càng bùng lên, t
 
 Thế nhưng trong nội tâm Trương thị và Liễu thị cũng hiểu, hôm nay mặc dù nhờ Triệu Tình Yên mà cả nhà được trở lại kinh thành, Triệu Tình Yên mặc dù là nữ nhỉ Triệu gia, nhưng rút cuộc cũng không quan hệ gì với mình, cuộc sống sau này, chỉ sợ là khó khăn. Nếu không tính toán một chút, cuộc sống sau này cũng không biết sẽ trải qua như nào.
 
-“Vị Dịch Quận Vương phi này thật đúng là có phúc khí. Đến nay Dịch Quận vương cũng chưa có Thế tử. Nếu như một năm, nửa năm sau sinh được Thế tử thì cả đời này cũng tính là an tâm rồi”
+“Vị Dịch Quận vương phi này thật đúng là có phúc khí. Đến nay Dịch Quận vương cũng chưa có Thế tử. Nếu như một năm, nửa năm sau sinh được Thế tử thì cả đời này cũng tính là an tâm rồi”
 
-“Ta nghe nói vị Dịch Quận Vương phi này có hai hài tử, một trai một gái, nữ nhi hình như vừa rồi đã đính ước với Thế tử Ninh Quốc công phủ, tương lai cũng là người có phúc khí đấy.”
+“Ta nghe nói vị Dịch Quận vương phi này có hai hài tử, một trai một gái, nữ nhi hình như vừa rồi đã đính ước với Thế tử Ninh Quốc công phủ, tương lai cũng là người có phúc khí đấy.”
 
 Ngay lúc không khí đang lắng xuống, một chuỗi đối thoại lại truyền đến. Chỉ là nội dung làm sắc mặt Chu thị khó coi thêm vài phần, tôn nữ của mình đã đính hôn, mà nhà mình lại hoàn toàn không hay biết gì. Tại sao lại có thể như vậy chứ. Chẳng qua với tình hình Triệu gia hiện nay, thực sự không có khả năng đối địch với Khánh Quốc công phủ. Chỉ có thể chờ đến lúc Yên nhi vững gót chân ở Dục Thân vương phủ, nhà mình liền có ngày được nổi danh. Về phần Triệu Tình Lam có thể gả tốt như thế nào, đại khái không quan hệ với người Triệu gia rồi.
 

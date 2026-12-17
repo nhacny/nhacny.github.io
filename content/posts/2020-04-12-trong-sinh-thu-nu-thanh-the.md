@@ -21,7 +21,7 @@ Editor:
 - Búnn & tử đinh hương (từ chương 1 đến 123): [https://diendanlequydon.com/viewtopic.php?t=381595](https://diendanlequydon.com/viewtopic.php?t=381595)
 - Nhạc Ny (từ chương 124 đến hết)
 
-Tình trạng: Raw đã hoàn + Edit chưa hoàn
+Tình trạng: Raw đã hoàn + Edit đã hoàn
 
 Giới thiệu nội dung:
 
@@ -133,12 +133,42 @@ P/s: Truyện này vốn do nàng Bún edit và post trên DĐLQĐ, nhưng khôn
 
 *(Bản raw nhảy từ chương 63 sang chương 65 nên không có chương 64.)*
 
-[Chương 124](#/post/thu-nu-thanh-the-chuong-124) ~ ~ ~ Chương 125 ~ ~ ~ Chương 126
+[Chương 124](#/post/thu-nu-thanh-the-chuong-124) ~ ~ ~ [Chương 125](#/post/thu-nu-thanh-the-chuong-125) ~ ~ ~ [Chương 126](#/post/thu-nu-thanh-the-chuong-126)
 
-Chương 127 ~ ~ ~ Chương 128 ~ ~ ~ Chương 129 ~ ~ ~ Chương 130
+[Chương 127](#/post/thu-nu-thanh-the-chuong-127) ~ ~ ~ [Chương 128](#/post/thu-nu-thanh-the-chuong-128) ~ ~ ~ [Chương 129](#/post/thu-nu-thanh-the-chuong-129)
 
-Chương 131~ ~ ~ Chương 132~ ~ ~ Chương 133
+[Chương 130](#/post/thu-nu-thanh-the-chuong-130) ~ ~ ~ [Chương 131](#/post/thu-nu-thanh-the-chuong-131) ~ ~ ~ [Chương 132](#/post/thu-nu-thanh-the-chuong-132)
 
-Chương 134 ~ ~ ~ Chương 135
+[Chương 133](#/post/thu-nu-thanh-the-chuong-133) ~ ~ ~ [Chương 134](#/post/thu-nu-thanh-the-chuong-134) ~ ~ ~ [Chương 135](#/post/thu-nu-thanh-the-chuong-135)
 
-Chương 136
+[Chương 136](#/post/thu-nu-thanh-the-chuong-136) ~ ~ ~ [Chương 137](#/post/thu-nu-thanh-the-chuong-137) ~ ~ ~ [Chương 138](#/post/thu-nu-thanh-the-chuong-138)
+
+[Chương 139](#/post/thu-nu-thanh-the-chuong-139) ~ ~ ~ [Chương 140](#/post/thu-nu-thanh-the-chuong-140) ~ ~ ~ [Chương 141](#/post/thu-nu-thanh-the-chuong-141)
+
+[Chương 142](#/post/thu-nu-thanh-the-chuong-142) ~ ~ ~ [Chương 143](#/post/thu-nu-thanh-the-chuong-143) ~ ~ ~ [Chương 144](#/post/thu-nu-thanh-the-chuong-144)
+
+[Chương 145](#/post/thu-nu-thanh-the-chuong-145) ~ ~ ~ [Chương 146](#/post/thu-nu-thanh-the-chuong-146) ~ ~ ~ [Chương 147](#/post/thu-nu-thanh-the-chuong-147)
+
+[Chương 148](#/post/thu-nu-thanh-the-chuong-148) ~ ~ ~ [Chương 149](#/post/thu-nu-thanh-the-chuong-149) ~ ~ ~ [Chương 150](#/post/thu-nu-thanh-the-chuong-150)
+
+[Chương 151](#/post/thu-nu-thanh-the-chuong-151) ~ ~ ~ [Chương 152](#/post/thu-nu-thanh-the-chuong-152) ~ ~ ~ [Chương 153](#/post/thu-nu-thanh-the-chuong-153)
+
+[Chương 154](#/post/thu-nu-thanh-the-chuong-154) ~ ~ ~ [Chương 155](#/post/thu-nu-thanh-the-chuong-155) ~ ~ ~ [Chương 156](#/post/thu-nu-thanh-the-chuong-156)
+
+[Chương 157](#/post/thu-nu-thanh-the-chuong-157) ~ ~ ~ [Chương 158](#/post/thu-nu-thanh-the-chuong-158) ~ ~ ~ [Chương 159](#/post/thu-nu-thanh-the-chuong-159)
+
+[Chương 160](#/post/thu-nu-thanh-the-chuong-160) ~ ~ ~ [Chương 161](#/post/thu-nu-thanh-the-chuong-161) ~ ~ ~ [Chương 162](#/post/thu-nu-thanh-the-chuong-162)
+
+[Chương 163](#/post/thu-nu-thanh-the-chuong-163) ~ ~ ~ [Chương 164](#/post/thu-nu-thanh-the-chuong-164) ~ ~ ~ [Chương 165](#/post/thu-nu-thanh-the-chuong-165)
+
+[Chương 166](#/post/thu-nu-thanh-the-chuong-166) ~ ~ ~ [Chương 167](#/post/thu-nu-thanh-the-chuong-167) ~ ~ ~ [Chương 168](#/post/thu-nu-thanh-the-chuong-168)
+
+[Chương 169](#/post/thu-nu-thanh-the-chuong-169) ~ ~ ~ [Chương 170](#/post/thu-nu-thanh-the-chuong-170) ~ ~ ~ [Chương 171](#/post/thu-nu-thanh-the-chuong-171)
+
+[Chương 172](#/post/thu-nu-thanh-the-chuong-172) ~ ~ ~ [Chương 173](#/post/thu-nu-thanh-the-chuong-173) ~ ~ ~ [Chương 174](#/post/thu-nu-thanh-the-chuong-174)
+
+[Chương 175](#/post/thu-nu-thanh-the-chuong-175) ~ ~ ~ [Chương 176](#/post/thu-nu-thanh-the-chuong-176) ~ ~ ~ [Chương 177](#/post/thu-nu-thanh-the-chuong-177)
+
+[Chương 178](#/post/thu-nu-thanh-the-chuong-178) ~ ~ ~ [Chương 179](#/post/thu-nu-thanh-the-chuong-179) ~ ~ ~ [Chương 180](#/post/thu-nu-thanh-the-chuong-180)
+
+[Chương 181](#/post/thu-nu-thanh-the-chuong-181) ~ ~ ~ [Chương 182](#/post/thu-nu-thanh-the-chuong-182) ~ ~ ~ [Chương 183](#/post/thu-nu-thanh-the-chuong-183)

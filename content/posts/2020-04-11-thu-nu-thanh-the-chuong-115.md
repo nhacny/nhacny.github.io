@@ -50,7 +50,7 @@ Tô Diễm Hồng và Triệu Tình Lam, Sầm mẫu ngồi cùng một chiếc 
 
 Khoảng cách giữa phủ Ninh quốc công và phủ Khánh quốc công vốn không xa cho nên không bao lâu đã đến nơi, gã sai vặt ngoài cửa vừa trông thấy người Sầm gia đến đã vội vàng tiến lên chào hỏi: “Buổi sáng phu nhân nhà tiểu nhân đã sớm an bài, nói là nếu lão phu nhân phủ Khánh quốc công và chư vị tiểu thư đến thì không cần thông báo, hôm nay tuyết lớn, mời các vị vào luôn thôi.” Vừa nói gã sai vặt vừa lanh lẹ tiến đến trước mấy cỗ xe ngựa, giúp đưa xe vào trong.
 
-Đến hậu viện, Sầm mẫu mang theo mọi người cùng xuống xe, lúc này đã sớm có người của phủ Ninh Quốc Công ở đây, mấy nha đầu ma ma kia thấy vậy vội vàng tiến lên bái kiếm đám người Sầm mẫu.
+Đến hậu viện, Sầm mẫu mang theo mọi người cùng xuống xe, lúc này đã sớm có người của phủ Ninh Quốc công ở đây, mấy nha đầu ma ma kia thấy vậy vội vàng tiến lên bái kiếm đám người Sầm mẫu.
 
 “Phu nhân nhà nô tỳ nghĩ lão thái quân đã lớn tuổi, tuyết vậy nếu đi bộ sẽ rất nguy hiểm nên đã chuẩn bị sẵn noãn kiệu, xin lão thái quân vào noãn kiệu, phu nhân nhà nô tỳ và lão thái thái đang chờ các vị tại Noãn Hương Các.” Người nói là một trong hai ma ma tới Sầm gia hôm qua.
 

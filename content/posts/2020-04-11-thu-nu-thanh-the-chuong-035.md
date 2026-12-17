@@ -32,7 +32,7 @@ Nói xong, Triệu Tình Yên lui ra ngoài, trực tiếp đi tới trong việ
 
 Nhìn nữ nhi của mình thở phì phò đi tới, Lộ thị vội lại hỏi: “Tam tiểu thư sao vậy? Người nào chọc giận người rồi hả?”
 
-“Di nương, còn không phải là tiện nha đầu Triệu Tình Lam đó, gần đây lại tìm Thế tử Ninh Quốc Công phủ làm hậu thuẫn, hôm nay khiến nữ nhi bị uất ức không duyên cớ.” Triệu Tình Yên chỉ oán hận đưa tay ngắt một đóa hoa đang nở rộ tươi đẹp trong chậu bên cạnh, sau đó bóp nát.
+“Di nương, còn không phải là tiện nha đầu Triệu Tình Lam đó, gần đây lại tìm Thế tử Ninh Quốc công phủ làm hậu thuẫn, hôm nay khiến nữ nhi bị uất ức không duyên cớ.” Triệu Tình Yên chỉ oán hận đưa tay ngắt một đóa hoa đang nở rộ tươi đẹp trong chậu bên cạnh, sau đó bóp nát.
 
 “Tội gì Tam tiểu thư phải tức giận vì chuyện này, hôm nay mẫu thân nàng ta đã không ở trong phủ, chỉ sợ ngay cả bản thân nàng ta cũng lật không nổi sóng lớn rồi, còn không phải mặc cho chúng ta nắm bóp chơi đùa?” Lộ thị vội cười nói với nữ nhi của mình.
 
