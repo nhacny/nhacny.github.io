@@ -5,12 +5,12 @@ date: 2020-04-12
 category: Truyện edit
 section: truyen-edit
 featured: false
-cover: "https://nhacny.wordpress.com/wp-content/uploads/2020/04/bc3aca.jpg"
-excerpt: "Tác giả: Tây Song Vũ Độ dài: 182 chương Editor: - Búnn & tử đinh hương (từ chương 1 đến 123): https://diendanlequydon.com/viewtopic.php?t=381595 - Nhạc Ny (từ chương 124 đến hết) Tìn…"
+cover: "./images/wp-bc3aca.jpg"
+excerpt: "Tác giả: Tây Song Vũ Độ dài: 182 chương Editor: Búnn & tử đinh hương (từ chương 1 đến 123): https://diendanlequydon.com/viewtopic.php?t=381595 Nhạc Ny (từ chương 124 đến…"
 sourceUrl: https://nhacny.wordpress.com/2020/04/12/trong-sinh-thu-nu-thanh-the/
 ---
 
-![](https://nhacny.wordpress.com/wp-content/uploads/2020/04/bc3aca.jpg)
+![](./images/wp-bc3aca.jpg)
 
 Tác giả: Tây Song Vũ
 

@@ -5,16 +5,15 @@ date: 2020-04-14
 category: Tông thất
 section: su-thanh
 featured: false
-cover: "https://scontent-xsp1-2.xx.fbcdn.net/v/t1.0-9/78834029_1425666957588099_123263748919001088_n.jpg?_nc_cat=106&amp;_nc_sid=ca434c&amp;_nc_ohc=Kf0KyL26_H4AX-rrjbm&amp;_nc_ht=scontent-xsp1-2.xx&amp;oh=889938175bc8f287e93c448d23f3402d&amp;oe=5EB973EE"
-excerpt: "Có thể nói các hoàng tử sống tới tuổi trưởng thành của Khang Hi Đế đã tạo nên một quân đoàn con số làm nên lịch sử. Gọi quân đoàn con số đơn giản là vì khi nhắc đến đông đảo chư vị H…"
+excerpt: "Có thể nói các hoàng tử sống tới tuổi trưởng thành của Khang Hi Đế đã tạo nên một quân đoàn con số làm nên lịch sử. Gọi quân đoàn con số đơn giản là vì khi nhắc đến đông…"
 sourceUrl: https://nhacny.wordpress.com/2020/04/14/quan-doan-con-so/
 ---
 
 Có thể nói các hoàng tử sống tới tuổi trưởng thành của Khang Hi Đế đã tạo nên một quân đoàn con số làm nên lịch sử.
 
-*Gọi quân đoàn con số đơn giản là vì khi nhắc đến đông đảo chư vị Hoàng tử của Khang Hi, người ta thường phải gọi ngắn gọn là: Tam, Tứ, Ngũ, Thất, Bát, Cửu, Thập, Thập nhị, Thập tam, Thập tứ,..... Hoặc nhiều lúc ghi chú bằng số 3, 4, 5, ... luôn cho tiện.*
+*Gọi quân đoàn con số đơn giản là vì khi nhắc đến đông đảo chư vị Hoàng tử của Khang Hi, người ta thường phải gọi ngắn gọn là: Tam, Tứ, Ngũ, Thất, Bát, Cửu, Thập, Thập nhị, Thập tam, Thập tứ,….. Hoặc nhiều lúc ghi chú bằng số 3, 4, 5, … luôn cho tiện.*
 
-Về mặt chính thức, Hoàng nhị thập tứ tử Hàm Khác Thân vương Dận Bí là người con nhỏ nhất sống tới tuổi trưởng thành của Khang Hi và là thành viên cuối cùng của "Quân đoàn con số".
+Về mặt chính thức, Hoàng nhị thập tứ tử Hàm Khác Thân vương Dận Bí là người con nhỏ nhất sống tới tuổi trưởng thành của Khang Hi và là thành viên cuối cùng của “Quân đoàn con số”.
 
 Trên thực tế, Khang Hi có tổng cộng **55 người con**:
 
@@ -34,27 +33,27 @@ Nhờ quân đoàn con số này mà có thể nói bối phận và tuổi tác
 
 ---
 
-Trưởng nữ của Dận Thì cũng là cháu nội đầu tiên của Khang Hi (tức **Hoàng tôn nữ**) sinh vào năm 1688. Sau đó có tận **20 Hoàng tử, Hoàng nữ**thuộc hàng Hoàng thúc, Hoàng cô được sinh ra.
+Trưởng nữ của Dận Thì cũng là cháu nội đầu tiên của Khang Hi (tức **Hoàng tôn nữ**) sinh vào năm 1688. Sau đó có tận **20 Hoàng tử, Hoàng nữ** thuộc hàng Hoàng thúc, Hoàng cô được sinh ra.
 
-Càn Long sinh năm 1711, sau đó cũng còn tận **5** **Hoàng thúc** được sinh ra.
+Càn Long sinh năm 1711, sau đó cũng còn tận **5 Hoàng thúc** được sinh ra.
 
 Hoàng trưởng tử Vĩnh Hoàng của Càn Long sinh vào năm 1728. Có tất cả **65 Hoàng tôn** của Khang Hi, tức là Hoàng thúc, Hoàng cô của Vĩnh Hoàng được sinh ra sau đó.
 
-Vĩnh Sâm - trưởng tử Hoằng Tích, trưởng tôn của Dận Nhưng, tằng tôn của Khang Hy - sinh vào năm 1712. Và có **4 Hoàng tử** và **76 Hoàng tôn** của Khang Hi sinh sau đó. Tức là Vĩnh Sâm có 4 "ông chú" và 76 người chú nhỏ tuổi hơn mình.
+.
+
+Vĩnh Sâm – trưởng tử Hoằng Tích, trưởng tôn của Dận Nhưng, tằng tôn của Khang Hy – sinh vào năm 1712. Và có **4 Hoàng tử** và **76 Hoàng tôn** của Khang Hi sinh sau đó. Tức là Vĩnh Sâm có 4 “ông chú” và 76 người chú nhỏ tuổi hơn mình.
 
 ---
 
-Nói ngắn gọn thì, khi đã có đứa **cháu nội** đầu tiên, Khang Hi còn đẻ thêm được**20 người con**. Và sau khi có **chắt nội** đầu tiên thì Khang Hi vẫn còn đẻ được thêm **4 người**.
+Nói ngắn gọn thì, khi đã có đứa **cháu nội** đầu tiên, Khang Hi còn đẻ thêm được **20 người con**. Và sau khi có **chắt nội** đầu tiên thì Khang Hi vẫn còn đẻ được thêm **4 người**.
 
 ---
 
-Lý do nhìn chung ai cũng thấy được là cách biệt tuổi tác của thành viên đầu tiên của Quân đoàn - Dận Thì, và thành viên cuối cùng của quân đoàn - Dận Bí là tận **44 tuổi** - cái tuổi cũng có dăm ba đứa cháu nội rồi.
+Lý do nhìn chung ai cũng thấy được là cách biệt tuổi tác của thành viên đầu tiên của Quân đoàn – Dận Thì, và thành viên cuối cùng của quân đoàn – Dận Bí là tận **44 tuổi** – cái tuổi cũng có dăm ba đứa cháu nội rồi.
 
-Đặc biệt hơn, Hoằng Thiện -*thất tử của Dận Kỳ và Hoàng tôn nhỏ nhất của Khang Hy* - nhỏ hơn Hoàng tôn nữ đầu tiên của Khang Hi tức là *trưởng nữ của Dận Thì* là **85 tuổi**, nhỏ hơn Hoằng Tích - *Hoàng tôn lớn nhất sống đến tuổi trưởng thành của Khang Hy* - là **74 tuổi**. Tuổi này có tằng tôn hay huyền tôn gì thì cũng dễ hiểu.
+Đặc biệt hơn, Hoằng Thiện – *thất tử của Dận Kỳ và Hoàng tôn nhỏ nhất của Khang Hy* – nhỏ hơn Hoàng tôn nữ đầu tiên của Khang Hi tức là *trưởng nữ của Dận Thì* là **85 tuổi**, nhỏ hơn Hoằng Tích – *Hoàng tôn lớn nhất sống đến tuổi trưởng thành của Khang Hy* – là **74 tuổi**. Tuổi này có tằng tôn hay huyền tôn gì thì cũng dễ hiểu.
 
 ---
-
-![](https://scontent-xsp1-2.xx.fbcdn.net/v/t1.0-9/78834029_1425666957588099_123263748919001088_n.jpg?_nc_cat=106&_nc_sid=ca434c&_nc_ohc=Kf0KyL26_H4AX-rrjbm&_nc_ht=scontent-xsp1-2.xx&oh=889938175bc8f287e93c448d23f3402d&oe=5EB973EE)
 
 Đại A ca Dận Thì trong Bộ Bộ Kinh Tâm, người lớn nhất, đóng góp nhiều nhất cho quân đoàn con số:
 
@@ -69,7 +68,7 @@ Tính từ khi Hoàng tử Thừa Thụy ra đời (1667), đến khi Khang Hi m
 
 Đông đảo nhất là vào năm 1710, trọn vẹn 12 Hoàng tôn được sinh ra. Trung bình 1 tháng Khang Hi lại có thêm 1 tôn nhi.
 
-Thành viên nòng cốt của Quân đoàn con số chính là từ 1 đến 14, tức là những người chịu ảnh hưởng trực tiếp của "Cửu tử đoạt đích" thời Khang Hi. Sự phát triển của Quân đoàn có thể chia ra 3 giai đoạn chính:
+Thành viên nòng cốt của Quân đoàn con số chính là từ 1 đến 14, tức là những người chịu ảnh hưởng trực tiếp của “Cửu tử đoạt đích” thời Khang Hi. Sự phát triển của Quân đoàn có thể chia ra 3 giai đoạn chính:
 
 - Trước 1712
 - Từ 1712 đến 1723
@@ -84,7 +83,7 @@ Tuy nhiên, 2 thành viên đóng góp quân số đông đảo nhất trong gia
 - Đại a ca Dận Thì sinh được 10 người con
 - Nhị a ca Dận Nhưng sinh được 13 người con
 
-2 người ngay tiếp sau lại là 2 người không ảnh hưởng bởi "Cửu tử đoạt đích":
+2 người ngay tiếp sau lại là 2 người không ảnh hưởng bởi “Cửu tử đoạt đích”:
 
 - Thập ngũ a ca Dận Vu sinh 6 người
 - Thập lục a ca Dận Lộc sinh 10 người
@@ -95,7 +94,7 @@ Những người còn lại:
 - Ngũ a ca Dận Kì không sinh thêm bất kì người con nào
 - Tứ a ca Dận Chân sinh được 5 người con, chỉ có 1 người sống đến trưởng thành. Mãi 10 năm sau mới có thêm 1 con trai.
 - Thất a ca Dận Hựu sinh được 2 người con trong 1 năm, cách người con trước đó là 9 năm, và cách người con tiếp theo 6 năm.
-- Cửu a ca Dận Đường sinh được 4 người con, 3 người con trai đều không được đặt tiên theo bối tự "Hoằng".
+- Cửu a ca Dận Đường sinh được 4 người con, 3 người con trai đều không được đặt tiên theo bối tự “Hoằng”.
 - Dận Tự, Dận Ngã, Dận Đào, Dận Trinh không hề có thêm người con nào.
 - Dận Tường có thêm 4 người con.
 

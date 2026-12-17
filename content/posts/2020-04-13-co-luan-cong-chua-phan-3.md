@@ -5,7 +5,7 @@ date: 2020-04-13
 category: Tông thất
 section: su-thanh
 featured: false
-excerpt: "III. CON GÁI CỦA PHI TẦN 1. Đoan Thuận Trưởng Công Chúa Công chúa là con gái của Thanh Thái Tông Hoàng Thái Cực và Ý Tĩnh Đại Quý phi. Năm Thuận Trị thứ 4 (1647), bà được phong Cố Lu…"
+excerpt: "Công chúa là con gái của Thanh Thái Tông Hoàng Thái Cực và Ý Tĩnh Đại Quý phi. Năm Thuận Trị thứ 4 (1647), bà được phong Cố Luân Trưởng Công chúa, gả cho [A Phách Cai]…"
 sourceUrl: https://nhacny.wordpress.com/2020/04/13/co-luan-cong-chua-phan-3/
 ---
 
@@ -31,7 +31,7 @@ Năm Khang Hy thứ 48 (1709), tấn phong **Cố Luân Vinh Hiến Công chúa*
 
 Năm Ung Chính thứ 6 (1728), công chúa mất, thọ 55 tuổi.
 
-Công chúa sinh một nữ nhi là Hiển Thân vương Nguyên Phi (tức Đích Phúc tấn của Hiển Cẩn Thân vương Diễn Hoàng - tằng tôn của Túc Vũ Thân vương Hào Cách.
+Công chúa sinh một nữ nhi là Hiển Thân vương Nguyên Phi (tức Đích Phúc tấn của Hiển Cẩn Thân vương Diễn Hoàng – tằng tôn của Túc Vũ Thân vương Hào Cách.
 
 ### 3. Khác Tĩnh Công Chúa
 
@@ -61,7 +61,7 @@ Năm Càn Long thứ 50 (1785), bà được phong **Hòa Thạc Hòa Hiếu Cô
 
 Năm thứ 52 (1787), tấn phong **Cố Luân Hòa Hiếu Công chúa**.
 
-Năm thứ 54 (1789), gả cho Phong Thân Ân Đức - con trai của Hòa Thân.
+Năm thứ 54 (1789), gả cho Phong Thân Ân Đức – con trai của Hòa Thân.
 
 Năm Đạo Quang thứ 3 (1823), công chúa mất, thọ 48 tuổi, Đạo Quang Đế đích thân đến viếng.
 

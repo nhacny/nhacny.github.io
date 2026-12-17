@@ -5,7 +5,7 @@ date: 2020-11-21
 category: Tản ký
 section: su-thanh
 featured: false
-excerpt: "Mặc dù hơi muộn một chút nhưng mình xin dịch một đoạn hồ sơ do lão sư Quất Huyền Nhã đăng về tế nguyệt Tát Mãn, tức là tế thần cầu phúc mỗi tháng cho các vị chủ tử còn tại thế. Đây l…"
+excerpt: "Mặc dù hơi muộn một chút nhưng mình xin dịch một đoạn hồ sơ do lão sư Quất Huyền Nhã đăng về tế nguyệt Tát Mãn, tức là tế thần cầu phúc mỗi tháng cho các vị chủ tử còn…"
 sourceUrl: https://nhacny.wordpress.com/2020/11/21/quat-huyen-nha-tan-ky-mot-chut-khong-khi-doan-vien/
 ---
 

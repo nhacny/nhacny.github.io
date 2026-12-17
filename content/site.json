@@ -1,6 +1,6 @@
 {
   "title": "Nhạc Ny",
-  "subtitle": "Thư phòng Văn sử & Truyện Edit",
+  "subtitle": "Thư phòng Nhạc Ny",
   "tagline": "Góc nhỏ lưu giữ những mảnh sử liệu Thanh triều, các bộ truyện edit 100% sủng ngọt và kho tàng đồng nhân Harry Potter.",
   "author": {
     "name": "Nhạc Ny",
@@ -15,7 +15,6 @@
     ]
   },
   "links": {
-    "wordpressArchive": "https://nhacny.wordpress.com/",
     "facebook": "https://www.facebook.com/",
     "email": "mailto:nhacny.blog@example.com"
   },

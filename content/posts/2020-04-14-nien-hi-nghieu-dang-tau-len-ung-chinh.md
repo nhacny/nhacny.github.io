@@ -5,22 +5,22 @@ date: 2020-04-14
 category: Sử Thanh
 section: su-thanh
 featured: false
-cover: "https://nhacny.wordpress.com/wp-content/uploads/2020/04/nic3aan-hy-nghic3aan.png"
-excerpt: "Chiết của Niên Hi Nghiên khấu tạ thiên ân vì muội muội được phong Quý phi. Năm Ung Chính nguyên niên (1723), ngày 14 tháng 2 , Niên thị được sách phong làm Quý phi, mà Chiết tử đại t…"
+cover: "./images/wp-nic3aan-hy-nghic3aan.png"
+excerpt: "Chiết của Niên Hi Nghiên khấu tạ thiên ân vì muội muội được phong Quý phi. Năm Ung Chính nguyên niên (1723), ngày 14 tháng 2 , Niên thị được sách phong làm Quý phi, mà…"
 sourceUrl: https://nhacny.wordpress.com/2020/04/14/nien-hi-nghieu-dang-tau-len-ung-chinh/
 ---
 
 Chiết của Niên Hi Nghiên khấu tạ thiên ân vì muội muội được phong Quý phi.
 
-![](https://nhacny.wordpress.com/wp-content/uploads/2020/04/nic3aan-hy-nghic3aan.png)
+![](./images/wp-nic3aan-hy-nghic3aan.png)
 
-Năm Ung Chính nguyên niên (1723), ngày 14 tháng 2 , Niên thị được sách phong làm Quý phi, mà Chiết tử đại tạ ân này được phát ra vào ngày 25 tháng 3. Trong chiết tử có đề cập đến "Nhất gia vinh sủng, toàn tộc vinh quang", ứng với việc trước đó không lâu, Ung Chính đem một nhà Niên thị nhập vào Tương Hoàng kỳ.
+Năm Ung Chính nguyên niên (1723), ngày 14 tháng 2 , Niên thị được sách phong làm Quý phi, mà Chiết tử đại tạ ân này được phát ra vào ngày 25 tháng 3. Trong chiết tử có đề cập đến “Nhất gia vinh sủng, toàn tộc vinh quang”, ứng với việc trước đó không lâu, Ung Chính đem một nhà Niên thị nhập vào Tương Hoàng kỳ.
 
 《 Khảo chứng 》 Niên thị toàn tộc sĩ kỳ ghi chép:
 
 Thay quyền Quảng Đông tuần phủ•Bố chính sử Niên Hi Nghiêu, tấu chiết vào ngày 27 tháng 2 năm Ung Chính nguyên niên:
 
-> "兹奴才接父亲家信, 又蒙皇上天恩, 将奴才 【 一族 】 原在正白旗. 镶白旗及正黄旗包衣佐领下者调入镶黄旗."
+> “兹奴才接父亲家信, 又蒙皇上天恩, 将奴才 【 一族 】 原在正白旗. 镶白旗及正黄旗包衣佐领下者调入镶黄旗.”
 >
 > 署理广东巡抚事务布政使奴才年希尧, 谨奏
 >
@@ -34,7 +34,7 @@ Thay quyền Quảng Đông tuần phủ•Bố chính sử Niên Hi Nghiêu, t�
 
 Dịch:
 
-"Từ khi nô tài nhận được thư nhà của phụ thân, nhờ thiên ân của Hoàng thượng, đem【 nhất tộc 】 của nô tài nguyên tại Chính Bạch kỳ, Tương Bạch kỳ cùng Chính Hoàng kỳ Bao y Tá lĩnh điều nhập Tương hoàng kỳ."
+“Từ khi nô tài nhận được thư nhà của phụ thân, nhờ thiên ân của Hoàng thượng, đem【 nhất tộc 】 của nô tài nguyên tại Chính Bạch kỳ, Tương Bạch kỳ cùng Chính Hoàng kỳ Bao y Tá lĩnh điều nhập Tương hoàng kỳ.”
 
 Thay quyền Quảng Đông tuần phủ•Bố chính sử Niên Hi Nghiêu, cẩn tấu
 

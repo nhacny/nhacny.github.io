@@ -60,8 +60,10 @@ function parseFrontmatter(raw) {
         : blockLines.join('\n').trim();
       continue;
     }
-    if ((val.startsWith('"') && val.endsWith('"')) || (val.startsWith("'") && val.endsWith("'"))) {
-      val = val.slice(1, -1);
+    if (val.startsWith('"') && val.endsWith('"')) {
+      val = val.slice(1, -1).replace(/\\(["\\])/g, '$1');
+    } else if (val.startsWith("'") && val.endsWith("'")) {
+      val = val.slice(1, -1).replace(/''/g, "'");
     } else if (val === 'true') {
       val = true;
     } else if (val === 'false') {
@@ -73,33 +75,114 @@ function parseFrontmatter(raw) {
   return { data, body: match[2].trim() };
 }
 
+// Strip Facebook redirect wrappers and tracking parameters from a link.
+function cleanUrl(raw) {
+  let url = String(raw || '').trim();
+  for (let i = 0; i < 3; i++) {
+    const fb = url.match(/^https?:\/\/(?:l|lm|www)\.facebook\.com\/l\.php\?u=([^&]+)/);
+    if (!fb) break;
+    try {
+      url = decodeURIComponent(fb[1]);
+    } catch {
+      break;
+    }
+  }
+  url = url.replace(/%3Ffbclid%3D[^&#]*/i, '');
+  if (/^https?:\/\//.test(url)) {
+    try {
+      const u = new URL(url);
+      for (const k of [...u.searchParams.keys()]) {
+        if (/^(fbclid|__tn__|h|c\[0\]|__cft__.*|utm_.*)$/i.test(k)) u.searchParams.delete(k);
+      }
+      url = u.toString();
+    } catch {
+      /* keep as is */
+    }
+  }
+  return url;
+}
+
+const IMG_RE = /!\[([^\]]*)\]\(((?:[^\s()]|\([^\s()]*\))+)\)/g;
+const LINK_RE = /\[((?:[^\[\]]|\[[^\]]*\])+)\]\(((?:#\/|https?:\/\/)(?:[^\s()]|\([^\s()]*\))+)\)/g;
+
+function figure(alt, url) {
+  alt = String(alt).replace(/"/g, '&quot;');
+  const cap = alt ? '<figcaption>' + alt + '</figcaption>' : '';
+  return '<figure class="framed"><img src="' + url + '" alt="' + alt + '" loading="lazy" referrerpolicy="no-referrer" onerror="window.nhacNyImgFallback(this)" />' + cap + '</figure>';
+}
+
 function renderInline(text) {
+  // Hard line breaks ("  \n" or "\\\n") are passed in as \u0001
   let out = escapeHtml(text);
-  // Images ![alt](url)
-  out = out.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, (_, alt, url) => {
-    const caption = alt ? `<figcaption>${alt}</figcaption>` : '';
-    return `<figure class="article-cover"><img src="${url}" alt="${alt}" referrerpolicy="no-referrer" onerror="window.nhacNyImgFallback(this)" />${caption}</figure>`;
+  out = out.replace(IMG_RE, (_, alt, url) => figure(alt, escapeHtml(cleanUrl(url.replace(/&amp;/g, '&')))));
+  out = out.replace(LINK_RE, (_, label, url) => {
+    const clean = escapeHtml(cleanUrl(url.replace(/&amp;/g, '&')));
+    if (clean.startsWith('#/')) return '<a href="' + clean + '">' + label + '</a>';
+    return '<a href="' + clean + '" target="_blank" rel="noopener">' + label + '</a>';
   });
-  // Links [label](url) — supports both internal #/ routes and external http(s) URLs
-  out = out.replace(/\[([^\]]+)\]\((#\/[^\s)]+|https?:\/\/[^\s)]+)\)/g, (_, label, url) => {
-    if (url.startsWith('#/')) return `<a href="${url}">${label}</a>`;
-    return `<a href="${url}" target="_blank" rel="noopener">${label}</a>`;
-  });
-  // Bold **text**
-  out = out.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
-  // Italic *text*
-  out = out.replace(/(^|[^*])\*([^*]+)\*/g, '$1<em>$2</em>');
+  out = out.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+  out = out.replace(/(^|[^*\w])\*(?!\s)([^*]+?)\*(?!\w)/g, '$1<em>$2</em>');
+  out = out.replace(/~~(.+?)~~/g, '<s>$1</s>');
+  out = out.replace(/\u0001/g, '<br />');
   return out;
 }
+
+const LIST_ITEM = /^(\s*)([-*]|\d+[.)])\s+(.*)$/;
 
 function isBlockStart(trimmed) {
   return (
     /^(-{3,}|\*{3,}|—{3,})$/.test(trimmed) ||
-    /^#{2,3}\s+.+$/.test(trimmed) ||
+    /^#{2,6}\s+.+$/.test(trimmed) ||
     trimmed.startsWith('>') ||
-    /^[-*]\s+/.test(trimmed) ||
+    /^([-*]|\d+[.)])\s+/.test(trimmed) ||
     /^!\[([^\]]*)\]\(([^)\s]+)\)$/.test(trimmed)
   );
+}
+
+// Join paragraph lines; a line ending in two spaces or a backslash is a hard break.
+function joinLines(rawLines) {
+  let out = '';
+  rawLines.forEach((raw, idx) => {
+    const hard = / {2,}$/.test(raw) || /\\$/.test(raw.trimEnd());
+    const text = raw.trim().replace(/\\$/, '');
+    out += text;
+    if (idx < rawLines.length - 1) out += hard ? '\u0001' : ' ';
+  });
+  return out;
+}
+
+// Nested lists: indentation of 2+ spaces opens a child list.
+function renderList(lines, start) {
+  let i = start;
+  const items = [];
+  const baseIndent = lines[i].match(LIST_ITEM)[1].replace(/\t/g, '  ').length;
+  const ordered = /\d/.test(lines[i].match(LIST_ITEM)[2]);
+  while (i < lines.length) {
+    const m = lines[i].match(LIST_ITEM);
+    if (!m) {
+      // continuation line of the previous item (indented text)
+      if (items.length && lines[i].trim() && /^\s{2,}/.test(lines[i]) && !LIST_ITEM.test(lines[i])) {
+        items[items.length - 1].text.push(lines[i]);
+        i++;
+        continue;
+      }
+      break;
+    }
+    const indent = m[1].replace(/\t/g, '  ').length;
+    if (indent < baseIndent) break;
+    if (indent > baseIndent && items.length) {
+      const sub = renderList(lines, i);
+      items[items.length - 1].children.push(sub.html);
+      i = sub.next;
+      continue;
+    }
+    if (/\d/.test(m[2]) !== ordered && items.length) break;
+    items.push({ text: [m[3] + (/ {2,}$/.test(lines[i]) ? '  ' : '')], children: [] });
+    i++;
+  }
+  const tag = ordered ? 'ol' : 'ul';
+  const html = '<' + tag + '>' + items.map((it) => '<li>' + renderInline(joinLines(it.text)) + it.children.join('') + '</li>').join('') + '</' + tag + '>';
+  return { html, next: i };
 }
 
 function markdownToHtml(md) {
@@ -115,73 +198,67 @@ function markdownToHtml(md) {
       continue;
     }
 
-    // Horizontal rule
     if (/^(-{3,}|\*{3,}|—{3,})$/.test(line)) {
       blocks.push('<hr />');
       i++;
       continue;
     }
 
-    // Headings ## / ###
-    const hMatch = line.match(/^(#{2,3})\s+(.+)$/);
+    const hMatch = line.match(/^(#{2,6})\s+(.+)$/);
     if (hMatch) {
-      const level = hMatch[1].length;
+      const level = Math.min(3, hMatch[1].length);
       const rawText = hMatch[2].trim();
-      const id = slugify(rawText);
-      if (level === 2) toc.push({ id, text: rawText });
-      blocks.push(`<h${level} id="${id}">${renderInline(rawText)}</h${level}>`);
+      const id = slugify(rawText.replace(/[*_~]/g, '')) || 'muc-' + (toc.length + 1);
+      if (level === 2) toc.push({ id, text: rawText.replace(/[*_~]/g, '') });
+      blocks.push('<h' + level + ' id="' + id + '">' + renderInline(rawText) + '</h' + level + '>');
       i++;
       continue;
     }
 
-    // Blockquote (supports multi-paragraph & auto-detects Classical Chinese Hán văn)
+    // Blockquote (auto-detects Classical Chinese Hán văn)
     if (line.startsWith('>')) {
       const qLines = [];
       while (i < lines.length && lines[i].trim().startsWith('>')) {
-        qLines.push(lines[i].trim().replace(/^>\s?/, ''));
+        qLines.push(lines[i].replace(/^\s*>\s?/, ''));
         i++;
       }
-      const qParagraphs = qLines
-        .join('\n')
-        .split(/\n{2,}/)
-        .map((p) => p.trim())
-        .filter(Boolean);
-      const hasHanzi = /[\u4e00-\u9fff]{4,}/.test(qParagraphs.join(' '));
+      const paras = [];
+      let cur = [];
+      for (const q of qLines) {
+        if (!q.trim()) {
+          if (cur.length) paras.push(cur);
+          cur = [];
+        } else cur.push(q);
+      }
+      if (cur.length) paras.push(cur);
+      const hasHanzi = /[\u4e00-\u9fff]{4,}/.test(qLines.join(' '));
       const cls = hasHanzi ? ' class="hanzi-quote"' : '';
-      blocks.push(`<blockquote${cls}>${qParagraphs.map((p) => `<p>${renderInline(p)}</p>`).join('')}</blockquote>`);
+      blocks.push('<blockquote' + cls + '>' + paras.map((p) => '<p>' + renderInline(joinLines(p)) + '</p>').join('') + '</blockquote>');
       continue;
     }
 
-    // Unordered list
-    if (/^[-*]\s+/.test(line)) {
-      const items = [];
-      while (i < lines.length && /^[-*]\s+/.test(lines[i].trim())) {
-        items.push(`<li>${renderInline(lines[i].trim().replace(/^[-*]\s+/, ''))}</li>`);
-        i++;
-      }
-      blocks.push(`<ul>${items.join('')}</ul>`);
+    if (LIST_ITEM.test(lines[i])) {
+      const list = renderList(lines, i);
+      blocks.push(list.html);
+      i = list.next;
       continue;
     }
 
-    // Standalone image line ![alt](url)
-    const imgOnly = line.match(/^!\[([^\]]*)\]\(([^)\s]+)\)$/);
+    const imgOnly = line.match(/^!\[([^\]]*)\]\(((?:[^\s()]|\([^\s()]*\))+)\)$/);
     if (imgOnly) {
-      const alt = escapeHtml(imgOnly[1]);
-      const url = escapeHtml(imgOnly[2]);
-      const cap = alt ? `<figcaption>${alt}</figcaption>` : '';
-      blocks.push(`<figure class="article-cover"><img src="${url}" alt="${alt}" referrerpolicy="no-referrer" onerror="window.nhacNyImgFallback(this)" />${cap}</figure>`);
+      blocks.push(figure(escapeHtml(imgOnly[1]), escapeHtml(cleanUrl(imgOnly[2]))));
       i++;
       continue;
     }
 
-    // Paragraph (guaranteed to consume at least 1 line)
-    const pLines = [line];
+    const pLines = [lines[i]];
     i++;
-    while (i < lines.length && lines[i].trim() && !isBlockStart(lines[i].trim())) {
-      pLines.push(lines[i].trim());
+    // after a hard line break ("  " at end) the next line always stays in the paragraph
+    while (i < lines.length && lines[i].trim() && (/ {2,}$/.test(lines[i - 1]) || !isBlockStart(lines[i].trim()))) {
+      pLines.push(lines[i]);
       i++;
     }
-    blocks.push(`<p>${renderInline(pLines.join(' '))}</p>`);
+    blocks.push('<p>' + renderInline(joinLines(pLines)) + '</p>');
   }
 
   return { html: blocks.join('\n'), toc };

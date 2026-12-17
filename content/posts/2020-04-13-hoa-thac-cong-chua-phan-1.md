@@ -5,7 +5,7 @@ date: 2020-04-13
 category: Tông thất
 section: su-thanh
 featured: false
-excerpt: "I. HÒA THẠC CÔNG CHÚA LÀ HOÀNG NỮ 1. Nộn Triết Cách cách Nộn Triết Cách cách là con gái của Thanh Thái Tổ Nỗ Nhĩ Cáp Xích và Trắc phi Y Nhĩ Căn Giác La thị. Giữa những năm Thiên Mệnh…"
+excerpt: "Nộn Triết Cách cách là con gái của Thanh Thái Tổ Nỗ Nhĩ Cáp Xích và Trắc phi Y Nhĩ Căn Giác La thị. Giữa những năm Thiên Mệnh, gả cho bà gả cho Đạt Nhĩ Hán – con trai…"
 sourceUrl: https://nhacny.wordpress.com/2020/04/13/hoa-thac-cong-chua-phan-1/
 ---
 
@@ -15,7 +15,7 @@ sourceUrl: https://nhacny.wordpress.com/2020/04/13/hoa-thac-cong-chua-phan-1/
 
 Nộn Triết Cách cách là con gái của Thanh Thái Tổ Nỗ Nhĩ Cáp Xích và Trắc phi Y Nhĩ Căn Giác La thị.
 
-Giữa những năm Thiên Mệnh, gả cho bà gả cho Đạt Nhĩ Hán - con trai của Triêm Hà Cô (muội muội đồng mẫu của Nỗ Nhĩ Cáp Xích). Công chúa và ngạch phò là biểu huynh muội.
+Giữa những năm Thiên Mệnh, gả cho bà gả cho Đạt Nhĩ Hán – con trai của Triêm Hà Cô (muội muội đồng mẫu của Nỗ Nhĩ Cáp Xích). Công chúa và ngạch phò là biểu huynh muội.
 
 Năm Sùng Đức nguyên niên (1636), bà được phong **Hòa Thạc Công chúa**.
 
@@ -27,7 +27,7 @@ Công chúa là con gái của Thanh Thái Tông Hoàng Thái Cực và Thứ ph
 
 Sơ hào **Hòa Thạc Công chúa**.
 
-Năm Thuận Trị thứ 10 (1653), 13 tuổi, gả cho Ngô Ứng Hùng - con trai Bình Tây vương Ngô Tam Quế. Bà là 1 trong 4 trường hợp của nhà Thanh và trường hợp duy nhất thời Khang Hy gả cho cho người Hán.
+Năm Thuận Trị thứ 10 (1653), 13 tuổi, gả cho Ngô Ứng Hùng – con trai Bình Tây vương Ngô Tam Quế. Bà là 1 trong 4 trường hợp của nhà Thanh và trường hợp duy nhất thời Khang Hy gả cho cho người Hán.
 
 Năm Thuận Trị thứ 16 (1659), tấn phong **Hòa Thạc Trưởng Công chúa**.
 
@@ -53,7 +53,7 @@ Năm Khang Hy thứ 31 (1692), phong **Hòa Thạc Đoan Tĩnh Công chúa**, g�
 
 Năm Khang Hy thứ 49 (1710), công chúa mất, thọ 37 tuổi.
 
-### 5. Ôn Khác Công Chúa
+### 5. [Ôn Khác Công Chúa](#/post/tong-that-he-liet-hoa-thac-on-khac-cong-chua)
 
 Công Chúa là con gái của Thanh Thánh Tổ Khang Hy Đế và Kính Mẫn Hoàng Quý phi Chương Giai thị.
 
@@ -73,11 +73,7 @@ Năm Càn Long nguyên niên (1736), công chúa mất, thọ 48 tuổi.
 
 ---
 
-Tôn Thừa Vận là ngoại tôn của Cố Luân Ngao Hán Công chúa, con trai của Danh tướng Tôn Tư Khắc.
-
-Công chúa và Ngạch phò có một người con trai là Tôn Ngũ Phúc.
-
-Sau Tôn Ngũ Phúc thú Quận chúa - con gái Liêm Thân vương Dận Tự.
+Tôn Thừa Vận là ngoại tôn của Cố Luân Ngao Hán Công chúa, con trai của Danh tướng Tôn Tư Khắc. Công chúa và Ngạch phò có một người con trai là Tôn Ngũ Phúc. Sau Tôn Ngũ Phúc thú Quận chúa – con gái Liêm Thân vương Dận Tự.
 
 ### 7. Đôn Khác Công Chúa
 
@@ -101,7 +97,7 @@ Năm Ung Chính nguyên niên (1723), truy phong **Hòa Thạc Hoài Khác Công
 
 Công chúa là con gái của Thanh Cao Tông Càn Long Đế và Thuần Huệ Hoàng quý phi Tô thị. Tương truyền, khi công chúa được hạ sinh, bàn tay khép dính liền giống hình bàn tay Phật, vì vậy dân gian còn gọi là [**Phật Thủ Công chúa**].
 
-Năm Càn Long thứ 25 (1760), phong **Hòa Thạc Hòa Gia Công chúa**, gả cho Phúc Long An - con trai của Đại học sĩ Phó Hằng (em trai của Hiếu Hiền Thuần Hoàng hậu)
+Năm Càn Long thứ 25 (1760), phong **Hòa Thạc Hòa Gia Công chúa**, gả cho Phúc Long An – con trai của Đại học sĩ Phó Hằng (em trai của Hiếu Hiền Thuần Hoàng hậu)
 
 Năm Càn Long thứ 32 (1767), công chúa mất, thọ 21 tuổi.
 
@@ -111,13 +107,13 @@ Công chúa là con gái của Thanh Cao Tông Càn Long Đế và Hiếu Nghi T
 
 Năm Càn Long thứ 36 (1771), phong **Hòa Thạc Hòa Khác Công chúa**.
 
-Năm thứ 37 (1772), gả cho Trát Lan Thái - con trai của Nhất đẳng Vũ nghị Mưu Dũng công Triệu Huệ của Ô Nhã thị.
+Năm thứ 37 (1772), gả cho Trát Lan Thái – con trai của Nhất đẳng Vũ nghị Mưu Dũng công Triệu Huệ của Ô Nhã thị.
 
 Càn Long năm thứ 45 (1780), công chúa qua đời, thọ 22 tuổi.
 
 ---
 
-Công chúa có 2 con gái, trưởng nữ được đưa vào cung nuôi dưỡng, sau được chỉ hôn với [Khoa Nhĩ Thấm] Lân Thấm Đa Nhĩ Tể - con trai của Trác Lý Khắc Đồ Thân vương Cung Cách Lạt Bố Thản, tức cháu đời thứ 6 của Ngô Khắc Thiện.
+Công chúa có 2 con gái, trưởng nữ được đưa vào cung nuôi dưỡng, sau được chỉ hôn với [Khoa Nhĩ Thấm] Lân Thấm Đa Nhĩ Tể – con trai của Trác Lý Khắc Đồ Thân vương Cung Cách Lạt Bố Thản, tức cháu đời thứ 6 của Ngô Khắc Thiện.
 
 ### 11. Trang Kính Công Chúa
 

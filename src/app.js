@@ -1,6 +1,4 @@
-/* ==========================================================================
-   NHẠC NY — Interactive Editorial Blog Engine
-   ========================================================================== */
+/* Nhạc Ny — client renderer (hash routes, no dependencies) */
 
 (function () {
   const DATA = window.__NHAC_NY_DATA__;
@@ -8,34 +6,39 @@
 
   const appEl = document.getElementById('app');
   const progressEl = document.getElementById('readingProgress');
-  const searchModal = document.getElementById('searchModal');
-  const globalSearchInput = document.getElementById('globalSearchInput');
-  const globalSearchResults = document.getElementById('globalSearchResults');
-  const mobileNav = document.getElementById('mobileNav');
-  const toastEl = document.getElementById('toast');
+  const searchLayer = document.getElementById('searchModal');
+  const searchInput = document.getElementById('globalSearchInput');
+  const searchResults = document.getElementById('globalSearchResults');
+  const themeBtn = document.getElementById('themeBtn');
+
+  const THEMES = [
+    { id: 'paper', label: 'Giấy' },
+    { id: 'sepia', label: 'Cổ thư' },
+    { id: 'night', label: 'Đêm' },
+  ];
+
+  const HAN_NUM = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十'];
 
   const state = {
-    homeCategory: 'Tất cả',
-    homeShowAll: false,
     suThanhVolume: 'all',
     suThanhQuery: '',
     hpPairing: 'all',
     hpQuery: '',
-    readerSize: Number(localStorage.getItem('nhacny_font_size')) || 18,
+    readerSize: Number(localStorage.getItem('nhacny_font_size')) || 19,
     theme: localStorage.getItem('nhacny_theme') || 'paper',
   };
 
   /* ---------- Utilities ---------- */
 
-  function escapeHtml(str) {
-    return String(str || '')
+  function esc(str) {
+    return String(str == null ? '' : str)
       .replace(/&/g, '&amp;')
       .replace(/</g, '&lt;')
       .replace(/>/g, '&gt;')
       .replace(/"/g, '&quot;');
   }
 
-  function normalizeVi(str) {
+  function norm(str) {
     return String(str || '')
       .normalize('NFD')
       .replace(/[\u0300-\u036f]/g, '')
@@ -44,998 +47,866 @@
       .toLowerCase();
   }
 
-  function formatDateVi(isoDate) {
-    if (!isoDate) return '';
-    const [y, m, d] = String(isoDate).split('-');
-    if (!y || !m || !d) return isoDate;
-    return `${Number(d)} Tháng ${Number(m)}, ${y}`;
+  function fmtDate(iso) {
+    const [y, m, d] = String(iso || '').split('-');
+    if (!y || !m || !d) return iso || '';
+    return `${d.padStart(2, '0')}/${m.padStart(2, '0')}/${y}`;
+  }
+
+  function hanNum(n) {
+    if (n <= 10) return HAN_NUM[n - 1];
+    if (n < 20) return '十' + HAN_NUM[n - 11];
+    return String(n);
   }
 
   function domainLabel(url) {
     try {
       const host = new URL(url).hostname.replace(/^www\./, '');
-      if (host.includes('wattpad')) return 'Wattpad';
-      if (host.includes('wordpress')) return host.split('.')[0];
+      if (host.endsWith('wordpress.com')) return host.split('.')[0];
+      if (host.includes('wattpad')) return 'wattpad';
       return host;
     } catch {
-      return 'Liên kết';
+      return '';
     }
   }
 
-  function showToast(msg) {
-    toastEl.textContent = msg;
-    toastEl.classList.add('show');
-    clearTimeout(showToast._t);
-    showToast._t = setTimeout(() => toastEl.classList.remove('show'), 2600);
+  function isLocal(url) {
+    return String(url || '').startsWith('#/');
   }
 
-  // Graceful handcrafted artistic SVG fallback if external image cannot load
-  const FALLBACK_SVG =
-    'data:image/svg+xml;charset=UTF-8,' +
-    encodeURIComponent(`
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
-        <defs>
-          <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#f2e9d8"/>
-            <stop offset="100%" stop-color="#e4d4b9"/>
-          </linearGradient>
-        </defs>
-        <rect width="400" height="500" fill="url(#g)"/>
-        <circle cx="290" cy="110" r="52" fill="#8f2d2d" opacity="0.14"/>
-        <path d="M50 420 Q170 300 350 220" stroke="#5e5348" stroke-width="2.2" fill="none" opacity="0.45"/>
-        <path d="M180 315 Q210 265 265 245" stroke="#5e5348" stroke-width="1.6" fill="none" opacity="0.4"/>
-        <circle cx="218" cy="285" r="7" fill="#8f2d2d" opacity="0.72"/>
-        <circle cx="252" cy="252" r="5" fill="#8f2d2d" opacity="0.6"/>
-        <circle cx="296" cy="232" r="6" fill="#a67c3b" opacity="0.65"/>
-        <rect x="164" y="180" width="72" height="72" rx="8" fill="#8f2d2d"/>
-        <rect x="170" y="186" width="60" height="60" rx="5" fill="none" stroke="#fffaf2" stroke-opacity="0.55" stroke-width="1.5"/>
-        <text x="200" y="229" text-anchor="middle" fill="#fffaf2" font-size="36" font-family="serif">樂</text>
-        <text x="200" y="378" text-anchor="middle" fill="#5e5348" font-size="16" font-family="Georgia, serif" letter-spacing="4">NHẠC NY</text>
-      </svg>
-    `);
+  function linkAttrs(url) {
+    return isLocal(url) ? '' : ' target="_blank" rel="noopener"';
+  }
 
+  function seal(text, cls) {
+    return `<span class="seal ${cls || ''}" lang="zh" aria-hidden="true">${esc(text)}</span>`;
+  }
+
+  function sectionHead(han, title, right) {
+    return `
+      <div class="section-head">
+        <h2><span class="han-label" lang="zh">${han}</span>${esc(title)}</h2>
+        ${right || ''}
+      </div>`;
+  }
+
+  // Broken images: drop the figure instead of showing a placeholder.
   window.nhacNyImgFallback = function (img) {
-    if (img.dataset.fallbackApplied) return;
-    img.dataset.fallbackApplied = '1';
-    img.src = FALLBACK_SVG;
+    const fig = img.closest('figure');
+    if (fig) fig.remove();
+    else img.remove();
   };
 
-  /* ---------- Theme & Font Size ---------- */
+  /* ---------- Derived data ---------- */
 
-  function applyTheme(theme) {
-    state.theme = theme;
-    document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('nhacny_theme', theme);
-    document.querySelectorAll('[data-set-theme]').forEach((btn) => {
-      btn.classList.toggle('active', btn.dataset.setTheme === theme);
+  const posts = DATA.posts;
+  const books = DATA.catalog.truyenEdit || [];
+  const volumes = DATA.catalog.suThanh || [];
+  const hpGroups = DATA.catalog.hpFanfics || [];
+  const postBySlug = new Map(posts.map((p) => [p.slug, p]));
+
+  const chapterIndex = new Map(); // slug -> { book, idx }
+  books.forEach((book) => {
+    (book.chapters || []).forEach((ch, idx) => {
+      if (isLocal(ch.url)) chapterIndex.set(ch.url.replace(/^#\/post\//, ''), { book, idx });
     });
+  });
+
+  const totalSuThanh = volumes.reduce((s, v) => s + v.items.length, 0);
+  const totalHp = hpGroups.reduce((s, g) => s + g.items.length, 0);
+
+  function chapterCount(book) {
+    return (book.chapters || []).filter((c) => /^chương/i.test(c.label)).length;
+  }
+
+  /* ---------- Theme & size ---------- */
+
+  function applyTheme(id) {
+    const t = THEMES.find((x) => x.id === id) || THEMES[0];
+    state.theme = t.id;
+    document.documentElement.setAttribute('data-theme', t.id);
+    localStorage.setItem('nhacny_theme', t.id);
+    themeBtn.textContent = t.label;
+  }
+
+  function cycleTheme() {
+    const i = THEMES.findIndex((t) => t.id === state.theme);
+    applyTheme(THEMES[(i + 1) % THEMES.length].id);
   }
 
   function applyReaderSize(size) {
-    const clamped = Math.max(15, Math.min(23, size));
-    state.readerSize = clamped;
-    document.documentElement.style.setProperty('--reader-size', `${clamped}px`);
-    localStorage.setItem('nhacny_font_size', String(clamped));
+    state.readerSize = Math.max(15, Math.min(24, size));
+    document.documentElement.style.setProperty('--reader-size', `${state.readerSize}px`);
+    localStorage.setItem('nhacny_font_size', String(state.readerSize));
   }
 
-  /* ---------- Counts ---------- */
+  /* ---------- Visual helpers ---------- */
 
-  const totalSuThanh = DATA.catalog.suThanh.reduce((sum, v) => sum + v.items.length, 0);
-  const totalHpFics = DATA.catalog.hpFanfics.reduce((sum, g) => sum + g.items.length, 0);
+  const CATEGORY_HAN = {
+    'Hậu cung': '宮',
+    'Hậu Phi Phúc tấn': '后',
+    'Tông thất': '宗',
+    'Kỳ nhân': '旗',
+    'Sử Thanh': '史',
+    'Lăng tẩm': '陵',
+    'Tản ký': '記',
+    'Hình ảnh': '圖',
+    'Truyện edit': '譯',
+    'Đồng nhân HP': '同',
+  };
+  const VOLUME_HAN = { 'hau-cung': '宮', 'tong-that': '宗', 'ky-nhan': '旗', 'lang-tam-tan-ky': '陵' };
+  const TONES = ['dai', 'zhe', 'zhu', 'qing', 'xiang'];
 
-  /* ---------- View Renderers ---------- */
+  function toneFor(key) {
+    let h = 0;
+    for (const ch of String(key)) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+    return TONES[h % TONES.length];
+  }
+
+  // Thumbnail: the post's cover if it loads, otherwise a lettered tile.
+  function thumb(post, size) {
+    const han = (post && post.han) || CATEGORY_HAN[post && post.category] || '清';
+    const tone = toneFor(post ? post.category : 'x');
+    const img =
+      post && post.cover
+        ? `<img src="${esc(post.cover)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="window.nhacNyThumbFail(this)" />`
+        : '';
+    return `<span class="thumb tone-${tone} ${size || ''} ${img ? '' : 'is-tile'}" data-han="${han}" aria-hidden="true">${img}</span>`;
+  }
+
+  window.nhacNyThumbFail = function (img) {
+    const box = img.parentNode;
+    img.remove();
+    if (box) box.classList.add('is-tile');
+  };
+
+  // 線裝書 thread-bound book cover drawn in CSS.
+  function bookCover(book, i) {
+    return `
+      <span class="bookcover tone-${['dai', 'zhu', 'qing', 'zhe'][i % 4]}" aria-hidden="true">
+        <span class="bookcover-slip">${esc(book.title)}</span>
+        <span class="bookcover-thread"></span>
+      </span>`;
+  }
+
+  function bookLinks(book, small) {
+    const sz = small ? ' btn-sm' : '';
+    const first = book.chapters[0];
+    const last = book.chapters[book.chapters.length - 1];
+    const firstCh = book.chapters.find((c) => /^chương/i.test(c.label)) || first;
+    return `
+      <div class="btn-row">
+        ${firstCh ? `<a class="btn btn-primary${sz}" href="${esc(firstCh.url)}"${linkAttrs(firstCh.url)}>Đọc từ đầu</a>` : ''}
+        ${last && last !== firstCh ? `<a class="btn${sz}" href="${esc(last.url)}"${linkAttrs(last.url)}>Chương mới nhất</a>` : ''}
+        ${!small && first && first !== firstCh ? `<a class="btn btn-quiet" href="${esc(first.url)}"${linkAttrs(first.url)}>Giới thiệu</a>` : ''}
+      </div>`;
+  }
+
+  /* ---------- Shared pieces ---------- */
+
+  function hotList() {
+    const hot = DATA.site.hotQingPosts || [];
+    if (!hot.length) return '';
+    return `
+      <aside class="aside-note panel">
+        <span class="aside-label">Hay được đọc</span>
+        <ul>${hot.map((h) => `<li><a href="${esc(h.url)}"${linkAttrs(h.url)}>${esc(h.title)}</a></li>`).join('')}</ul>
+      </aside>`;
+  }
+
+  function hangingScroll(src, cls) {
+    if (!src) return '';
+    return `
+      <figure class="scroll ${cls || ''}" aria-hidden="true">
+        <span class="scroll-string"></span>
+        <span class="scroll-mount"><img src="${esc(src)}" alt="" onerror="window.nhacNyImgFallback(this)" /></span>
+        <span class="scroll-rod"></span>
+      </figure>`;
+  }
+
+  function postRow(p) {
+    return `
+      <a class="post-row" href="#/post/${esc(p.slug)}">
+        ${thumb(p)}
+        <span class="post-row-body">
+          <span class="post-row-title">${esc(p.title)}</span>
+          <span class="small">${esc(p.category)} · ${fmtDate(p.date)}</span>
+        </span>
+      </a>`;
+  }
+
+  function volumeTiles() {
+    return `
+      <div class="tiles tiles-4">
+        ${volumes
+          .map(
+            (v, vi) => `
+          <a class="tile panel" href="#/su-thanh/${esc(v.id)}">
+            <span class="vol-han" lang="zh" aria-hidden="true">${VOLUME_HAN[v.id] || '史'}</span>
+            <span class="juan" lang="zh">卷${hanNum(vi + 1)}</span>
+            <span class="tile-name">${esc(v.name)}</span>
+            <span class="small">${v.items.length} bài</span>
+          </a>`
+          )
+          .join('')}
+      </div>`;
+  }
+
+  /* ---------- Home ---------- */
 
   function renderHome() {
-    const featured = DATA.posts.find((p) => p.featured) || DATA.posts[0];
-    const categories = ['Tất cả', ...Array.from(new Set(DATA.posts.map((p) => p.category)))];
-    const filteredPosts =
-      state.homeCategory === 'Tất cả'
-        ? DATA.posts
-        : DATA.posts.filter((p) => p.category === state.homeCategory);
-    const visiblePosts = state.homeShowAll ? filteredPosts : filteredPosts.slice(0, 10);
+    const pinned = posts.find((p) => p.featured);
+    const recent = posts.filter((p) => p.section !== 'truyen-edit' && p !== pinned).slice(0, 5);
+    const lead = recent[0];
+    const rest = recent.slice(1);
 
     return `
-      <div class="view-fade">
-        <section class="hero">
-          <div class="container hero-grid">
-            <div>
-              <div class="eyebrow">${escapeHtml(DATA.site.subtitle)}</div>
-              <div class="hero-title-row">
-                <h1 class="hero-title">${escapeHtml(DATA.site.title)}</h1>
-                <span class="hero-seal-pill" title="Ấn triện Nhạc Ny">樂尼</span>
-              </div>
-              <p class="hero-lead">${escapeHtml(DATA.site.tagline)}</p>
-              <div class="hero-actions">
-                <a href="#/su-thanh" class="btn btn-primary">Khám phá Sử Thanh →</a>
-                <a href="#/dong-nhan-hp" class="btn btn-secondary">Kho Đồng nhân HP</a>
-                <a href="#/truyen-edit" class="btn btn-ghost">Truyện Edit</a>
-              </div>
-              <div class="hero-stats">
-                <div class="stat-item">
-                  <span class="stat-num">${totalSuThanh}+</span>
-                  <span class="stat-label">Bài viết Sử Thanh</span>
-                </div>
-                <div class="stat-item">
-                  <span class="stat-num">${totalHpFics}</span>
-                  <span class="stat-label">Bộ đồng nhân Harry Potter</span>
-                </div>
-                <div class="stat-item">
-                  <span class="stat-num">100%</span>
-                  <span class="stat-label">Truyện sủng, không ngược</span>
-                </div>
-              </div>
+      <div class="home">
+        <section class="wrap hero">
+          <div class="title-slip" lang="zh" aria-hidden="true">樂尼書房</div>
+          <div class="hero-text">
+            <p class="hero-kicker">Sử Thanh <span>·</span> Truyện edit <span>·</span> Đồng nhân HP</p>
+            <p class="intro">${esc(DATA.site.tagline)}</p>
+            <p class="frontis-sign">— ${esc(DATA.site.author.caption)}</p>
+            <div class="btn-row">
+              <a href="#/su-thanh" class="btn btn-primary">Đọc Sử Thanh</a>
+              <a href="#/truyen-edit" class="btn">Truyện edit</a>
+              <a href="#/dong-nhan-hp" class="btn">Đồng nhân HP</a>
             </div>
+          </div>
+          ${hangingScroll(DATA.site.author.avatar, 'hero-scroll')}
+        </section>
 
-            <aside class="hero-art-card">
-              <div class="hero-art-frame">
-                <img
-                  src="${escapeHtml(DATA.site.author.avatar)}"
-                  alt="Hình minh họa thư phòng Nhạc Ny"
-                  referrerpolicy="no-referrer"
-                  onerror="window.nhacNyImgFallback(this)"
-                />
-              </div>
-              <div class="hero-art-caption">${escapeHtml(DATA.site.author.caption)}</div>
-            </aside>
+        <section class="band">
+          <div class="wrap">
+            ${sectionHead('譯文', 'Truyện đang edit', '<a href="#/truyen-edit">Cả tủ truyện →</a>')}
+            <div class="shelf">
+              ${books
+                .map((book, i) => {
+                  const n = chapterCount(book);
+                  const state = /cập nhật/i.test(book.status) ? 'đang ra' : /trọn|hoàn/i.test(book.status) ? 'đã xong' : '';
+                  return `
+                <article class="shelf-item">
+                  ${bookCover(book, i)}
+                  <div class="shelf-info">
+                    <h3>${esc(book.title)}</h3>
+                    <p>${esc(book.subtitle)}</p>
+                    <p>${n ? `${n} chương` : `${book.chapters.length} phần`}${state ? ` · ${state}` : ''}</p>
+                    ${bookLinks(book, true)}
+                  </div>
+                </article>`;
+                })
+                .join('')}
+            </div>
+            <div class="plank" aria-hidden="true"></div>
           </div>
         </section>
 
-        ${
-          featured
-            ? `
-        <section class="section-block">
-          <div class="container">
-            <div class="section-header">
-              <div>
-                <div class="section-kicker">Bài tiêu điểm</div>
-                <h2 class="section-title">Tuyển chọn từ Thanh Cung Sử</h2>
-              </div>
-              <a href="#/su-thanh" class="section-link">Xem toàn bộ mục lục (${totalSuThanh}) →</a>
+        <div class="wrap split">
+          <div class="main-col">
+            ${sectionHead('清史', 'Sử Thanh', `<a href="#/su-thanh">Mục lục đầy đủ (${totalSuThanh}) →</a>`)}
+            ${volumeTiles()}
+
+            <h3 class="subhead">Bài mới đăng</h3>
+            ${
+              lead
+                ? `<a class="lead-post" href="#/post/${esc(lead.slug)}">
+                     ${thumb(lead, 'thumb-wide')}
+                     <span class="lead-body">
+                       <span class="small">${esc(lead.category)} · ${fmtDate(lead.date)} · ${lead.readingMinutes} phút đọc</span>
+                       <span class="lead-title">${esc(lead.title)}</span>
+                       <span class="lead-excerpt">${esc(lead.excerpt)}</span>
+                     </span>
+                   </a>`
+                : ''
+            }
+            <div class="post-rows">${rest.map(postRow).join('')}</div>
+            <div class="btn-row">
+              <a href="#/su-thanh" class="btn">Xem cả ${totalSuThanh} bài Sử Thanh →</a>
             </div>
-
-            <article class="featured-card" data-open-post="${escapeHtml(featured.slug)}">
-              <div class="featured-media">
-                <img
-                  src="${escapeHtml(featured.cover || '')}"
-                  alt="${escapeHtml(featured.title)}"
-                  referrerpolicy="no-referrer"
-                  onerror="window.nhacNyImgFallback(this)"
-                />
-              </div>
-              <div class="featured-body">
-                <div class="badge-row">
-                  <span class="cat-badge">${escapeHtml(featured.category)}</span>
-                  <span class="meta-text">${formatDateVi(featured.date)} · ${featured.readingMinutes} phút đọc</span>
-                </div>
-                <h3 class="featured-title">${escapeHtml(featured.title)}</h3>
-                <p class="featured-excerpt">${escapeHtml(featured.excerpt)}</p>
-                <span class="read-more-inline">Đọc bài viết →</span>
-              </div>
-            </article>
           </div>
-        </section>
-        `
-            : ''
-        }
 
-        <section class="section-block">
-          <div class="container editorial-layout">
-            <div>
-              <div class="section-header">
-                <div>
-                  <div class="section-kicker">Mới ra lò</div>
-                  <h2 class="section-title">Các bài viết gần đây</h2>
-                </div>
-              </div>
+          <aside class="side-col">
+            ${
+              pinned
+                ? `<section>
+                     ${sectionHead('薦', 'Bài nên đọc')}
+                     <a class="leaf leaf-stack panel" href="#/post/${esc(pinned.slug)}">
+                       <span class="leaf-img">${thumb(pinned, 'thumb-lg')}</span>
+                       <span class="leaf-body">
+                         <span class="small">${esc(pinned.category)} · ${pinned.readingMinutes} phút đọc</span>
+                         <span class="leaf-title">${esc(pinned.title)}</span>
+                         <span class="btn btn-primary btn-sm">Đọc bài</span>
+                       </span>
+                     </a>
+                   </section>`
+                : ''
+            }
 
-              <div class="filter-bar" role="tablist" aria-label="Lọc theo chuyên mục">
-                ${categories
+            <section>
+              ${sectionHead('同人', 'Đồng nhân HP', `<a href="#/dong-nhan-hp">${totalHp} bộ →</a>`)}
+              <div class="cp-list">
+                ${hpGroups
                   .map(
-                    (cat) => `
-                  <button
-                    type="button"
-                    class="filter-chip ${state.homeCategory === cat ? 'active' : ''}"
-                    data-home-cat="${escapeHtml(cat)}"
-                  >${escapeHtml(cat)}</button>`
+                    (g, i) => `
+                  <a class="cp-item" href="#/dong-nhan-hp/${esc(g.pairingId)}">
+                    <span class="tile-tag tone-text-${['zhu', 'dai', 'qing'][i % 3]}">${esc(g.shortTag)}</span>
+                    <span class="cp-name">${esc(g.pairing)}</span>
+                    <span class="small">${g.items.length} bộ</span>
+                  </a>`
                   )
                   .join('')}
               </div>
+            </section>
 
-              <div class="post-list">
-                ${visiblePosts
-                  .map(
-                    (post) => `
-                  <article class="post-card" data-open-post="${escapeHtml(post.slug)}">
-                    <div class="badge-row">
-                      <span class="cat-badge ${post.section === 'truyen-edit' ? 'gold' : ''}">${escapeHtml(post.category)}</span>
-                      <span class="meta-text">${formatDateVi(post.date)}</span>
-                    </div>
-                    <h3 class="post-card-title">${escapeHtml(post.title)}</h3>
-                    <p class="post-card-excerpt">${escapeHtml(post.excerpt)}</p>
-                    <div class="post-card-footer">
-                      <span>${post.readingMinutes} phút đọc · Tác giả: ${escapeHtml(DATA.site.author.name)}</span>
-                      <span class="read-more-inline">Đọc tiếp →</span>
-                    </div>
-                  </article>
-                `
-                  )
-                  .join('')}
-              </div>
-
-              ${
-                filteredPosts.length > 10 && !state.homeShowAll
-                  ? `<div style="margin-top:22px;text-align:center;">
-                       <button type="button" class="btn btn-secondary" id="showAllPostsBtn">
-                         Xem thêm (${filteredPosts.length - 10} bài viết nữa)
-                       </button>
-                     </div>`
-                  : ''
-              }
-            </div>
-
-            <aside class="sidebar">
-              <div class="side-panel">
-                <h3 class="side-panel-title">
-                  <span>Thanh cung có gì hot</span>
-                  <small>Đọc nhiều</small>
-                </h3>
-                <ol class="hot-list">
-                  ${DATA.site.hotQingPosts
-                    .map((item, i) => {
-                      const isExt = !String(item.url || '').startsWith('#/');
-                      return `
-                    <li class="hot-item">
-                      <span class="hot-num">0${i + 1}</span>
-                      <div>
-                        <a href="${escapeHtml(item.url)}" ${isExt ? 'target="_blank" rel="noopener"' : ''} class="hot-link">
-                          ${escapeHtml(item.title)}${isExt ? ' ↗' : ''}
-                        </a>
-                        <span class="hot-meta">${escapeHtml(item.category)} · ${escapeHtml(item.date)}</span>
-                      </div>
-                    </li>
-                  `;
-                    })
-                    .join('')}
-                </ol>
-              </div>
-
-              <div class="side-panel">
-                <h3 class="side-panel-title">
-                  <span>Về Nhạc Ny</span>
-                  <small>Lời tựa</small>
-                </h3>
-                <p class="side-note">
-                  Blog cá nhân lưu giữ sử liệu Thanh triều, edit 100% truyện sủng ngọt và tổng hợp đồng nhân Harry Potter (SevHar, VolHar, SalHar).
-                </p>
-                <a href="#/gioi-thieu" class="section-link">Đọc đầy đủ lời tựa →</a>
-              </div>
-
-              <div class="side-panel">
-                <h3 class="side-panel-title">
-                  <span>Nhận bài mới</span>
-                  <small>Miễn phí</small>
-                </h3>
-                <p class="side-note">
-                  Để lại email để nhận thông báo mỗi khi Nhạc Ny lên bài Sử Thanh hoặc chương truyện edit mới.
-                </p>
-                <form class="subscribe-form" id="subscribeForm">
-                  <input type="email" class="text-input" placeholder="Email của bạn..." required />
-                  <button type="submit" class="btn btn-primary" style="justify-content:center;">Đăng ký theo dõi</button>
-                </form>
-              </div>
-            </aside>
-          </div>
-        </section>
+          </aside>
+        </div>
       </div>
     `;
   }
 
+  /* ---------- Sử Thanh ---------- */
+
   function renderSuThanhList() {
-    const q = normalizeVi(state.suThanhQuery);
-    const volumes = DATA.catalog.suThanh
-      .filter((v) => state.suThanhVolume === 'all' || v.id === state.suThanhVolume)
-      .map((v) => ({
+    const q = norm(state.suThanhQuery);
+    const vols = volumes
+      .map((v, vi) => ({
         ...v,
-        items: v.items.filter((it) => !q || normalizeVi(it.title).includes(q)),
+        vi,
+        items: v.items.filter((it) => !q || norm(it.title).includes(q)),
       }))
-      .filter((v) => v.items.length > 0);
+      .filter((v) => state.suThanhVolume === 'all' || v.id === state.suThanhVolume)
+      .filter((v) => v.items.length);
 
-    if (!volumes.length) {
-      return `<div class="search-empty">Không tìm thấy bài viết nào khớp với "${escapeHtml(state.suThanhQuery)}".</div>`;
-    }
+    if (!vols.length) return `<p class="empty">Không có bài nào khớp “${esc(state.suThanhQuery)}”.</p>`;
 
-    return volumes
+    return vols
       .map(
         (vol) => `
-      <section class="archive-volume">
-        <div class="volume-head">
-          <div class="volume-title-wrap">
-            <span class="volume-roman">${vol.roman}.</span>
-            <h2 class="volume-title">${escapeHtml(vol.name)}</h2>
-          </div>
-          <span class="volume-count">${vol.items.length} bài viết</span>
-        </div>
-        <p class="volume-desc">${escapeHtml(vol.description)}</p>
-        <div class="index-grid">
+      <section class="volume">
+        <h2><span class="juan" lang="zh">卷${hanNum(vol.vi + 1)}</span>${esc(vol.name)}</h2>
+        <p class="desc">${esc(vol.description)}</p>
+        <div class="post-rows">
           ${vol.items
-            .map((item, idx) => {
-              const hasLocal = item.slug && DATA.posts.some((p) => p.slug === item.slug);
-              const href = hasLocal ? `#/post/${item.slug}` : item.url;
-              const attrs = hasLocal ? '' : 'target="_blank" rel="noopener"';
+            .map((item) => {
+              const post = item.slug && postBySlug.get(item.slug);
+              const href = post ? `#/post/${item.slug}` : item.url;
               return `
-                <a href="${escapeHtml(href)}" ${attrs} class="index-row">
-                  <span class="index-row-left">
-                    <span class="index-num">${String(idx + 1).padStart(2, '0')}</span>
-                    <span class="index-title">${escapeHtml(item.title)}</span>
-                  </span>
-                  <span class="index-tag ${hasLocal ? 'local' : 'ext'}">
-                    ${hasLocal ? 'Đọc tại đây' : 'Bản lưu cũ ↗'}
-                  </span>
-                </a>
-              `;
+              <a class="post-row" href="${esc(href)}"${linkAttrs(href)}>
+                ${thumb(post || { category: vol.name, han: VOLUME_HAN[vol.id] })}
+                <span class="post-row-body">
+                  <span class="post-row-title">${esc(item.title)}${post ? '' : ' <span class="ext" title="Liên kết ngoài">↗</span>'}</span>
+                  <span class="small">${esc(item.date || '')}${post ? ` · ${post.readingMinutes} phút đọc` : ' · liên kết ngoài'}</span>
+                </span>
+              </a>`;
             })
             .join('')}
         </div>
-      </section>
-    `
+      </section>`
       )
       .join('');
   }
 
   function renderSuThanh() {
     return `
-      <div class="view-fade">
-        <section class="page-hero">
-          <div class="container">
-            <div class="eyebrow">Mục lục tổng hợp</div>
-            <h1 class="page-hero-title">Thanh Cung Sử</h1>
-            <p class="page-hero-desc">
-              Toàn bộ ${totalSuThanh} bài viết về lịch sử nhà Thanh được sắp xếp gọn gàng theo ${DATA.catalog.suThanh.length} quyển mục lục thay cho menu thả xuống dài dòng: <em>Hậu cung</em>, <em>Tông thất</em>, <em>Kỳ nhân Bát kỳ</em> và <em>Lăng tẩm · Tản ký</em>.
-            </p>
-          </div>
-        </section>
-
-        <div class="container">
-          <div class="toolbar-row">
-            <div class="filter-bar" style="margin-bottom:0;">
-              <button type="button" class="filter-chip ${state.suThanhVolume === 'all' ? 'active' : ''}" data-st-vol="all">
-                Tất cả (${totalSuThanh})
-              </button>
-              ${DATA.catalog.suThanh
-                .map(
-                  (v) => `
-                <button type="button" class="filter-chip ${state.suThanhVolume === v.id ? 'active' : ''}" data-st-vol="${v.id}">
-                  ${v.roman}. ${escapeHtml(v.name)} (${v.items.length})
-                </button>`
-                )
-                .join('')}
+      <div class="wrap page with-rail">
+        <aside class="rail">
+          <header class="page-head">
+            <span class="page-han" lang="zh" aria-hidden="true">清史</span>
+            <div>
+              <h1 class="page-title">Sử Thanh</h1>
+              <p class="lede">${totalSuThanh} bài về hậu cung, tông thất, Bát kỳ và lăng tẩm nhà Thanh.</p>
             </div>
-
-            <div class="search-inline">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-              <input type="search" class="text-input" id="suThanhSearch" value="${escapeHtml(state.suThanhQuery)}" placeholder="Lọc theo tên bài, Hoàng hậu, Bát kỳ..." />
-            </div>
-          </div>
-
-          <div class="archive-sections" id="suThanhList">
-            ${renderSuThanhList()}
-          </div>
-        </div>
+          </header>
+          <nav class="rail-nav" aria-label="Các quyển">
+            <a href="#/su-thanh" class="${state.suThanhVolume === 'all' ? 'active' : ''}">
+              <span class="juan" lang="zh">全</span><span>Tất cả</span><span class="c">${totalSuThanh}</span>
+            </a>
+            ${volumes
+              .map(
+                (v, vi) => `
+              <a href="#/su-thanh/${esc(v.id)}" class="${state.suThanhVolume === v.id ? 'active' : ''}">
+                <span class="juan" lang="zh">卷${hanNum(vi + 1)}</span><span>${esc(v.name)}</span><span class="c">${v.items.length}</span>
+              </a>`
+              )
+              .join('')}
+          </nav>
+          <input type="search" class="field" id="suThanhSearch" value="${esc(state.suThanhQuery)}" placeholder="Lọc theo tên bài…" />
+          ${hotList()}
+        </aside>
+        <div class="rail-main" id="suThanhList">${renderSuThanhList()}</div>
       </div>
     `;
   }
+
+  /* ---------- Truyện edit ---------- */
 
   function renderTruyenEdit() {
     return `
-      <div class="view-fade">
-        <section class="page-hero">
-          <div class="container">
-            <div class="eyebrow">Tủ sách cá nhân · 100% Truyện Sủng</div>
-            <h1 class="page-hero-title">Truyện Edit</h1>
-            <p class="page-hero-desc">
-              Những bộ truyện được chủ nhà tự tay edit vì đam mê: không sủng ngọt thì cũng tuyệt đối không ngược. Mỗi bộ đều có mục lục chương tách biệt, rõ ràng để tiện theo dõi.
-            </p>
+      <div class="wrap page">
+        <header class="page-head">
+          <span class="page-han" lang="zh" aria-hidden="true">譯文</span>
+          <div>
+            <h1 class="page-title">Truyện edit</h1>
+            <p class="lede">Truyện chủ nhà tự edit để đọc. Toàn truyện sủng, không có ngược.</p>
           </div>
-        </section>
+        </header>
 
-        <div class="container">
-          <div class="bookshelf-grid">
-            ${DATA.catalog.truyenEdit
-              .map(
-                (book) => `
-              <article class="book-card">
-                <div class="badge-row">
-                  <span class="cat-badge gold">${escapeHtml(book.status)}</span>
-                  ${book.tags.map((t) => `<span class="meta-text">· ${escapeHtml(t)}</span>`).join('')}
-                </div>
-                <h2 class="book-title">${escapeHtml(book.title)}</h2>
-                <div class="book-sub">${escapeHtml(book.subtitle)}</div>
-                <p class="book-desc">${escapeHtml(book.description)}</p>
-                <div class="chapter-list ${book.chapters.length > 8 ? 'scrollable' : ''}">
-                  <div class="chapter-list-count">Mục lục · ${book.chapters.length} phần</div>
-                  ${book.chapters
-                    .map((ch) => {
-                      const isExt = !String(ch.url || '').startsWith('#/');
-                      return `
-                    <a href="${escapeHtml(ch.url)}" ${isExt ? 'target="_blank" rel="noopener"' : ''} class="chapter-link">
-                      <span>${escapeHtml(ch.label)}</span>
-                      <span>${isExt ? 'Mở chương ↗' : 'Đọc ngay →'}</span>
-                    </a>
-                  `;
-                    })
-                    .join('')}
-                </div>
-              </article>
-            `
-              )
-              .join('')}
-          </div>
-        </div>
+        ${books
+          .map(
+            (book, bi) => `
+          <section class="book panel">
+            <div class="book-side">${bookCover(book, bi)}</div>
+            <div class="book-main">
+              <h2><span class="juan" lang="zh">卷${hanNum(bi + 1)}</span>${esc(book.title)}</h2>
+              <p class="small">${esc(book.subtitle)} · ${esc(book.status)}</p>
+              ${book.description ? `<p class="desc">${esc(book.description)}</p>` : ''}
+              ${bookLinks(book)}
+              <ol class="chapters">
+                ${book.chapters
+                  .map((ch) => `<li><a href="${esc(ch.url)}"${linkAttrs(ch.url)}>${esc(ch.label)}</a>${isLocal(ch.url) ? '' : ' <span class="ext">↗</span>'}</li>`)
+                  .join('')}
+              </ol>
+            </div>
+          </section>`
+          )
+          .join('')}
       </div>
     `;
   }
 
+  /* ---------- Đồng nhân HP ---------- */
+
   function renderHpList() {
-    const q = normalizeVi(state.hpQuery);
-    const groups = DATA.catalog.hpFanfics
+    const q = norm(state.hpQuery);
+    const groups = hpGroups
       .filter((g) => state.hpPairing === 'all' || g.pairingId === state.hpPairing)
       .map((g) => ({
         ...g,
-        items: g.items.filter((it) => !q || normalizeVi(it.title).includes(q) || normalizeVi(g.pairing).includes(q)),
+        items: g.items.filter((it) => !q || norm(it.title).includes(q) || norm(it.note).includes(q)),
       }))
-      .filter((g) => g.items.length > 0);
+      .filter((g) => g.items.length);
 
-    if (!groups.length) {
-      return `<div class="search-empty">Không tìm thấy bộ đồng nhân nào khớp với "${escapeHtml(state.hpQuery)}".</div>`;
-    }
+    if (!groups.length) return `<p class="empty">Không có bộ nào khớp “${esc(state.hpQuery)}”.</p>`;
 
     return groups
       .map(
         (g) => `
-      <section class="hp-group">
-        <div class="hp-group-head">
-          <h2 class="hp-group-title">
-            <span>${escapeHtml(g.pairing)}</span>
-            <span class="cat-badge jade">${escapeHtml(g.shortTag)}</span>
-          </h2>
-          <span class="volume-count">${g.items.length} bộ</span>
-        </div>
-        <div class="hp-grid">
+      <section class="volume">
+        <h2>${esc(g.pairing)} <span class="small">${g.items.length} bộ</span></h2>
+        <ol class="toc toc-cols">
           ${g.items
             .map(
-              (it, idx) => `
-            <a href="${escapeHtml(it.url)}" target="_blank" rel="noopener" class="hp-card">
-              <span class="hp-card-left">
-                <span class="hp-idx">${String(idx + 1).padStart(2, '0')}</span>
-                <span class="hp-title">
-                  ${escapeHtml(it.title)}
-                  ${it.note ? `<span class="hp-note">(${escapeHtml(it.note)})</span>` : ''}
-                </span>
-              </span>
-              <span class="hp-domain">${escapeHtml(domainLabel(it.url))} ↗</span>
-            </a>
-          `
+              (it, i) => `
+            <li>
+              <span class="n">${i + 1}</span>
+              <span class="t"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>${
+                it.note ? ` <span class="note">${esc(it.note)}</span>` : ''
+              }</span>
+              <span class="lead"></span>
+              <span class="r optional">${esc(domainLabel(it.url))}</span>
+            </li>`
             )
             .join('')}
-        </div>
-      </section>
-    `
+        </ol>
+      </section>`
       )
       .join('');
   }
 
   function renderDongNhanHP() {
     return `
-      <div class="view-fade">
-        <section class="page-hero">
-          <div class="container">
-            <div class="eyebrow" style="color:var(--jade);">Thư viện Đồng nhân · ${totalHpFics} bộ chọn lọc</div>
-            <h1 class="page-hero-title">List đồng nhân Harry Potter</h1>
-            <p class="page-hero-desc">
-              Tập hợp các bộ đồng nhân Harry Potter được chủ nhà sưu tầm và phân loại theo từng CP yêu thích (chỉ cần tiểu Har làm thụ và nhận mọi sủng ái trên thế gian).
-            </p>
-          </div>
-        </section>
-
-        <div class="container">
-          <div class="toolbar-row">
-            <div class="filter-bar" style="margin-bottom:0;">
-              <button type="button" class="filter-chip ${state.hpPairing === 'all' ? 'active' : ''}" data-hp-cp="all">
-                Tất cả (${totalHpFics})
-              </button>
-              ${DATA.catalog.hpFanfics
-                .map(
-                  (g) => `
-                <button type="button" class="filter-chip ${state.hpPairing === g.pairingId ? 'active' : ''}" data-hp-cp="${g.pairingId}">
-                  ${escapeHtml(g.pairing)} (${g.items.length})
-                </button>`
-                )
-                .join('')}
+      <div class="wrap page with-rail">
+        <aside class="rail">
+          <header class="page-head">
+            <span class="page-han" lang="zh" aria-hidden="true">同人</span>
+            <div>
+              <h1 class="page-title">Đồng nhân Harry Potter</h1>
+              <p class="lede">${totalHp} bộ chủ nhà đã đọc và giữ lại. Bấm tên truyện để sang nhà editor.</p>
             </div>
+          </header>
+          <nav class="rail-nav" aria-label="Lọc theo CP">
+            <button type="button" class="${state.hpPairing === 'all' ? 'active' : ''}" data-hp-cp="all">
+              <span>Tất cả CP</span><span class="c">${totalHp}</span>
+            </button>
+            ${hpGroups
+              .map(
+                (g, i) => `
+              <button type="button" class="${state.hpPairing === g.pairingId ? 'active' : ''}" data-hp-cp="${esc(g.pairingId)}">
+                <span><em class="tone-text-${['zhu', 'dai', 'qing'][i % 3]}">${esc(g.shortTag)}</em> ${esc(g.pairing)}</span><span class="c">${g.items.length}</span>
+              </button>`
+              )
+              .join('')}
+          </nav>
+          <input type="search" class="field" id="hpSearch" value="${esc(state.hpQuery)}" placeholder="Tìm tên truyện…" />
+        </aside>
+        <div class="rail-main" id="hpList">${renderHpList()}</div>
+      </div>
+    `;
+  }
 
-            <div class="search-inline">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-              <input type="search" class="text-input" id="hpSearch" value="${escapeHtml(state.hpQuery)}" placeholder="Tìm tên truyện đồng nhân HP..." />
-            </div>
+  /* ---------- Giới thiệu ---------- */
+
+  function renderAbout() {
+    const links = DATA.site.links || {};
+    const contact = [];
+    if (links.facebook && !/facebook\.com\/?$/.test(links.facebook)) contact.push(`<a class="btn btn-sm" href="${esc(links.facebook)}" target="_blank" rel="noopener">Facebook ↗</a>`);
+    if (links.email && !/example\.com/.test(links.email)) contact.push(`<a class="btn btn-sm" href="${esc(links.email)}">Thư cho chủ nhà</a>`);
+
+    return `
+      <div class="wrap page about">
+        ${hangingScroll(DATA.site.author.avatar, 'about-scroll')}
+        <div class="about-text">
+          <header class="page-head">
+            <span class="page-han" lang="zh" aria-hidden="true">序</span>
+            <div><h1 class="page-title">Lời tựa</h1></div>
+          </header>
+          <div class="prose">
+            ${DATA.site.author.bioParagraphs.map((p) => `<p>${esc(p)}</p>`).join('')}
           </div>
-
-          <div id="hpList">${renderHpList()}</div>
+          ${contact.length ? `<div class="btn-row">${contact.join('')}</div>` : ''}
+          <p class="signoff">${seal('樂尼', 'seal-sm')}<span>${esc(DATA.site.author.name)}</span></p>
         </div>
       </div>
     `;
   }
 
-  function renderAbout() {
+  /* ---------- Post ---------- */
+
+  function sizeControl() {
     return `
-      <div class="view-fade">
-        <section class="page-hero">
-          <div class="container">
-            <div class="eyebrow">Lời tựa thư phòng</div>
-            <h1 class="page-hero-title">Đôi lời từ chủ nhà Nhạc Ny</h1>
-            <p class="page-hero-desc">
-              Góc nhỏ cá nhân — nơi lưu giữ niềm yêu thích lịch sử Thanh triều và những câu chuyện ngọt ngào.
-            </p>
-          </div>
-        </section>
-
-        <div class="container about-grid">
-          <aside class="hero-art-card">
-            <div class="hero-art-frame">
-              <img
-                src="${escapeHtml(DATA.site.author.avatar)}"
-                alt="Minh họa Nhạc Ny"
-                referrerpolicy="no-referrer"
-                onerror="window.nhacNyImgFallback(this)"
-              />
-            </div>
-            <div class="hero-art-caption">${escapeHtml(DATA.site.author.caption)}</div>
-          </aside>
-
-          <div class="preface-card">
-            ${DATA.site.author.bioParagraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
-
-            <div class="taste-grid">
-              <div class="taste-box">
-                <div class="taste-label">Khẩu vị truyện</div>
-                <div class="taste-val">100% Sủng ngọt</div>
-              </div>
-              <div class="taste-box">
-                <div class="taste-label">CP chân ái</div>
-                <div class="taste-val">SevHar · VolHar · SalHar</div>
-              </div>
-              <div class="taste-box">
-                <div class="taste-label">Mảng lịch sử</div>
-                <div class="taste-val">Sử Thanh · Hậu cung</div>
-              </div>
-            </div>
-
-            <div class="hero-actions" style="margin-top:28px;margin-bottom:0;">
-              <a href="${escapeHtml(DATA.site.links.wordpressArchive)}" target="_blank" rel="noopener" class="btn btn-primary">
-                Ghé nhà cũ trên WordPress ↗
-              </a>
-              <a href="${escapeHtml(DATA.site.links.email)}" class="btn btn-secondary">
-                Liên hệ qua Email
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    `;
+      <span class="size-ctrl" aria-label="Cỡ chữ">
+        <button type="button" data-font="-1" title="Chữ nhỏ lại">A−</button>
+        <button type="button" data-font="1" title="Chữ to lên">A+</button>
+      </span>`;
   }
 
   function renderPost(slug) {
-    const idx = DATA.posts.findIndex((p) => p.slug === slug);
-    const post = DATA.posts[idx];
+    const post = postBySlug.get(slug);
     if (!post) {
       return `
-        <div class="container reader-shell view-fade">
-          <h1 class="article-title">Không tìm thấy bài viết</h1>
-          <p>Bài viết bạn tìm không tồn tại hoặc chưa được chuyển vào kho mới.</p>
-          <a href="#/" class="btn btn-primary">Quay về trang chủ</a>
-        </div>
-      `;
+        <div class="wrap page">
+          <h1 class="page-title">Không tìm thấy bài</h1>
+          <p>Bài này không có hoặc chưa chuyển sang nhà mới. <a href="#/">Về trang đầu</a>.</p>
+        </div>`;
     }
 
-    // Smart book-chapter navigation if this post belongs to a book in Truyện Edit
-    let prevLink = null;
-    let nextLink = null;
-    let prevLabel = '← Bài trước';
-    let nextLabel = 'Bài mới hơn →';
-    let parentBook = null;
+    const chap = chapterIndex.get(slug);
+    let title = post.title;
+    let html = post.html;
+    let toc = post.toc || [];
+    let kicker;
+    let prev = null;
+    let next = null;
+    let tocLink = null;
+    let margin;
 
-    for (const book of DATA.catalog.truyenEdit || []) {
-      const chIdx = (book.chapters || []).findIndex((c) => c.url === `#/post/${slug}`);
-      if (chIdx !== -1) {
-        parentBook = book;
-        prevLabel = '← Chương trước';
-        nextLabel = 'Chương sau →';
-        if (chIdx > 0) {
-          prevLink = { href: book.chapters[chIdx - 1].url, title: book.chapters[chIdx - 1].label };
-        }
-        if (chIdx < book.chapters.length - 1) {
-          nextLink = { href: book.chapters[chIdx + 1].url, title: book.chapters[chIdx + 1].label };
-        }
-        break;
+    if (chap) {
+      const { book, idx } = chap;
+      title = title.replace(/^\[[^\]]*\]\s*/, '');
+      // Chapter files start with "## Chương N: …" — drop it when it repeats the title.
+      const m = html.match(/^<h2 id="[^"]*">([\s\S]*?)<\/h2>\s*/);
+      if (m && norm(m[1].replace(/<[^>]+>/g, '')).trim() === norm(title).trim()) {
+        html = html.slice(m[0].length);
+        toc = toc.slice(1);
       }
+      const first = book.chapters[0];
+      tocLink = first && first.url !== `#/post/${slug}` ? first.url : '#/truyen-edit';
+      kicker = `<a href="${esc(tocLink)}">${esc(book.title)}</a>`;
+      if (idx > 0) prev = { href: book.chapters[idx - 1].url, label: book.chapters[idx - 1].label };
+      if (idx < book.chapters.length - 1) next = { href: book.chapters[idx + 1].url, label: book.chapters[idx + 1].label };
+      margin = `
+        ${bookCover(book, books.indexOf(book))}
+        <p class="margin-title"><a href="${esc(tocLink)}">${esc(book.title)}</a></p>
+        <p class="small">Phần ${idx + 1} / ${book.chapters.length}</p>
+        <div class="margin-nav">
+          ${prev ? `<a class="btn btn-sm" href="${esc(prev.href)}" title="${esc(prev.label)}">← Chương trước</a>` : ''}
+          ${next ? `<a class="btn btn-primary btn-sm" href="${esc(next.href)}" title="${esc(next.label)}">Chương sau →</a>` : ''}
+          <a class="btn btn-quiet btn-sm" href="${esc(tocLink)}">Mục lục truyện</a>
+        </div>
+        <p class="small margin-hint">Phím ← → để chuyển chương</p>`;
+    } else {
+      const sectionHref = post.section === 'truyen-edit' ? '#/truyen-edit' : post.section === 'dong-nhan-hp' ? '#/dong-nhan-hp' : '#/su-thanh';
+      const sectionName = post.section === 'truyen-edit' ? 'Truyện edit' : post.section === 'dong-nhan-hp' ? 'Đồng nhân HP' : 'Sử Thanh';
+      kicker = `<a href="${sectionHref}">${sectionName}</a> · ${esc(post.category)}`;
+      margin = `
+        ${thumb(post, 'thumb-margin')}
+        <p class="margin-title"><a href="${sectionHref}">${sectionName}</a></p>
+        <p class="small">${esc(post.category)}<br />${fmtDate(post.date)} · ${post.readingMinutes} phút đọc</p>
+        ${
+          toc.length >= 2
+            ? `<nav class="margin-toc" aria-label="Trong bài này">
+                 <span class="aside-label">Trong bài này</span>
+                 <ol>${toc.map((h) => `<li><a href="javascript:void(0)" data-scroll-to="${esc(h.id)}">${esc(h.text)}</a></li>`).join('')}</ol>
+               </nav>`
+            : ''
+        }`;
     }
 
-    if (!parentBook) {
-      const prevPost = idx < DATA.posts.length - 1 ? DATA.posts[idx + 1] : null;
-      const nextPost = idx > 0 ? DATA.posts[idx - 1] : null;
-      if (prevPost) prevLink = { href: `#/post/${prevPost.slug}`, title: prevPost.title };
-      if (nextPost) nextLink = { href: `#/post/${nextPost.slug}`, title: nextPost.title };
-    }
-
-    const sectionLink = post.section === 'truyen-edit' ? '#/truyen-edit' : '#/su-thanh';
-    const sectionLabel = post.section === 'truyen-edit' ? 'Truyện Edit' : 'Sử Thanh';
+    const chapterNav = (where) =>
+      chap
+        ? `<nav class="chapter-nav ${where}" aria-label="Chuyển chương">
+             ${prev ? `<a href="${esc(prev.href)}" data-nav-prev title="${esc(prev.label)}">← Chương trước</a>` : '<span class="off">← Chương trước</span>'}
+             <a href="${esc(tocLink)}">Mục lục</a>
+             ${next ? `<a href="${esc(next.href)}" data-nav-next title="${esc(next.label)}">Chương sau →</a>` : '<span class="off">Hết</span>'}
+           </nav>`
+        : '';
 
     return `
-      <article class="container reader-shell view-fade">
-        <nav class="breadcrumb" aria-label="Đường dẫn">
-          <a href="#/">Trang chủ</a>
-          <span>/</span>
-          <a href="${sectionLink}">${sectionLabel}</a>
-          <span>/</span>
-          <span>${escapeHtml(post.category)}</span>
-        </nav>
+      <div class="wrap reader">
+        <aside class="margin-note">
+          ${margin}
+          <p class="small margin-size">Cỡ chữ ${sizeControl()}</p>
+        </aside>
 
-        <header class="article-header">
-          <span class="cat-badge ${post.section === 'truyen-edit' ? 'gold' : ''}">${escapeHtml(post.category)}</span>
-          <h1 class="article-title">${escapeHtml(post.title)}</h1>
-          <div class="article-meta-bar">
-            <div class="article-meta-left">
-              <strong>${escapeHtml(DATA.site.author.name)}</strong>
-              <span>·</span>
-              <span>${formatDateVi(post.date)}</span>
-              <span>·</span>
-              <span>${post.readingMinutes} phút đọc</span>
-            </div>
-
-            <div class="reader-controls" aria-label="Tùy chỉnh đọc bài">
-              <button type="button" class="ctrl-btn" id="fontDecBtn" title="Thu nhỏ cỡ chữ">A−</button>
-              <button type="button" class="ctrl-btn" id="fontIncBtn" title="Phóng to cỡ chữ">A+</button>
-              <span style="color:var(--border-strong);">|</span>
-              <button type="button" class="ctrl-btn" data-set-theme="paper">Giấy</button>
-              <button type="button" class="ctrl-btn" data-set-theme="sepia">Cổ thư</button>
-              <button type="button" class="ctrl-btn" data-set-theme="night">Đêm</button>
-            </div>
+        <article class="article">
+          <p class="kicker">${kicker}</p>
+          <h1 class="article-title">${esc(title)}</h1>
+          <div class="byline">
+            <span>${fmtDate(post.date)} · ${post.readingMinutes} phút đọc</span>
+            ${sizeControl()}
           </div>
-        </header>
+          <div class="ornament" aria-hidden="true"></div>
 
-        ${
-          post.cover && !post.hideCoverInReader
-            ? `
-          <figure class="article-cover">
-            <img
-              src="${escapeHtml(post.cover)}"
-              alt="${escapeHtml(post.coverCaption || post.title)}"
-              referrerpolicy="no-referrer"
-              onerror="window.nhacNyImgFallback(this)"
-            />
-            ${post.coverCaption ? `<figcaption>${escapeHtml(post.coverCaption)}</figcaption>` : ''}
-          </figure>
-        `
-            : ''
-        }
+          ${chapterNav('top')}
 
-        ${
-          post.toc && post.toc.length >= 2
-            ? `
-          <nav class="toc-card" aria-label="Mục lục bài viết">
-            <h2 class="toc-title">Mục lục trong bài</h2>
-            <ul class="toc-list">
-              ${post.toc
-                .map((h) => `<li><a href="javascript:void(0)" data-scroll-to="${escapeHtml(h.id)}">${escapeHtml(h.text)}</a></li>`)
-                .join('')}
-            </ul>
-          </nav>
-        `
-            : ''
-        }
-
-        <div class="prose">${post.html}</div>
-
-        <section class="author-box">
-          <img
-            class="author-avatar"
-            src="${escapeHtml(DATA.site.author.avatar)}"
-            alt="${escapeHtml(DATA.site.author.name)}"
-            referrerpolicy="no-referrer"
-            onerror="window.nhacNyImgFallback(this)"
-          />
-          <div>
-            <h3 class="author-name">${escapeHtml(DATA.site.author.name)}</h3>
-            <p class="author-bio-short">
-              ${escapeHtml(DATA.site.author.caption)}
-              ${
-                post.sourceUrl
-                  ? ` · <a href="${escapeHtml(post.sourceUrl)}" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline;">Xem bản lưu trên WordPress ↗</a>`
-                  : ''
-              }
-            </p>
-          </div>
-        </section>
-
-        <nav class="post-nav-grid" aria-label="Chuyển bài viết">
           ${
-            prevLink
-              ? `<a href="${escapeHtml(prevLink.href)}" class="post-nav-card">
-                   <span class="post-nav-dir">${prevLabel}</span>
-                   <span class="post-nav-title">${escapeHtml(prevLink.title)}</span>
-                 </a>`
-              : `<div></div>`
+            post.cover && !post.hideCoverInReader
+              ? `<figure class="framed">
+                   <img src="${esc(post.cover)}" alt="${esc(post.coverCaption || '')}" referrerpolicy="no-referrer" onerror="window.nhacNyImgFallback(this)" />
+                   ${post.coverCaption ? `<figcaption>${esc(post.coverCaption)}</figcaption>` : ''}
+                 </figure>`
+              : ''
           }
+
           ${
-            nextLink
-              ? `<a href="${escapeHtml(nextLink.href)}" class="post-nav-card next">
-                   <span class="post-nav-dir">${nextLabel}</span>
-                   <span class="post-nav-title">${escapeHtml(nextLink.title)}</span>
-                 </a>`
-              : `<div></div>`
+            toc.length >= 3
+              ? `<details class="contents">
+                   <summary>Trong bài này</summary>
+                   <ol>${toc.map((h) => `<li><a href="javascript:void(0)" data-scroll-to="${esc(h.id)}">${esc(h.text)}</a></li>`).join('')}</ol>
+                 </details>`
+              : ''
           }
-        </nav>
-      </article>
+
+          <div class="prose">${html}</div>
+
+          <div class="endmark">${seal('樂尼', 'seal-sm')}</div>
+
+          ${chapterNav('bottom')}
+        </article>
+      </div>
     `;
   }
 
-  /* ---------- Global Search Index ---------- */
+  /* ---------- Search ---------- */
 
   const searchIndex = [];
-  DATA.posts.forEach((p) => {
+  posts.forEach((p) => {
+    const chap = chapterIndex.get(p.slug);
     searchIndex.push({
-      title: p.title,
-      group: p.category,
+      title: chap ? p.title.replace(/^\[[^\]]*\]\s*/, '') : p.title,
+      group: chap ? chap.book.title : p.category,
       href: `#/post/${p.slug}`,
       external: false,
-      norm: normalizeVi(`${p.title} ${p.category} ${p.excerpt}`),
+      norm: norm(`${p.title} ${p.category} ${p.excerpt} ${chap ? chap.book.title : ''}`),
     });
   });
-  DATA.catalog.suThanh.forEach((vol) => {
+  volumes.forEach((vol) => {
     vol.items.forEach((it) => {
-      if (it.slug && DATA.posts.some((p) => p.slug === it.slug)) return;
-      searchIndex.push({
-        title: it.title,
-        group: `Sử Thanh · ${vol.name}`,
-        href: it.url,
-        external: true,
-        norm: normalizeVi(`${it.title} ${vol.name} su thanh`),
-      });
+      if (it.slug && postBySlug.has(it.slug)) return;
+      searchIndex.push({ title: it.title, group: `Sử Thanh · ${vol.name}`, href: it.url, external: true, norm: norm(`${it.title} ${vol.name}`) });
     });
   });
-  DATA.catalog.hpFanfics.forEach((g) => {
+  hpGroups.forEach((g) => {
     g.items.forEach((it) => {
       searchIndex.push({
         title: it.title,
         group: `Đồng nhân HP · ${g.shortTag}`,
         href: it.url,
         external: true,
-        norm: normalizeVi(`${it.title} ${g.pairing} ${g.shortTag} harry potter`),
+        norm: norm(`${it.title} ${it.note || ''} ${g.pairing} ${g.shortTag} harry potter`),
       });
     });
   });
 
-  function renderSearchResults(query) {
-    const q = normalizeVi(query.trim());
-    const matches = q ? searchIndex.filter((it) => it.norm.includes(q)).slice(0, 18) : searchIndex.slice(0, 8);
-
-    if (!matches.length) {
-      globalSearchResults.innerHTML = `<div class="search-empty">Không có kết quả nào cho "${escapeHtml(query)}".</div>`;
+  function renderSearch(query) {
+    const q = norm(query.trim());
+    if (!q) {
+      searchResults.innerHTML = '';
       return;
     }
-
-    globalSearchResults.innerHTML = matches
-      .map(
-        (m) => `
-      <a href="${escapeHtml(m.href)}" ${m.external ? 'target="_blank" rel="noopener"' : ''} class="search-item" data-close-search>
-        <span class="search-item-title">${escapeHtml(m.title)} ${m.external ? '↗' : ''}</span>
-        <span class="index-tag ${m.external ? 'ext' : 'local'}">${escapeHtml(m.group)}</span>
-      </a>
-    `
-      )
-      .join('');
+    const hits = searchIndex.filter((it) => it.norm.includes(q)).slice(0, 20);
+    searchResults.innerHTML = hits.length
+      ? hits
+          .map(
+            (h) => `
+        <a href="${esc(h.href)}"${h.external ? ' target="_blank" rel="noopener"' : ''} class="search-hit" data-close-search>
+          ${esc(h.title)}${h.external ? ' <span class="ext">↗</span>' : ''}
+          <span class="g">${esc(h.group)}</span>
+        </a>`
+          )
+          .join('')
+      : `<p class="empty">Không thấy gì cho “${esc(query)}”.</p>`;
   }
 
   function openSearch() {
-    searchModal.classList.add('open');
-    globalSearchInput.value = '';
-    renderSearchResults('');
-    setTimeout(() => globalSearchInput.focus(), 30);
+    searchLayer.classList.add('open');
+    searchInput.value = '';
+    renderSearch('');
+    setTimeout(() => searchInput.focus(), 20);
   }
 
   function closeSearch() {
-    searchModal.classList.remove('open');
+    searchLayer.classList.remove('open');
   }
 
   /* ---------- Router ---------- */
 
   function setActiveNav(key) {
-    document.querySelectorAll('.nav-link').forEach((a) => {
-      a.classList.toggle('active', a.dataset.nav === key);
-    });
+    document.querySelectorAll('.nav a').forEach((a) => a.classList.toggle('active', a.dataset.nav === key));
   }
 
   function renderRoute(keepScroll) {
-    const hash = window.location.hash || '#/';
-    const clean = hash.replace(/^#\/?/, '');
-    mobileNav.classList.remove('open');
+    const clean = (window.location.hash || '#/').replace(/^#\/?/, '');
+    const [route, param] = clean.split('/');
+    const title = DATA.site.title;
 
-    if (!clean || clean === '/') {
-      setActiveNav('home');
-      document.title = `${DATA.site.title} — ${DATA.site.subtitle}`;
+    if (!route) {
+      setActiveNav('');
+      document.title = `${title} · ${DATA.site.subtitle}`;
       appEl.innerHTML = renderHome();
-    } else if (clean === 'su-thanh') {
+    } else if (route === 'su-thanh') {
+      state.suThanhVolume = param && volumes.some((v) => v.id === param) ? param : 'all';
       setActiveNav('su-thanh');
-      document.title = `Mục lục Sử Thanh — ${DATA.site.title}`;
+      document.title = `Sử Thanh · ${title}`;
       appEl.innerHTML = renderSuThanh();
-    } else if (clean === 'truyen-edit') {
+    } else if (route === 'truyen-edit') {
       setActiveNav('truyen-edit');
-      document.title = `Truyện Edit — ${DATA.site.title}`;
+      document.title = `Truyện edit · ${title}`;
       appEl.innerHTML = renderTruyenEdit();
-    } else if (clean === 'dong-nhan-hp') {
+    } else if (route === 'dong-nhan-hp') {
+      if (param && hpGroups.some((g) => g.pairingId === param)) state.hpPairing = param;
       setActiveNav('dong-nhan-hp');
-      document.title = `List đồng nhân Harry Potter — ${DATA.site.title}`;
+      document.title = `Đồng nhân Harry Potter · ${title}`;
       appEl.innerHTML = renderDongNhanHP();
-    } else if (clean === 'gioi-thieu') {
+    } else if (route === 'gioi-thieu') {
       setActiveNav('gioi-thieu');
-      document.title = `Lời tựa — ${DATA.site.title}`;
+      document.title = `Lời tựa · ${title}`;
       appEl.innerHTML = renderAbout();
-    } else if (clean.startsWith('post/')) {
+    } else if (route === 'post') {
       const slug = decodeURIComponent(clean.slice(5));
-      const post = DATA.posts.find((p) => p.slug === slug);
-      setActiveNav(post && post.section === 'truyen-edit' ? 'truyen-edit' : 'su-thanh');
-      document.title = post ? `${post.title} — ${DATA.site.title}` : `Bài viết — ${DATA.site.title}`;
+      const post = postBySlug.get(slug);
+      setActiveNav(post && post.section === 'truyen-edit' ? 'truyen-edit' : post && post.section === 'dong-nhan-hp' ? 'dong-nhan-hp' : 'su-thanh');
+      document.title = post ? `${post.title} · ${title}` : title;
       appEl.innerHTML = renderPost(slug);
     } else {
-      setActiveNav('home');
+      setActiveNav('');
       appEl.innerHTML = renderHome();
     }
 
-    if (!keepScroll) window.scrollTo({ top: 0, behavior: 'instant' });
+    if (!keepScroll) window.scrollTo(0, 0);
     updateProgress();
-    bindViewEvents();
+    bindView();
   }
 
-  function bindViewEvents() {
-    // Open post cards
-    appEl.querySelectorAll('[data-open-post]').forEach((el) => {
-      el.addEventListener('click', () => {
-        window.location.hash = `#/post/${el.dataset.openPost}`;
-      });
-    });
-
-    // Home category filters
-    appEl.querySelectorAll('[data-home-cat]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        state.homeCategory = btn.dataset.homeCat;
-        state.homeShowAll = false;
-        renderRoute(true);
-      });
-    });
-
-    const showAllBtn = document.getElementById('showAllPostsBtn');
-    if (showAllBtn) {
-      showAllBtn.addEventListener('click', () => {
-        state.homeShowAll = true;
-        renderRoute(true);
-      });
-    }
-
-    // Sử Thanh volume filters & search (update list in place — no flicker)
-    appEl.querySelectorAll('[data-st-vol]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        state.suThanhVolume = btn.dataset.stVol;
-        appEl.querySelectorAll('[data-st-vol]').forEach((b) =>
-          b.classList.toggle('active', b.dataset.stVol === state.suThanhVolume)
-        );
-        const listEl = document.getElementById('suThanhList');
-        if (listEl) listEl.innerHTML = renderSuThanhList();
-      });
-    });
-    const stSearch = document.getElementById('suThanhSearch');
-    if (stSearch) {
-      stSearch.addEventListener('input', (e) => {
+  function bindView() {
+    const st = document.getElementById('suThanhSearch');
+    if (st)
+      st.addEventListener('input', (e) => {
         state.suThanhQuery = e.target.value;
-        const listEl = document.getElementById('suThanhList');
-        if (listEl) listEl.innerHTML = renderSuThanhList();
+        document.getElementById('suThanhList').innerHTML = renderSuThanhList();
       });
-    }
 
-    // HP pairing filters & search (update list in place — no flicker)
-    appEl.querySelectorAll('[data-hp-cp]').forEach((btn) => {
+    appEl.querySelectorAll('[data-hp-cp]').forEach((btn) =>
       btn.addEventListener('click', () => {
         state.hpPairing = btn.dataset.hpCp;
-        appEl.querySelectorAll('[data-hp-cp]').forEach((b) =>
-          b.classList.toggle('active', b.dataset.hpCp === state.hpPairing)
-        );
-        const listEl = document.getElementById('hpList');
-        if (listEl) listEl.innerHTML = renderHpList();
-      });
-    });
-    const hpSearch = document.getElementById('hpSearch');
-    if (hpSearch) {
-      hpSearch.addEventListener('input', (e) => {
+        appEl.querySelectorAll('[data-hp-cp]').forEach((b) => b.classList.toggle('active', b === btn));
+        document.getElementById('hpList').innerHTML = renderHpList();
+      })
+    );
+    const hp = document.getElementById('hpSearch');
+    if (hp)
+      hp.addEventListener('input', (e) => {
         state.hpQuery = e.target.value;
-        const listEl = document.getElementById('hpList');
-        if (listEl) listEl.innerHTML = renderHpList();
+        document.getElementById('hpList').innerHTML = renderHpList();
       });
-    }
 
-    // Reader controls
-    const decBtn = document.getElementById('fontDecBtn');
-    const incBtn = document.getElementById('fontIncBtn');
-    if (decBtn) decBtn.addEventListener('click', () => { applyReaderSize(state.readerSize - 1); showToast(`Cỡ chữ: ${state.readerSize}px`); });
-    if (incBtn) incBtn.addEventListener('click', () => { applyReaderSize(state.readerSize + 1); showToast(`Cỡ chữ: ${state.readerSize}px`); });
+    appEl.querySelectorAll("[data-font]").forEach((b) =>
+      b.addEventListener("click", () => applyReaderSize(state.readerSize + Number(b.dataset.font)))
+    );
 
-    appEl.querySelectorAll('[data-set-theme]').forEach((btn) => {
-      btn.addEventListener('click', () => applyTheme(btn.dataset.setTheme));
-    });
-
-    appEl.querySelectorAll('[data-scroll-to]').forEach((link) => {
-      link.addEventListener('click', () => {
-        const target = document.getElementById(link.dataset.scrollTo);
-        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      });
-    });
-
-    // Subscribe demo feedback
-    const subForm = document.getElementById('subscribeForm');
-    if (subForm) {
-      subForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        subForm.reset();
-        showToast('Đã ghi nhận email theo dõi! (Có thể gắn Follow.it / Buttondown miễn phí)');
-      });
-    }
+    appEl.querySelectorAll('[data-scroll-to]').forEach((a) =>
+      a.addEventListener('click', () => {
+        const el = document.getElementById(a.dataset.scrollTo);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      })
+    );
   }
-
-  /* ---------- Reading Progress ---------- */
 
   function updateProgress() {
-    const isPost = (window.location.hash || '').startsWith('#/post/');
-    if (!isPost) {
-      progressEl.style.width = '0%';
+    if (!(window.location.hash || '').startsWith('#/post/')) {
+      progressEl.style.width = '0';
       return;
     }
-    const scrollTop = window.scrollY;
-    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-    const pct = docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0;
-    progressEl.style.width = `${pct}%`;
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    progressEl.style.width = `${max > 0 ? Math.min(100, (window.scrollY / max) * 100) : 0}%`;
   }
 
-  /* ---------- Global Bindings ---------- */
+  /* ---------- Global events ---------- */
 
-  document.querySelectorAll('.theme-pills [data-set-theme]').forEach((btn) => {
-    btn.addEventListener('click', () => applyTheme(btn.dataset.setTheme));
-  });
-
+  themeBtn.addEventListener('click', cycleTheme);
+  document.getElementById('toTopBtn').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
   document.getElementById('openSearchBtn').addEventListener('click', openSearch);
-  document.getElementById('closeSearchBtn').addEventListener('click', closeSearch);
-  searchModal.addEventListener('click', (e) => {
-    if (e.target === searchModal || e.target.closest('[data-close-search]')) closeSearch();
+  searchLayer.addEventListener('click', (e) => {
+    if (e.target === searchLayer || e.target.closest('[data-close-search]')) closeSearch();
   });
-  globalSearchInput.addEventListener('input', (e) => renderSearchResults(e.target.value));
-
-  document.getElementById('mobileMenuBtn').addEventListener('click', () => {
-    mobileNav.classList.toggle('open');
+  searchInput.addEventListener('input', (e) => renderSearch(e.target.value));
+  searchInput.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+      const first = searchResults.querySelector('a');
+      if (first) first.click();
+    }
   });
 
   window.addEventListener('keydown', (e) => {
+    const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement && document.activeElement.tagName);
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
       e.preventDefault();
       openSearch();
-    } else if (e.key === 'Escape' && searchModal.classList.contains('open')) {
+    } else if (e.key === 'Escape' && searchLayer.classList.contains('open')) {
       closeSearch();
+    } else if (!typing && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      if (e.key === '/') {
+        e.preventDefault();
+        openSearch();
+      } else if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+        const link = appEl.querySelector(e.key === 'ArrowLeft' ? '[data-nav-prev]' : '[data-nav-next]');
+        if (link) window.location.hash = link.getAttribute('href');
+      }
     }
   });
 
   window.addEventListener('hashchange', () => {
     state.suThanhQuery = '';
     state.hpQuery = '';
+    state.hpPairing = 'all';
     renderRoute(false);
   });
-  window.addEventListener('scroll', updateProgress, { passive: true });
+  // Locked header: compact once the page scrolls; keep sticky columns below it.
+  const masthead = document.querySelector('.masthead');
+  function onScroll() {
+    updateProgress();
+    const root = document.documentElement;
+    if (window.scrollY > 60) root.classList.add('is-stuck');
+    else if (window.scrollY < 8) root.classList.remove('is-stuck');
+  }
+  function syncHeadHeight() {
+    document.documentElement.style.setProperty('--head-h', `${masthead.offsetHeight}px`);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  if (window.ResizeObserver) new ResizeObserver(syncHeadHeight).observe(masthead);
+  syncHeadHeight();
 
-  // Boot
   applyTheme(state.theme);
   applyReaderSize(state.readerSize);
   renderRoute(false);

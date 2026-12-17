@@ -5,12 +5,12 @@ date: 2020-08-11
 category: Truyện edit
 section: truyen-edit
 featured: false
-cover: "https://nhacny.wordpress.com/wp-content/uploads/2020/08/bia.jpg?w=564"
+cover: "./images/wp-bia.jpg"
 excerpt: "Tên truyện: Trường thái tức (Trường than thở) Tác giả: wbzm Số chương: 28 Tình trạng: - Raw: Chưa hoàn - Edit: Đã hoàn thành toàn bộ bản Raw hiện có (27 chương) Tag: Thiên chi kiêu tử, Cung đình hầu tước, Kiết trước kiếp nà…"
 sourceUrl: https://nhacny.wordpress.com/2020/08/11/dong-nhan-thanh-trieu-truong-thai-xu/
 ---
 
-![](https://nhacny.wordpress.com/wp-content/uploads/2020/08/bia.jpg?w=564)
+![](./images/wp-bia.jpg)
 
 Tên truyện: Trường thái tức (Trường than thở)
 

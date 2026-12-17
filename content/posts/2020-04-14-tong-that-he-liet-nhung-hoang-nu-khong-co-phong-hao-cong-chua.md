@@ -5,50 +5,50 @@ date: 2020-04-14
 category: Tông thất
 section: su-thanh
 featured: false
-excerpt: "1. Thái Tổ Nỗ Nhĩ Cáp Xích - Cách cách Mãng Cổ Tế - đệ tam nữ. Sinh mẫu là Kế phi Phú Sát Cổn Đại. Sinh năm Minh Vạn Lịch thứ 18 (1590), mất năm Thiên Thông năm thứ 9 (1635). Năm 11…"
+excerpt: "Cách cách Mãng Cổ Tế – đệ tam nữ. Sinh mẫu là Kế phi Phú Sát Cổn Đại. Sinh năm Minh Vạn Lịch thứ 18 (1590), mất năm Thiên Thông năm thứ 9 (1635). Năm 11 tuổi gả cho Cáp…"
 sourceUrl: https://nhacny.wordpress.com/2020/04/14/tong-that-he-liet-nhung-hoang-nu-khong-co-phong-hao-cong-chua/
 ---
 
 ## 1. Thái Tổ Nỗ Nhĩ Cáp Xích
 
-- Cách cách Mãng Cổ Tế - đệ tam nữ. Sinh mẫu là [Kế phi Phú Sát Cổn Đại](https://vi.wikipedia.org/wiki/Thanh_Th%C3%A1i_T%E1%BB%95_K%E1%BA%BF_phi).
+- Cách cách Mãng Cổ Tế – đệ tam nữ. Sinh mẫu là [Kế phi Phú Sát Cổn Đại](https://vi.wikipedia.org/wiki/Thanh_Th%C3%A1i_T%E1%BB%95_K%E1%BA%BF_phi).
 
-Sinh năm Minh Vạn Lịch thứ 18 (1590), mất năm Thiên Thông năm thứ 9 (1635).
-Năm 11 tuổi gả cho Cáp Đạt Bối lặc Ngô Nhĩ Cổ Đại, sinh được 2 người con gái
-- Đích phúc tấn của Túc Vũ Thân vương Hào Cách.
-- Đích phúc tấn của Khác Cần Quận vương Nhạc Thác, sinh được Hòa Thạc Công chúa - phủ nữ Hoàng Thái Cực, gả cho Mãn Châu Tập Lễ.
-Sau gả cho Tắc Nặc Mộc Đỗ Lăng - [Ngao Hán bộ] Bát Nhĩ Tế Cát Đặc thị, truy phong Quận Vương.
+Sinh năm Minh Vạn Lịch thứ 18 (1590), mất năm Thiên Thông năm thứ 9 (1635).  
+Năm 11 tuổi gả cho Cáp Đạt Bối lặc Ngô Nhĩ Cổ Đại, sinh được 2 người con gái  
+– Đích phúc tấn của Túc Vũ Thân vương Hào Cách.  
+– Đích phúc tấn của Khác Cần Quận vương Nhạc Thác, sinh được Hòa Thạc Công chúa – phủ nữ Hoàng Thái Cực, gả cho Mãn Châu Tập Lễ.  
+Sau gả cho Tắc Nặc Mộc Đỗ Lăng – [Ngao Hán bộ] Bát Nhĩ Tế Cát Đặc thị, truy phong Quận Vương.  
 Thiên Thông năm thứ 9 (1635), Mãng Cổ Tế cùng Mãng Cổ Nhĩ Thái, Đức Cách Loại âm mưu làm phản, Tắc Nặc Mộc Đỗ Lăng đứng ra chỉ chứng, Mãng Cổ Tế bị xử tử. Đây là lý do Cách cách không có bất cứ phong hào nào.
 
-- Hương Quân - đệ thất nữ. Sinh mẫu là Thứ phi Y Nhĩ Căn Giác La thị
+- Hương Quân – đệ thất nữ. Sinh mẫu là Thứ phi Y Nhĩ Căn Giác La thị
 
-Sinh năm Minh Vạn Lịch thứ 32 (1604), mất năm Khang Hy thứ 24 (1685).
+Sinh năm Minh Vạn Lịch thứ 32 (1604), mất năm Khang Hy thứ 24 (1685).  
 Năm 15 tuổi gả cho Ngạc Thác Y của Nạp Lạt thị , sau phong Hương Quân.
 
 ## 2. Thái Tông SÙNG ĐỨC ĐẾ
 
 - Đệ cửu nữ. Sinh mẫu là Đông cung Phúc tấn Bác Nhĩ Tế Cát Đặc thị
 
-Sinh năm Thiên Thông thứ 9 (1635), không lâu sau thì Đông cung Phúc tấn bị gả đến Nam Trữ, mất năm Thuận Trị năm thứ 9 (1652).
-Gả cho Cáp Thượng của Bác Nhĩ Tế Cát Đặc thị, là Đại thần của Thanh triều thời kỳ đầu khi mới 13 tuổi.
+Sinh năm Thiên Thông thứ 9 (1635), không lâu sau thì Đông cung Phúc tấn bị gả đến Nam Trữ, mất năm Thuận Trị năm thứ 9 (1652).  
+Gả cho Cáp Thượng của Bác Nhĩ Tế Cát Đặc thị, là Đại thần của Thanh triều thời kỳ đầu khi mới 13 tuổi.  
 Cả đời không có bất kỳ phong hào nào.
 
-- Huyện quân - Đệ thập nữ. Sinh mẫu là Thứ Phi Na Lạp thị
+- Huyện quân – Đệ thập nữ. Sinh mẫu là Thứ Phi Na Lạp thị
 
-Sinh năm Thiên Thông thứ 9 (1635), mất năm Thuận Trị năm thứ 8 (1661).
-Năm 16 tuổi gả cho Huy Tái của Qua Nhĩ Giai thị - con trai Nhất đẳng công Đồ Lại, cháu nội Phí Anh Đông (1 trong 5 Nghị chính đại thần cùng với Ngạch Diệc Đô, Hà Hòa Lễ, An Phí Dương Cổ và Hỗ Nhĩ Hán).
+Sinh năm Thiên Thông thứ 9 (1635), mất năm Thuận Trị năm thứ 8 (1661).  
+Năm 16 tuổi gả cho Huy Tái của Qua Nhĩ Giai thị – con trai Nhất đẳng công Đồ Lại, cháu nội Phí Anh Đông (1 trong 5 Nghị chính đại thần cùng với Ngạch Diệc Đô, Hà Hòa Lễ, An Phí Dương Cổ và Hỗ Nhĩ Hán).  
 Sau khi mất cũng không có được phong hào Công Chúa, chỉ vẻn vẹn phong Huyện Quân.
 
-- Hương quân - Đệ thập nhị nữ. Sinh mẫu là Thứ Phi Tái Âm Nặc Nhan thị
+- Hương quân – Đệ thập nhị nữ. Sinh mẫu là Thứ Phi Tái Âm Nặc Nhan thị
 
-Sinh năm Sùng Đức thứ 2 (1637), mất năm Khang Hy thứ 17 (1678).
-Năm 14 tuổi gả cho Ban Đệ của Bác Nhĩ Tế Cát Đặc thị, Lý Phiên viện Thị lang.
+Sinh năm Sùng Đức thứ 2 (1637), mất năm Khang Hy thứ 17 (1678).  
+Năm 14 tuổi gả cho Ban Đệ của Bác Nhĩ Tế Cát Đặc thị, Lý Phiên viện Thị lang.  
 Sau khi mất cũng không có được phong hào Công Chúa, chỉ vẻn vẹn phong Hương Quân
 
 - Đệ thập tam nữ. Sinh mẫu là Thứ Phi Na Lạp thị
 
-Sinh năm Sùng Đức thứ 3 (1638), mất năm Thuận Trị thứ 14 (1657).
-Năm 14 tuổi gả cho CÁP LẠP của Qua Nhĩ Giai thị.
+Sinh năm Sùng Đức thứ 3 (1638), mất năm Thuận Trị thứ 14 (1657).  
+Năm 14 tuổi gả cho CÁP LẠP của Qua Nhĩ Giai thị.  
 Cả đời không có bất kỳ phong hào nào.
 
 ## 3. Thế Tổ Thuận Trị Đế
